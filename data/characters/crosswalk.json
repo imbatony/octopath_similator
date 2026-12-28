@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T17:29:56.105Z",
+  "generatedAt": "2026-12-28T17:50:49.739Z",
   "method": "日文名先做Unicode NFC规范化；仅接受两侧均唯一且完全相同的匹配，不使用模糊音译。",
   "counts": {
     "matches": 244,

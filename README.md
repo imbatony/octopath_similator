@@ -29,7 +29,10 @@ node .\calibrate.mjs 400 .\examples\calibration.csv
 
 ```powershell
 node .\scripts\fetch-vixay-characters.mjs
+node .\scripts\fetch-vixay-accessories.mjs
 node .\scripts\fetch-bwiki-characters.mjs
+node .\scripts\fetch-bwiki-equipment.mjs
+node .\scripts\fetch-bwiki-bosses.mjs
 node .\scripts\build-character-crosswalk.mjs
 node .\scripts\validate-data.mjs
 node --test

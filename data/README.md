@@ -1,25 +1,70 @@
 # 公共数据
 
-此目录保存可由脚本重新生成的公共游戏资料，不保存玩家个人配置。
+此目录只保存模拟器需要的规范化公共资料，不保存玩家个人配置、原始响应、缓存或图片二进制。
 
-## 数据分层
+## 开发数据接口
 
-- `data/sources/vixay/characters.json`：来自 `vixay/cotc` 固定提交的 CC0 英文基础数据，仅保留角色身份、职业、日期、攻击类型和基础/120级属性。完整上游技能库不复制进仓库。
-- `data/sources/bwiki/characters.json`：通过 BWiki Semantic MediaWiki API 获取的中文角色索引，保留中文/日文名、职业、星级、国服日期和页面链接，不下载头像。
-- `data/characters/crosswalk.json`：两来源之间的可审核映射。日文名先做 Unicode NFC 规范化，再要求两侧唯一且完全相同，不使用模糊音译；未匹配项只记录 ID，避免重复源数据。
-- `data/reports/validation.json`：结构校验、跨源冲突和固定人工抽查结果。
+| 文件 | 用途 | 选择规则 |
+| --- | --- | --- |
+| `data/sources/vixay/characters.json` | CC0 英文角色、属性和完整技能原文 | 无国服字段时的稳定回退 |
+| `data/sources/vixay/accessories.json` | CC0 普通、A4和专属饰品 | 不含主观Tier，只保留数值、效果和角色限制 |
+| `data/sources/bwiki/characters.json` | 中文角色索引、国服优先属性、中文技能、结构化伤害字段和远程图片链接 | 国服显示与计算优先 |
+| `data/sources/bwiki/equipment.json` | 中文武器、防具、首饰 | `weapons`、`armor`、`accessories` 分组；按 `server` 选择国服、日服或通用记录 |
+| `data/sources/bwiki/bosses.json` | 中文Boss、难度盾数、弱点、技能和随从 | 只含页面公开事实，隐藏防御不猜测 |
+| `data/characters/crosswalk.json` | CC0与BWiki角色ID映射 | 日文名NFC规范化后两侧唯一精确匹配 |
+| `data/reports/validation.json` | 完整性、冲突、缺失和固定抽查报告 | 有 `errors` 时禁止发布 |
 
-来源和固定版本集中记录在 `data/sources.json`。BWiki 内容按站点声明采用 CC BY-NC-SA；使用或再发布时必须保留来源、遵守非商业限制，并以兼容方式共享。`vixay/cotc` 数据按 CC0-1.0 提供。游戏名称、图标及其他相关权利归原权利人所有。
+公共属性和个人修正必须分开。开发端以 `crosswalk.json` 关联来源层，不按显示名称或数组顺序关联；BWiki缺字段时回退CC0，玩家本地修正最后覆盖。
 
-重新生成：
+技能的 `combat` 是从中文原文派生的伤害结构，包含伤害类型、攻击类型、目标、段数、威力和BP威力。原文始终保留；无法可靠派生时 `combat` 为 `null` 并进入校验警告，不使用猜测值。
+
+装备的 `server` 为 `china`、`japan` 或 `both`。同名中日页面数值或效果不同时保留为独立记录；完全相同时才合并为 `both`。开发端应优先选择 `china`，缺少国服记录时再回退 `both` 或由用户明确选择日服，不能只按名称合并。
+
+头像不提交到仓库。角色记录仅保存BWiki远程缩略图和文件页链接；加载失败不得影响角色选择与计算。
+
+## 当前快照与已知缺失
+
+2026-12-28 全量刷新结果：
+
+- CC0：244名角色、3743条去重技能、415件普通/A4/专属饰品。
+- BWiki角色：294名均有属性，203名共3623条中文技能，290名有远程缩略图。
+- BWiki装备：1612件武器、403件防具、859件首饰；服务器分布为国服2665、通用186、日服23。
+- BWiki Boss：124页全部解析成功。
+- 跨源角色映射：244/244唯一精确匹配，歧义0。
+- 严格校验：错误0，8/8固定抽查通过。
+
+`data/reports/validation.json` 当前保留125条非阻断警告：CC0上游占位技能缺描述9、BWiki特殊或废弃技能页拥有者未匹配6、国服已实装角色缺技能页66、角色缺缩略图4、武器缺Grade 16、Boss缺盾数19、Boss缺弱点5。这些字段保持未知，不以零值或猜测值填充。6个未匹配拥有者为`简`、`猎人猫`、`米尔加蒂`、`赛尔`、`索妮雅`、`尤妮`，均未在当前294名旅人索引中找到可验证唯一对应。
+
+## 来源与许可
+
+来源和固定版本记录在 `data/sources.json`。
+
+- `vixay/cotc`：CC0-1.0，固定到明确提交。
+- BWiki：CC BY-NC-SA，通过 MediaWiki / Semantic MediaWiki API 采集；再发布须保留署名、非商业限制和兼容共享条件。
+
+游戏名称、图标及其他相关权利归原权利人所有。无明确许可证的仓库只可作研究线索，不复制其整库数据。
+
+## 重新生成
+
+无需第三方依赖：
 
 ```powershell
 node .\scripts\fetch-vixay-characters.mjs
+node .\scripts\fetch-vixay-accessories.mjs
 node .\scripts\fetch-bwiki-characters.mjs
+node .\scripts\fetch-bwiki-equipment.mjs
+node .\scripts\fetch-bwiki-bosses.mjs
 node .\scripts\build-character-crosswalk.mjs
 node .\scripts\validate-data.mjs
+node --test
 ```
 
-GitHub Raw 暂时不可用时，可将固定提交检出到仓库外，并通过 `VIXAY_COTC_DATA_DIR` 指向其 `data` 目录；脚本读取后仍生成相同的规范化结果。
+旧的BWiki装备schemaVersion 1产物可原地迁移：
 
-固定抽查覆盖赛拉斯、欧修缇和亚久斯特，包括中文映射、职业、星级及基础物攻/属攻。原站更新可能造成字段缺失或格式变化；生成结果必须通过校验和测试后才能作为模拟器公共数据使用。武器、Boss、中文技能和头像不属于本阶段，后续分别建立管线。
+```powershell
+node .\scripts\migrate-bwiki-equipment.mjs
+```
+
+GitHub Raw不可用时，可将固定提交检出到仓库外，并用 `VIXAY_COTC_DATA_DIR` 指向其 `data` 目录。BWiki采集使用分页、小批修订和有限重试；批量修订接口失败时自动限速降级到单页读取，失败不会写入成功形状的空数据。
+
+也可在 GitHub Actions 手动运行 **Collect public data**，下载 `public-data` 产物后再次在本地运行校验和测试。

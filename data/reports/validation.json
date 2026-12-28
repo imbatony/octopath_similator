@@ -1,17 +1,1096 @@
 {
-  "generatedAt": "2026-12-28T17:30:28.917Z",
+  "generatedAt": "2026-12-28T17:51:39.672Z",
   "summary": {
     "vixayCharacters": 244,
+    "vixaySkills": 3743,
+    "vixayAccessories": 415,
     "bwikiCharacters": 294,
+    "bwikiCharactersWithStats": 294,
+    "bwikiCharactersWithSkills": 203,
     "characterMatches": 244,
     "characterAmbiguous": 0,
-    "auditsPassed": 3,
-    "auditsTotal": 3,
+    "bwikiWeapons": 1612,
+    "bwikiArmor": 403,
+    "bwikiAccessories": 859,
+    "bwikiBosses": 124,
+    "crossSourceStatDifferences": 43,
+    "auditsPassed": 8,
+    "auditsTotal": 8,
     "errors": 0,
-    "warnings": 0
+    "warnings": 125
   },
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "CC0技能缺少描述：Aviette.ultimate.Sacred Tree's Luminescence (Lv. 1→10→20)",
+    "CC0技能缺少描述：Sail.passive.Complete Side Story “How to Use Power”",
+    "CC0技能缺少描述：Sail.passive.Preparation Turns: 1",
+    "CC0技能缺少描述：Sail.passive.Reuse Turns: 3",
+    "CC0技能缺少描述：Sail.battle.Complete Side Story “Throné’s Trial”",
+    "CC0技能缺少描述：Sail.battle.Complete Side Story “Hunting Secrets”",
+    "CC0技能缺少描述：Sail.battle.Complete Side Story “A Merchant’s Insight”",
+    "CC0技能缺少描述：Sail.battle.Complete Side Story “A Scholar’s Way of Thinking”",
+    "CC0技能缺少描述：Sail.battle.Complete Side Story “?” (Currently unavailable",
+    "BWiki技能拥有者未匹配角色：简",
+    "BWiki技能拥有者未匹配角色：猎人猫",
+    "BWiki技能拥有者未匹配角色：米尔加蒂",
+    "BWiki技能拥有者未匹配角色：赛尔",
+    "BWiki技能拥有者未匹配角色：索妮雅",
+    "BWiki技能拥有者未匹配角色：尤妮",
+    "BWiki国服已实装角色缺少技能：悠妮",
+    "BWiki国服已实装角色缺少技能：索尼娅",
+    "BWiki国服已实装角色缺少技能：塞尔",
+    "BWiki国服已实装角色缺少技能：齐路恩",
+    "BWiki国服已实装角色缺少技能：米迦尔迪",
+    "BWiki国服已实装角色缺少技能：杰因",
+    "BWiki国服已实装角色缺少技能：巴尔杰罗Ex",
+    "BWiki国服已实装角色缺少技能：塔图洛克Ex",
+    "BWiki国服已实装角色缺少技能：索瓦恩",
+    "BWiki国服已实装角色缺少技能：雷丽莎",
+    "BWiki国服已实装角色缺少技能：林悠Ex",
+    "BWiki国服已实装角色缺少技能：阿尔伦多",
+    "BWiki国服已实装角色缺少技能：欧莉",
+    "BWiki国服已实装角色缺少技能：帕蒂斯三世",
+    "BWiki国服已实装角色缺少技能：塞拉菲娜",
+    "BWiki国服已实装角色缺少技能：艾丽卡Ex",
+    "BWiki国服已实装角色缺少技能：迪特蕾娜Ex",
+    "BWiki国服已实装角色缺少技能：米蒂亚",
+    "BWiki国服已实装角色缺少技能：克里克",
+    "BWiki国服已实装角色缺少技能：莫雷娜",
+    "BWiki国服已实装角色缺少技能：影宗",
+    "BWiki国服已实装角色缺少技能：光Ex",
+    "BWiki国服已实装角色缺少技能：鸣·雷",
+    "BWiki国服已实装角色缺少技能：黑骑士",
+    "BWiki国服已实装角色缺少技能：黑御子",
+    "BWiki国服已实装角色缺少技能：赛拉斯Ex",
+    "BWiki国服已实装角色缺少技能：薇欧拉Ex",
+    "BWiki国服已实装角色缺少技能：莫露露Ex",
+    "BWiki国服已实装角色缺少技能：雷比娜Ex",
+    "BWiki国服已实装角色缺少技能：希格娜Ex",
+    "BWiki国服已实装角色缺少技能：泰蕾兹Ex",
+    "BWiki国服已实装角色缺少技能：帕特提欧Ex",
+    "BWiki国服已实装角色缺少技能：阿瓦尔",
+    "BWiki国服已实装角色缺少技能：欧修缇Ex",
+    "BWiki国服已实装角色缺少技能：奥兹巴尔多Ex",
+    "BWiki国服已实装角色缺少技能：卡斯蒂Ex",
+    "BWiki国服已实装角色缺少技能：马弗雷兹",
+    "BWiki国服已实装角色缺少技能：埃斯梅拉达",
+    "BWiki国服已实装角色缺少技能：霞山",
+    "BWiki国服已实装角色缺少技能：葵",
+    "BWiki国服已实装角色缺少技能：凯西娅",
+    "BWiki国服已实装角色缺少技能：艾维特",
+    "BWiki国服已实装角色缺少技能：隆德Ex",
+    "BWiki国服已实装角色缺少技能：艾特里克斯Ex",
+    "BWiki国服已实装角色缺少技能：莉妮特Ex",
+    "BWiki国服已实装角色缺少技能：蒂娜",
+    "BWiki国服已实装角色缺少技能：洛克",
+    "BWiki国服已实装角色缺少技能：埃德加",
+    "BWiki国服已实装角色缺少技能：塞丽丝",
+    "BWiki国服已实装角色缺少技能：塞策",
+    "BWiki国服已实装角色缺少技能：瑞姆",
+    "BWiki国服已实装角色缺少技能：帕蒂斯三世Ex",
+    "BWiki国服已实装角色缺少技能：艾丽卡Ex2",
+    "BWiki国服已实装角色缺少技能：利夏尔Ex",
+    "BWiki国服已实装角色缺少技能：阿拉乌妮Ex2",
+    "BWiki国服已实装角色缺少技能：芬茨",
+    "BWiki国服已实装角色缺少技能：小夜",
+    "BWiki国服已实装角色缺少技能：那达",
+    "BWiki国服已实装角色缺少技能：雷梅",
+    "BWiki国服已实装角色缺少技能：赛卢克",
+    "BWiki国服已实装角色缺少技能：最终皇帝（男）",
+    "BWiki国服已实装角色缺少技能：最终皇帝（女）",
+    "BWiki国服已实装角色缺少技能：七英雄洛克布凯",
+    "BWiki国服已实装角色缺少技能：七英雄诺维尔",
+    "BWiki国服已实装角色缺少技能：黑蚀剑士",
+    "BWiki国服已实装角色缺少技能：弗恩",
+    "BWiki角色缺少缩略图：巴尔杰罗Ex2",
+    "BWiki角色缺少缩略图：索尼娅Ex",
+    "BWiki角色缺少缩略图：绯红断罪者",
+    "BWiki角色缺少缩略图：阿玛兰西亚",
+    "BWiki武器缺少Grade：冶金学入门书",
+    "BWiki武器缺少Grade：太阳之书",
+    "BWiki武器缺少Grade：金属匕首",
+    "BWiki武器缺少Grade：闪耀匕首",
+    "BWiki武器缺少Grade：金属斧",
+    "BWiki武器缺少Grade：闪亮之斧",
+    "BWiki武器缺少Grade：金属弓",
+    "BWiki武器缺少Grade：闪亮弓",
+    "BWiki武器缺少Grade：金属剑",
+    "BWiki武器缺少Grade：闪亮剑",
+    "BWiki武器缺少Grade：金属矛",
+    "BWiki武器缺少Grade：闪亮矛",
+    "BWiki武器缺少Grade：金属棱镜",
+    "BWiki武器缺少Grade：闪亮的普利斯",
+    "BWiki武器缺少Grade：阿维耶斯员工",
+    "BWiki武器缺少Grade：闪耀棒",
+    "BWiki Boss缺少盾数：尤根(3章)",
+    "BWiki Boss缺少盾数：将军克拉乌泽",
+    "BWiki Boss缺少盾数：铁腕的贡扎雷斯",
+    "BWiki Boss缺少盾数：小丑贡斯卡",
+    "BWiki Boss缺少盾数：将军克拉乌泽(8章)",
+    "BWiki Boss缺少盾数：捍卫名誉的艾德拉斯士兵",
+    "BWiki Boss缺少盾数：穷极一切之人",
+    "BWiki Boss缺少盾数：一无所有之人奥斯卡",
+    "BWiki Boss缺少盾数：绅商伯奥斯卡",
+    "BWiki Boss缺少盾数：莫那利斯",
+    "BWiki Boss缺少盾数：咒王艾丽卡",
+    "BWiki Boss缺少盾数：圣火守指长松佐恩",
+    "BWiki Boss缺少盾数：圣火神艾尔福林克",
+    "BWiki Boss缺少弱点：授予一切之人(第1战)",
+    "BWiki Boss缺少盾数：授予一切之人(第1战)",
+    "BWiki Boss缺少弱点：授予一切之人(第2战)",
+    "BWiki Boss缺少盾数：授予一切之人(第2战)",
+    "BWiki Boss缺少弱点：授予一切之人(第3战)",
+    "BWiki Boss缺少盾数：授予一切之人(第3战)",
+    "BWiki Boss缺少弱点：授予一切之人(第4战)",
+    "BWiki Boss缺少盾数：授予一切之人(第4战)",
+    "BWiki Boss缺少弱点：授予一切之人(第5战)",
+    "BWiki Boss缺少盾数：授予一切之人(第5战)",
+    "BWiki Boss缺少盾数：亡者莱布兰特"
+  ],
+  "statDifferences": [
+    {
+      "vixayId": "alfyn",
+      "bwikiId": "bwiki-character:131",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 430,
+          "bwiki": 445
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 351,
+          "bwiki": 336
+        }
+      ]
+    },
+    {
+      "vixayId": "aoi",
+      "bwikiId": "bwiki-character:243",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "spd",
+          "vixay": 380,
+          "bwiki": 365
+        }
+      ]
+    },
+    {
+      "vixayId": "auguste",
+      "bwikiId": "bwiki-character:135",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 286,
+          "bwiki": 330
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 336,
+          "bwiki": 380
+        }
+      ]
+    },
+    {
+      "vixayId": "bertrand",
+      "bwikiId": "bwiki-character:25",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 168,
+          "bwiki": 164
+        }
+      ]
+    },
+    {
+      "vixayId": "billy",
+      "bwikiId": "bwiki-character:56",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "hp",
+          "vixay": 1740,
+          "bwiki": 1727
+        },
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 175,
+          "bwiki": 170
+        },
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 160,
+          "bwiki": 156
+        },
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 145,
+          "bwiki": 142
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 145,
+          "bwiki": 142
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 185,
+          "bwiki": 180
+        },
+        {
+          "tier": "base",
+          "stat": "spd",
+          "vixay": 204,
+          "bwiki": 202
+        }
+      ]
+    },
+    {
+      "vixayId": "chloe",
+      "bwikiId": "bwiki-character:124",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 243,
+          "bwiki": 273
+        },
+        {
+          "tier": "max",
+          "stat": "eDef",
+          "vixay": 308,
+          "bwiki": 278
+        },
+        {
+          "tier": "max",
+          "stat": "crit",
+          "vixay": 360,
+          "bwiki": 375
+        },
+        {
+          "tier": "max",
+          "stat": "spd",
+          "vixay": 440,
+          "bwiki": 425
+        }
+      ]
+    },
+    {
+      "vixayId": "dorothea",
+      "bwikiId": "bwiki-character:79",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 379,
+          "bwiki": 415
+        },
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 444,
+          "bwiki": 480
+        }
+      ]
+    },
+    {
+      "vixayId": "eunice",
+      "bwikiId": "bwiki-character:42",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 263,
+          "bwiki": 163
+        }
+      ]
+    },
+    {
+      "vixayId": "frederica",
+      "bwikiId": "bwiki-character:145",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3636,
+          "bwiki": 3476
+        },
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 652,
+          "bwiki": 662
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 479,
+          "bwiki": 494
+        }
+      ]
+    },
+    {
+      "vixayId": "gertrude",
+      "bwikiId": "bwiki-character:101",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 371,
+          "bwiki": 411
+        }
+      ]
+    },
+    {
+      "vixayId": "h’aanit",
+      "bwikiId": "bwiki-character:67",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3916,
+          "bwiki": 3856
+        }
+      ]
+    },
+    {
+      "vixayId": "h’aanit_ex",
+      "bwikiId": "bwiki-character:163",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3916,
+          "bwiki": 3856
+        }
+      ]
+    },
+    {
+      "vixayId": "helga",
+      "bwikiId": "bwiki-character:29",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "hp",
+          "vixay": 2662,
+          "bwiki": 2664
+        }
+      ]
+    },
+    {
+      "vixayId": "kilns",
+      "bwikiId": "bwiki-character:187",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "hp",
+          "vixay": 3372,
+          "bwiki": 3172
+        },
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 268,
+          "bwiki": 248
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 293,
+          "bwiki": 273
+        }
+      ]
+    },
+    {
+      "vixayId": "kouren",
+      "bwikiId": "bwiki-character:105",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "sp",
+          "vixay": 291,
+          "bwiki": 341
+        },
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 361,
+          "bwiki": 411
+        }
+      ]
+    },
+    {
+      "vixayId": "krauser",
+      "bwikiId": "bwiki-character:133",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "crit",
+          "vixay": 305,
+          "bwiki": 306
+        }
+      ]
+    },
+    {
+      "vixayId": "levan",
+      "bwikiId": "bwiki-character:83",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "sp",
+          "vixay": 371,
+          "bwiki": 387
+        },
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 178,
+          "bwiki": 181
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 171,
+          "bwiki": 191
+        }
+      ]
+    },
+    {
+      "vixayId": "lolo",
+      "bwikiId": "bwiki-character:91",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 176,
+          "bwiki": 178
+        },
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 177,
+          "bwiki": 180
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 196,
+          "bwiki": 198
+        }
+      ]
+    },
+    {
+      "vixayId": "lumis",
+      "bwikiId": "bwiki-character:85",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 415,
+          "bwiki": 430
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 368,
+          "bwiki": 353
+        }
+      ]
+    },
+    {
+      "vixayId": "mahrez",
+      "bwikiId": "bwiki-character:240",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 4080,
+          "bwiki": 4082
+        }
+      ]
+    },
+    {
+      "vixayId": "manuel",
+      "bwikiId": "bwiki-character:64",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "hp",
+          "vixay": 1706,
+          "bwiki": 1694
+        },
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 150,
+          "bwiki": 147
+        },
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 150,
+          "bwiki": 147
+        },
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 185,
+          "bwiki": 179
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 170,
+          "bwiki": 165
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 160,
+          "bwiki": 156
+        },
+        {
+          "tier": "base",
+          "stat": "spd",
+          "vixay": 175,
+          "bwiki": 170
+        }
+      ]
+    },
+    {
+      "vixayId": "merrit",
+      "bwikiId": "bwiki-character:15",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "sp",
+          "vixay": 303,
+          "bwiki": 333
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 178,
+          "bwiki": 176
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 173,
+          "bwiki": 170
+        }
+      ]
+    },
+    {
+      "vixayId": "mirgardi",
+      "bwikiId": "bwiki-character:191",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 465,
+          "bwiki": 480
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 357,
+          "bwiki": 342
+        }
+      ]
+    },
+    {
+      "vixayId": "nivelle",
+      "bwikiId": "bwiki-character:181",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 201,
+          "bwiki": 216
+        },
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 236,
+          "bwiki": 251
+        },
+        {
+          "tier": "max",
+          "stat": "eDef",
+          "vixay": 343,
+          "bwiki": 345
+        }
+      ]
+    },
+    {
+      "vixayId": "noelle",
+      "bwikiId": "bwiki-character:33",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 179,
+          "bwiki": 175
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 180,
+          "bwiki": 177
+        }
+      ]
+    },
+    {
+      "vixayId": "oersted",
+      "bwikiId": "bwiki-character:166",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 474,
+          "bwiki": 489
+        },
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 403,
+          "bwiki": 418
+        },
+        {
+          "tier": "max",
+          "stat": "spd",
+          "vixay": 320,
+          "bwiki": 305
+        }
+      ]
+    },
+    {
+      "vixayId": "osvald_ex",
+      "bwikiId": "bwiki-character:238",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3452,
+          "bwiki": 3542
+        }
+      ]
+    },
+    {
+      "vixayId": "peredir",
+      "bwikiId": "bwiki-character:19",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 176,
+          "bwiki": 171
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 181,
+          "bwiki": 178
+        }
+      ]
+    },
+    {
+      "vixayId": "pirro",
+      "bwikiId": "bwiki-character:177",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "eDef",
+          "vixay": 285,
+          "bwiki": 283
+        }
+      ]
+    },
+    {
+      "vixayId": "ri’tu",
+      "bwikiId": "bwiki-character:98",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3602,
+          "bwiki": 3622
+        },
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 279,
+          "bwiki": 280
+        },
+        {
+          "tier": "max",
+          "stat": "eDef",
+          "vixay": 282,
+          "bwiki": 288
+        }
+      ]
+    },
+    {
+      "vixayId": "richard",
+      "bwikiId": "bwiki-character:127",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "eDef",
+          "vixay": 301,
+          "bwiki": 311
+        }
+      ]
+    },
+    {
+      "vixayId": "rita",
+      "bwikiId": "bwiki-character:37",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "hp",
+          "vixay": 2283,
+          "bwiki": 2483
+        },
+        {
+          "tier": "base",
+          "stat": "sp",
+          "vixay": 222,
+          "bwiki": 290
+        },
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 170,
+          "bwiki": 240
+        },
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 197,
+          "bwiki": 282
+        },
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 175,
+          "bwiki": 241
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 160,
+          "bwiki": 176
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 159,
+          "bwiki": 174
+        },
+        {
+          "tier": "base",
+          "stat": "spd",
+          "vixay": 170,
+          "bwiki": 216
+        }
+      ]
+    },
+    {
+      "vixayId": "roland",
+      "bwikiId": "bwiki-character:146",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 328,
+          "bwiki": 278
+        },
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3920,
+          "bwiki": 4000
+        },
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 459,
+          "bwiki": 474
+        },
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 378,
+          "bwiki": 328
+        },
+        {
+          "tier": "max",
+          "stat": "crit",
+          "vixay": 351,
+          "bwiki": 336
+        },
+        {
+          "tier": "max",
+          "stat": "spd",
+          "vixay": 400,
+          "bwiki": 385
+        }
+      ]
+    },
+    {
+      "vixayId": "rondo",
+      "bwikiId": "bwiki-character:138",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 426,
+          "bwiki": 436
+        },
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 408,
+          "bwiki": 393
+        }
+      ]
+    },
+    {
+      "vixayId": "serenoa",
+      "bwikiId": "bwiki-character:144",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 371,
+          "bwiki": 361
+        },
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 444,
+          "bwiki": 459
+        },
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 403,
+          "bwiki": 398
+        },
+        {
+          "tier": "max",
+          "stat": "spd",
+          "vixay": 350,
+          "bwiki": 335
+        }
+      ]
+    },
+    {
+      "vixayId": "sertet",
+      "bwikiId": "bwiki-character:174",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 252,
+          "bwiki": 270
+        }
+      ]
+    },
+    {
+      "vixayId": "shelby",
+      "bwikiId": "bwiki-character:36",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 183,
+          "bwiki": 180
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 178,
+          "bwiki": 173
+        }
+      ]
+    },
+    {
+      "vixayId": "sigrid_ex",
+      "bwikiId": "bwiki-character:65",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "hp",
+          "vixay": 3130,
+          "bwiki": 3210
+        },
+        {
+          "tier": "base",
+          "stat": "sp",
+          "vixay": 286,
+          "bwiki": 323
+        },
+        {
+          "tier": "base",
+          "stat": "pAtk",
+          "vixay": 384,
+          "bwiki": 445
+        },
+        {
+          "tier": "base",
+          "stat": "pDef",
+          "vixay": 335,
+          "bwiki": 330
+        },
+        {
+          "tier": "base",
+          "stat": "eAtk",
+          "vixay": 237,
+          "bwiki": 259
+        },
+        {
+          "tier": "base",
+          "stat": "eDef",
+          "vixay": 230,
+          "bwiki": 250
+        },
+        {
+          "tier": "base",
+          "stat": "crit",
+          "vixay": 328,
+          "bwiki": 292
+        },
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 366,
+          "bwiki": 393
+        },
+        {
+          "tier": "max",
+          "stat": "pAtk",
+          "vixay": 449,
+          "bwiki": 510
+        },
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 385,
+          "bwiki": 395
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 287,
+          "bwiki": 309
+        },
+        {
+          "tier": "max",
+          "stat": "eDef",
+          "vixay": 280,
+          "bwiki": 300
+        },
+        {
+          "tier": "max",
+          "stat": "crit",
+          "vixay": 363,
+          "bwiki": 342
+        }
+      ]
+    },
+    {
+      "vixayId": "streibough",
+      "bwikiId": "bwiki-character:167",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "hp",
+          "vixay": 3656,
+          "bwiki": 3496
+        },
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 657,
+          "bwiki": 667
+        },
+        {
+          "tier": "max",
+          "stat": "eAtk",
+          "vixay": 484,
+          "bwiki": 499
+        }
+      ]
+    },
+    {
+      "vixayId": "tikilen",
+      "bwikiId": "bwiki-character:82",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "crit",
+          "vixay": 340,
+          "bwiki": 348
+        }
+      ]
+    },
+    {
+      "vixayId": "w’ludai",
+      "bwikiId": "bwiki-character:117",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "sp",
+          "vixay": 292,
+          "bwiki": 358
+        },
+        {
+          "tier": "max",
+          "stat": "sp",
+          "vixay": 372,
+          "bwiki": 438
+        }
+      ]
+    },
+    {
+      "vixayId": "yukes",
+      "bwikiId": "bwiki-character:137",
+      "differences": [
+        {
+          "tier": "max",
+          "stat": "pDef",
+          "vixay": 323,
+          "bwiki": 322
+        }
+      ]
+    },
+    {
+      "vixayId": "yunnie",
+      "bwikiId": "bwiki-character:106",
+      "differences": [
+        {
+          "tier": "base",
+          "stat": "spd",
+          "vixay": 340,
+          "bwiki": 350
+        }
+      ]
+    }
+  ],
   "audit": [
     {
       "id": "cyrus",
@@ -19,7 +1098,6 @@
         "zhCN": "赛拉斯",
         "ja": "サイラス",
         "job": "学者",
-        "starRating": 5,
         "pAtk": 236,
         "eAtk": 454
       },
@@ -27,7 +1105,6 @@
         "zhCN": "赛拉斯",
         "ja": "サイラス",
         "job": "学者",
-        "starRating": 5,
         "pAtk": 236,
         "eAtk": 454
       },
@@ -40,7 +1117,6 @@
         "zhCN": "欧修缇",
         "ja": "オーシュット",
         "job": "猎人",
-        "starRating": 5,
         "pAtk": 457,
         "eAtk": 220
       },
@@ -48,7 +1124,6 @@
         "zhCN": "欧修缇",
         "ja": "オーシュット",
         "job": "猎人",
-        "starRating": 5,
         "pAtk": 457,
         "eAtk": 220
       },
@@ -61,7 +1136,6 @@
         "zhCN": "亚久斯特",
         "ja": "アーギュスト",
         "job": "游侠",
-        "starRating": 5,
         "pAtk": 408,
         "eAtk": 286
       },
@@ -69,12 +1143,122 @@
         "zhCN": "亚久斯特",
         "ja": "アーギュスト",
         "job": "游侠",
-        "starRating": 5,
         "pAtk": 408,
         "eAtk": 286
       },
       "passed": true,
       "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BA%9A%E4%B9%85%E6%96%AF%E7%89%B9"
+    },
+    {
+      "id": "cyrus-bwiki-stats",
+      "passed": true,
+      "actual": {
+        "base": {
+          "hp": 2746,
+          "sp": 582,
+          "physicalAttack": 236,
+          "physicalDefense": 281,
+          "elementalAttack": 454,
+          "elementalDefense": 330,
+          "critical": 246,
+          "speed": 253
+        },
+        "max": {
+          "hp": 3406,
+          "sp": 672,
+          "physicalAttack": 286,
+          "physicalDefense": 331,
+          "elementalAttack": 519,
+          "elementalDefense": 380,
+          "critical": 296,
+          "speed": 303
+        },
+        "sourceSet": "japan"
+      }
+    },
+    {
+      "id": "cyrus-ice-skill",
+      "passed": true,
+      "actual": {
+        "damageType": "elemental",
+        "attackTypes": [
+          "冰"
+        ],
+        "target": "all-enemies",
+        "hitCount": 3,
+        "hitsPerType": null,
+        "potency": 80,
+        "boostPotencies": [
+          90,
+          105,
+          130
+        ]
+      }
+    },
+    {
+      "id": "inferno-tome-4",
+      "passed": true,
+      "actual": {
+        "id": "bwiki-equipment-fd9db7fd9fb270a8",
+        "category": "武器",
+        "sourcePage": "炼狱之书4",
+        "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%82%BC%E7%8B%B1%E4%B9%8B%E4%B9%A64",
+        "names": {
+          "zhCN": "炼狱之书4",
+          "ja": "煉獄の書Ⅳ",
+          "en": null
+        },
+        "type": "本",
+        "sourceType": "本",
+        "level": 70,
+        "grade": 4.7,
+        "stats": {
+          "physicalAttack": 262,
+          "elementalAttack": 515,
+          "physicalDefense": 0,
+          "elementalDefense": 0,
+          "critical": 0,
+          "speed": 0,
+          "hp": 0,
+          "sp": 59
+        },
+        "effects": [],
+        "series": "地狱",
+        "acquisition": [
+          "强化"
+        ],
+        "server": "china",
+        "aliases": []
+      }
+    },
+    {
+      "id": "critical-speed-belt-1-variants",
+      "passed": true,
+      "actual": [
+        {
+          "server": "china",
+          "critical": 20
+        },
+        {
+          "server": "japan",
+          "critical": 10
+        }
+      ]
+    },
+    {
+      "id": "adversary-auguste",
+      "passed": true,
+      "actual": {
+        "name": "【宿敌】侠公子亚久斯特",
+        "shields": {
+          "RANK1": 15,
+          "RANK2": 17,
+          "RANK3": 19,
+          "EX1": 30,
+          "EX2": 32,
+          "EX3": 34
+        }
+      }
     }
   ]
 }

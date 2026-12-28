@@ -81,8 +81,9 @@ const bwikiById = new Map();
 if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
   errors.push('缺少完整BWiki角色数据（需要schemaVersion 2）');
 } else {
-  if (bwikiCharacters.counts.skillPageFailures) {
-    errors.push(`BWiki技能页读取失败：${bwikiCharacters.counts.skillPageFailures}`);
+  const skillPageFailures = bwikiCharacters.coverage?.skillPageFailures ?? [];
+  if (skillPageFailures.length) {
+    errors.push(`BWiki技能页读取失败：${skillPageFailures.length}`);
   }
   for (const owner of bwikiCharacters.coverage?.unmatchedSkillOwners ?? []) {
     warnings.push(`BWiki技能拥有者未匹配角色：${owner}`);

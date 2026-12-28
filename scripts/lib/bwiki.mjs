@@ -92,21 +92,42 @@ export async function fetchAllPages(prefix) {
 export async function fetchRevisions(pages) {
   const revisions = [];
   for (const batch of chunk(pages, 10)) {
-    const payload = await fetchJson({
-      action: 'query',
-      pageids: batch.map(page => page.pageid).join('|'),
-      prop: 'revisions',
-      rvprop: 'content|ids',
-      rvslots: 'main',
-      formatversion: '2',
-    });
-    for (const page of payload.query.pages) {
-      revisions.push({
-        pageId: page.pageid,
-        title: page.title,
-        revisionId: page.revisions?.[0]?.revid ?? null,
-        content: page.revisions?.[0]?.slots?.main?.content ?? null,
+    try {
+      const payload = await fetchJson({
+        action: 'query',
+        pageids: batch.map(page => page.pageid).join('|'),
+        prop: 'revisions',
+        rvprop: 'content|ids',
+        rvslots: 'main',
+        formatversion: '2',
       });
+      for (const page of payload.query.pages) {
+        revisions.push({
+          pageId: page.pageid,
+          title: page.title,
+          revisionId: page.revisions?.[0]?.revid ?? null,
+          content: page.revisions?.[0]?.slots?.main?.content ?? null,
+        });
+      }
+    } catch (error) {
+      console.warn(`批量修订读取失败，降级为单页读取：${error.message}`);
+      for (const page of batch) {
+        const payload = await fetchJson({
+          action: 'parse',
+          page: page.title,
+          prop: 'wikitext|revid',
+        });
+        if (!payload.parse) {
+          throw new Error(`BWiki单页修订读取失败：${page.title} (${payload.error?.info ?? 'missing parse payload'})`);
+        }
+        revisions.push({
+          pageId: payload.parse.pageid ?? page.pageid,
+          title: payload.parse.title ?? page.title,
+          revisionId: payload.parse.revid ?? null,
+          content: payload.parse.wikitext?.['*'] ?? null,
+        });
+        await sleep(250);
+      }
     }
     await sleep(300);
   }
