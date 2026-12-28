@@ -6,10 +6,10 @@ import {
   firstValue,
   numberOrNull,
   sleep,
-  stableId,
   values,
   writeJson,
 } from './lib/bwiki.mjs';
+import { mergeEquipmentAliases } from './lib/equipment.mjs';
 
 const CATEGORIES = [
   { source: '武器', output: 'weapons' },
@@ -41,10 +41,6 @@ const TYPE_ALIASES = new Map([
   ['书', '本'],
   ['扇子', '扇'],
 ]);
-
-function unique(items) {
-  return [...new Set(items.filter(Boolean))];
-}
 
 function normalizeRecord(result, category) {
   const printouts = result.printouts;
@@ -101,63 +97,17 @@ async function fetchCategory(category) {
   return records;
 }
 
-function mergeAliases(records) {
-  const groups = new Map();
-  for (const record of records) {
-    const identityName = record.names.ja ?? record.names.zhCN;
-    const key = JSON.stringify([
-      record.category,
-      identityName,
-      record.type,
-      record.level,
-      record.grade,
-      ...Object.values(record.stats),
-    ]);
-    const group = groups.get(key) ?? [];
-    group.push(record);
-    groups.set(key, group);
-  }
-
-  return [...groups.values()].map(group => {
-    group.sort((a, b) => {
-      const aChinesePage = a.sourcePage === a.names.zhCN ? 0 : 1;
-      const bChinesePage = b.sourcePage === b.names.zhCN ? 0 : 1;
-      return aChinesePage - bChinesePage || a.sourcePage.localeCompare(b.sourcePage, 'zh-CN');
-    });
-    const [canonical, ...aliases] = group;
-    const identity = [
-      canonical.category,
-      canonical.names.ja ?? canonical.names.zhCN,
-      canonical.type,
-      canonical.grade ?? '',
-    ].join('|');
-    return {
-      id: stableId('bwiki-equipment', identity),
-      ...canonical,
-      effects: unique(group.flatMap(record => record.effects)),
-      acquisition: unique(group.flatMap(record => record.acquisition)),
-      aliases: aliases.map(record => ({
-        sourcePage: record.sourcePage,
-        sourceUrl: record.sourceUrl,
-      })),
-    };
-  }).sort((a, b) =>
-    (a.type ?? '').localeCompare(b.type ?? '', 'zh-CN')
-    || (a.level ?? -1) - (b.level ?? -1)
-    || a.names.zhCN.localeCompare(b.names.zhCN, 'zh-CN'));
-}
-
 const outputGroups = {};
 const sourceCounts = {};
 for (const category of CATEGORIES) {
   const records = await fetchCategory(category.source);
-  outputGroups[category.output] = mergeAliases(records);
+  outputGroups[category.output] = mergeEquipmentAliases(records);
   sourceCounts[category.output] = records.length;
   console.log(`${category.source}: ${records.length}个源页面 -> ${outputGroups[category.output].length}条记录`);
 }
 
 writeJson(resolve('data/sources/bwiki/equipment.json'), {
-  schemaVersion: 1,
+  schemaVersion: 2,
   generatedAt: new Date().toISOString(),
   source: {
     name: '歧路旅人：大陆的霸者 BWIKI',

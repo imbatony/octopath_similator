@@ -1,0 +1,63 @@
+import { stableId } from './bwiki.mjs';
+
+const normalize = value => value?.normalize('NFC').trim() || null;
+const unique = items => [...new Set(items.filter(Boolean))];
+
+function inferServer(record) {
+  const sourcePage = normalize(record.sourcePage);
+  const zhCN = normalize(record.names.zhCN);
+  const ja = normalize(record.names.ja);
+
+  if (sourcePage && sourcePage === zhCN && sourcePage === ja) return 'both';
+  if (sourcePage && sourcePage === zhCN) return 'china';
+  if (sourcePage && sourcePage === ja) return 'japan';
+  return null;
+}
+
+export function mergeEquipmentAliases(records) {
+  const groups = new Map();
+  for (const record of records) {
+    const identityName = normalize(record.names.ja) ?? normalize(record.names.zhCN);
+    const key = JSON.stringify([
+      record.category,
+      identityName,
+      record.type,
+      record.level,
+      record.grade,
+      ...Object.values(record.stats),
+      ...unique(record.effects).sort(),
+    ]);
+    const group = groups.get(key) ?? [];
+    group.push(record);
+    groups.set(key, group);
+  }
+
+  return [...groups.values()].map(group => {
+    group.sort((a, b) => {
+      const aChinesePage = normalize(a.sourcePage) === normalize(a.names.zhCN) ? 0 : 1;
+      const bChinesePage = normalize(b.sourcePage) === normalize(b.names.zhCN) ? 0 : 1;
+      return aChinesePage - bChinesePage || a.sourcePage.localeCompare(b.sourcePage, 'zh-CN');
+    });
+    const [canonical, ...aliases] = group;
+    const sourceServers = new Set(group.map(inferServer).filter(Boolean));
+    const server = sourceServers.has('both') || sourceServers.size > 1
+      ? 'both'
+      : [...sourceServers][0] ?? 'unknown';
+    const identity = [canonical.category, server, canonical.sourcePage].join('|');
+
+    return {
+      id: stableId('bwiki-equipment', identity),
+      ...canonical,
+      server,
+      effects: unique(group.flatMap(record => record.effects)),
+      acquisition: unique(group.flatMap(record => record.acquisition)),
+      aliases: aliases.map(record => ({
+        sourcePage: record.sourcePage,
+        sourceUrl: record.sourceUrl,
+      })),
+    };
+  }).sort((a, b) =>
+    (a.type ?? '').localeCompare(b.type ?? '', 'zh-CN')
+    || (a.level ?? -1) - (b.level ?? -1)
+    || a.names.zhCN.localeCompare(b.names.zhCN, 'zh-CN'));
+}

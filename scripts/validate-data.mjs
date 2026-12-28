@@ -24,6 +24,7 @@ const addUnique = (kind, id) => {
 
 const finitePositive = value => Number.isFinite(value) && value > 0;
 const finiteNonNegative = value => Number.isFinite(value) && value >= 0;
+const finiteNumber = value => Number.isFinite(value);
 
 const englishJobs = new Set(['Warrior', 'Merchant', 'Thief', 'Apothecary', 'Hunter', 'Cleric', 'Scholar', 'Dancer']);
 if (!vixayCharacters) {
@@ -80,6 +81,12 @@ const bwikiById = new Map();
 if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
   errors.push('缺少完整BWiki角色数据（需要schemaVersion 2）');
 } else {
+  if (bwikiCharacters.counts.skillPageFailures) {
+    errors.push(`BWiki技能页读取失败：${bwikiCharacters.counts.skillPageFailures}`);
+  }
+  for (const owner of bwikiCharacters.coverage?.unmatchedSkillOwners ?? []) {
+    warnings.push(`BWiki技能拥有者未匹配角色：${owner}`);
+  }
   for (const character of bwikiCharacters.characters) {
     bwikiById.set(character.id, character);
     addUnique('BWiki角色', character.id);
@@ -91,6 +98,10 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
     }
     if (bwikiCharacters.schemaVersion >= 2) {
       if (!character.stats) warnings.push(`BWiki角色缺少属性：${character.names.zhCN}`);
+      if (character.releaseDates.china && !character.skills.length) {
+        warnings.push(`BWiki国服已实装角色缺少技能：${character.names.zhCN}`);
+      }
+      if (!character.media.thumbnailUrl) warnings.push(`BWiki角色缺少缩略图：${character.names.zhCN}`);
       for (const [tier, stats] of Object.entries(character.stats ?? {})) {
         if (tier === 'sourceSet') continue;
         for (const [stat, value] of Object.entries(stats ?? {})) {
@@ -109,7 +120,7 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
           if (skill.combat.boostPotencies.some(value => !finitePositive(value))) {
             errors.push(`BWiki技能BP威力异常：${skill.id}`);
           }
-        } else if (skill.description.includes('威力')) {
+        } else if (/[（(]\s*威力\s*\d+/.test(skill.description)) {
           warnings.push(`BWiki技能含威力但未结构化：${character.names.zhCN}.${skill.name}`);
         }
       }
@@ -120,8 +131,9 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
 const equipmentTypes = {
   weapons: new Set(['剑', '枪', '短剑', '斧', '弓', '杖', '本', '扇']),
   armor: new Set(['头', '身体']),
-  accessories: new Set(['饰品']),
+  accessories: new Set(['饰品', '古代遗物']),
 };
+const equipmentServers = new Set(['china', 'japan', 'both']);
 if (!bwikiEquipment) {
   errors.push('缺少BWiki装备数据');
 } else {
@@ -130,8 +142,12 @@ if (!bwikiEquipment) {
       addUnique('BWiki装备', item.id);
       if (!item.names.zhCN) errors.push(`BWiki装备缺少中文名：${item.id}`);
       if (!allowedTypes.has(item.type)) errors.push(`BWiki装备类型异常：${item.names.zhCN} (${item.type})`);
+      if (!equipmentServers.has(item.server)) {
+        errors.push(`BWiki装备服务器异常：${item.names.zhCN} (${item.server})`);
+      }
       for (const [stat, value] of Object.entries(item.stats)) {
-        if (value != null && !finiteNonNegative(value)) {
+        const valid = category === 'accessories' ? finiteNumber(value) : finiteNonNegative(value);
+        if (value != null && !valid) {
           errors.push(`BWiki装备属性异常：${item.names.zhCN}.${stat}=${value}`);
         }
       }
@@ -246,6 +262,12 @@ if (crosswalk && vixayCharacters && bwikiCharacters) {
 
 if (bwikiCharacters?.schemaVersion >= 2) {
   const cyrus = bwikiCharacters.characters.find(character => character.names.zhCN === '赛拉斯');
+  const cyrusStatsPassed = cyrus?.stats?.base.physicalAttack === 236
+    && cyrus?.stats?.base.elementalAttack === 454
+    && cyrus?.stats?.max.physicalAttack === 286
+    && cyrus?.stats?.max.elementalAttack === 519;
+  audit.push({ id: 'cyrus-bwiki-stats', passed: cyrusStatsPassed, actual: cyrus?.stats ?? null });
+  if (!cyrusStatsPassed) errors.push('固定属性抽查失败：BWiki赛拉斯');
   const skill = cyrus?.skills.find(item => item.name?.includes('特大冰') && item.combat?.potency === 80);
   const passed = skill?.combat.hitCount === 3
     && JSON.stringify(skill.combat.boostPotencies) === JSON.stringify([90, 105, 130]);
@@ -258,6 +280,17 @@ if (bwikiEquipment) {
   const passed = weapon?.grade === 4.7 && weapon?.stats.elementalAttack === 515 && weapon?.type === '本';
   audit.push({ id: 'inferno-tome-4', passed, actual: weapon ?? null });
   if (!passed) errors.push('固定武器抽查失败：炼狱之书4');
+
+  const beltVariants = bwikiEquipment.accessories
+    .filter(item => item.names.zhCN === '必敏腰带1')
+    .map(item => ({ server: item.server, critical: item.stats.critical }))
+    .sort((a, b) => a.server.localeCompare(b.server));
+  const beltVariantsPassed = JSON.stringify(beltVariants) === JSON.stringify([
+    { server: 'china', critical: 20 },
+    { server: 'japan', critical: 10 },
+  ]);
+  audit.push({ id: 'critical-speed-belt-1-variants', passed: beltVariantsPassed, actual: beltVariants });
+  if (!beltVariantsPassed) errors.push('固定装备变体抽查失败：必敏腰带1');
 }
 
 if (bwikiBosses) {

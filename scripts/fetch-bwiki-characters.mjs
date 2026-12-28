@@ -59,6 +59,23 @@ const ATTACK_TYPE_ALIASES = new Map([
   ['暗', '暗'],
 ]);
 
+const SKILL_OWNER_ALIASES = new Map([
+  ['爱格妮娅', '爱格妮雅'],
+  ['爱格妮娅Ex', '爱格妮雅Ex'],
+  ['蒂特蕾娜', '迪特蕾娜'],
+  ['多尔西尼亚', '多尔茜尼娅'],
+  ['加特尔德', '加特露德'],
+  ['拉尔柯', '拉尔戈'],
+  ['玛格诺利亚', '马格诺利亚'],
+  ['欧修提', '欧修缇'],
+  ['斯特雷伯格', '斯特雷博格'],
+  ['修吉布', '休吉普'],
+  ['グロッサム', '戈洛萨姆'],
+  ['ニヴェル', '尼维尔'],
+  ['ヒュージブ', '休吉普'],
+  ['ルメール', '露梅尔'],
+]);
+
 function splitList(value) {
   return value ? value.split(/[,，]/).map(item => item.trim()).filter(Boolean) : [];
 }
@@ -171,11 +188,9 @@ function parseSkill(fields, source) {
   const boostEffect = cleanText(fields.威力强化效果国服) ?? cleanText(fields.威力强化效果日服);
   const traits = splitList(fields.特性);
   const name = cleanText(fields.名称国服) ?? cleanText(fields.名称日服) ?? cleanText(fields.名称);
-  const owner = cleanText(fields.拥有者) ?? source.pageTitle;
   const sequence = numberOrNull(fields.角色技能序号);
   const japaneseName = cleanText(fields.名称日服);
   return {
-    id: stableId('bwiki-skill', `${owner}|${sequence ?? ''}|${japaneseName ?? name}|${fields.状态 ?? ''}`),
     sequence,
     relatedSequence: numberOrNull(fields.关联技能序号),
     name,
@@ -284,13 +299,14 @@ async function fetchSkills() {
   const failures = [];
 
   for (const revision of revisions) {
-    if (!revision.content) {
+    if (revision.content == null) {
       failures.push({ page: revision.title, reason: 'missing-content' });
       continue;
     }
     const blocks = parseTemplateBlocks(revision.content, '角色技能数据');
     if (!blocks.length) continue;
-    const owner = cleanText(blocks[0].拥有者);
+    const sourceOwner = cleanText(blocks[0].拥有者);
+    const owner = SKILL_OWNER_ALIASES.get(sourceOwner) ?? sourceOwner;
     if (!owner) {
       failures.push({ page: revision.title, reason: 'missing-owner' });
       continue;
@@ -375,7 +391,13 @@ for (const character of characters) {
   const skills = skillData.byOwner.get(character.names.zhCN)
     ?? skillData.byOwner.get(character.pageTitle)
     ?? [];
-  character.skills = skills;
+  character.skills = skills.map(skill => ({
+    ...skill,
+    id: stableId(
+      'bwiki-skill',
+      `${character.id}|${skill.sequence ?? ''}|${skill.japaneseName ?? skill.name}|${skill.state ?? ''}`,
+    ),
+  }));
   if (skills.length) {
     matchedSkillOwners.add(character.names.zhCN);
     matchedSkillOwners.add(character.pageTitle);
