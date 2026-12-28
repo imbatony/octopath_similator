@@ -10,7 +10,8 @@
       "server": "Global/JP",
       "files": {
         "characters": "data/characters_enhanced_v3.json",
-        "japaneseNames": "data/characters_jp.json"
+        "japaneseNames": "data/characters_jp.json",
+        "accessories": "data/accessories.json"
       }
     },
     "bwiki": {

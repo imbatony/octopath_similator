@@ -29,3 +29,19 @@ test('fixed audit characters are mapped to their Chinese names', () => {
     assert.equal(crosswalk.matches.find(match => match.vixayId === id)?.names.zhCN, chineseName);
   }
 });
+
+test('CC0 data has stable unique skill IDs and expected coverage', () => {
+  const data = readJson('data/sources/vixay/characters.json');
+  const ids = data.characters.flatMap(character =>
+    Object.values(character.skills).flat().map(skill => skill.id));
+  assert.equal(data.characters.length, 244);
+  assert.equal(ids.length, 3743);
+  assert.equal(new Set(ids).size, ids.length);
+});
+
+test('CC0 accessory IDs are unique', () => {
+  const data = readJson('data/sources/vixay/accessories.json');
+  const ids = data.accessories.map(accessory => accessory.id);
+  assert.equal(data.accessories.length, 415);
+  assert.equal(new Set(ids).size, ids.length);
+});

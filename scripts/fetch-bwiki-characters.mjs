@@ -1,9 +1,16 @@
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import {
   DATA_LICENSE,
+  chunk,
+  fetchAllPages,
   fetchJson,
+  fetchRevisions,
+  firstValue,
   numberOrNull,
+  parseTemplateBlocks,
   sleep,
+  stableId,
   writeJson,
 } from './lib/bwiki.mjs';
 
@@ -20,69 +27,373 @@ const PROPERTIES = [
   '角色日服上线时间',
 ];
 
-function firstValue(printouts, key) {
-  const value = printouts[key]?.[0];
-  if (value == null) return null;
-  if (typeof value === 'object') {
-    if (value.raw != null) return String(value.raw).trim();
-    if (value.fulltext != null) return String(value.fulltext).trim();
-    if (value.timestamp != null) return new Date(value.timestamp * 1000).toISOString().slice(0, 10);
-  }
-  return String(value).trim();
-}
+const STAT_FIELDS = {
+  HP: 'hp',
+  SP: 'sp',
+  ATK: 'physicalAttack',
+  DEF: 'physicalDefense',
+  MAG: 'elementalAttack',
+  MDEF: 'elementalDefense',
+  CRT: 'critical',
+  SPD: 'speed',
+};
+
+const ATTACK_TYPE_ALIASES = new Map([
+  ['剣', '剑'],
+  ['槍', '枪'],
+  ['短剣', '短剑'],
+  ['斧', '斧'],
+  ['弓', '弓'],
+  ['杖', '杖'],
+  ['本', '本'],
+  ['書', '本'],
+  ['扇', '扇'],
+  ['火', '火'],
+  ['氷', '冰'],
+  ['冰', '冰'],
+  ['雷', '雷'],
+  ['風', '风'],
+  ['风', '风'],
+  ['光', '光'],
+  ['闇', '暗'],
+  ['暗', '暗'],
+]);
 
 function splitList(value) {
   return value ? value.split(/[,，]/).map(item => item.trim()).filter(Boolean) : [];
 }
 
-const query = [
-  '[[角色序号::+]]',
-  ...PROPERTIES.map(property => `?${property}`),
-  'sort=角色序号',
-  'order=asc',
-  'limit=500',
-].join('|');
+function cleanText(value) {
+  if (!value) return null;
+  return value
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/\r/g, '')
+    .trim() || null;
+}
 
-const characters = [];
-let offset = 0;
-do {
-  const data = await fetchJson({
-    action: 'ask',
-    query: `${query}|offset=${offset}`,
-  });
-  const results = Object.values(data.query.results);
-  for (const result of results) {
-    const printouts = result.printouts;
-    const serial = numberOrNull(firstValue(printouts, '角色序号'));
-    characters.push({
-      id: serial == null ? `bwiki-title:${result.fulltext}` : `bwiki-character:${serial}`,
-      serial,
-      pageTitle: result.fulltext,
-      names: {
-        zhCN: firstValue(printouts, '角色名称国服') ?? result.fulltext,
-        ja: firstValue(printouts, '角色名称日服'),
-      },
-      job: firstValue(printouts, '角色职业'),
-      influence: firstValue(printouts, '角色影响力'),
-      starRating: numberOrNull(firstValue(printouts, '角色初始星级')),
-      obtainedFromChina: firstValue(printouts, '角色入手方法国服'),
-      breakthroughWeaknesses: splitList(firstValue(printouts, '角色突破弱点')),
-      releaseDates: {
-        china: firstValue(printouts, '角色国服上线时间'),
-        japan: firstValue(printouts, '角色日服上线时间'),
-      },
-      sourceUrl: result.fullurl,
+function parseLuaObject(body, name) {
+  const match = body.match(new RegExp(`${name}=\\{([^}]*)\\}`));
+  if (!match) return null;
+  const values = {};
+  for (const pair of match[1].matchAll(/(\w+)="([^"]*)"/g)) {
+    values[pair[1]] = numberOrNull(pair[2]);
+  }
+  return values;
+}
+
+function normalizeStats(values) {
+  if (!values) return null;
+  const stats = {};
+  for (const [source, target] of Object.entries(STAT_FIELDS)) {
+    stats[target] = values[source] ?? null;
+  }
+  return stats;
+}
+
+function parseStatsModule(wikitext) {
+  const statsBySerial = new Map();
+  for (const match of wikitext.matchAll(/\{owner_order="(\d+)"/g)) {
+    const start = match.index;
+    let depth = 0;
+    let end = -1;
+    for (let index = start; index < wikitext.length; index += 1) {
+      if (wikitext[index] === '{') depth += 1;
+      else if (wikitext[index] === '}') {
+        depth -= 1;
+        if (depth === 0) {
+          end = index + 1;
+          break;
+        }
+      }
+    }
+    if (end < 0) continue;
+    const body = wikitext.slice(start, end);
+    const japanese = parseLuaObject(body, 'Data_jp') ?? {};
+    const china = parseLuaObject(body, 'Data_cn') ?? {};
+    const merged = { ...japanese, ...china };
+    const baseValues = {};
+    const maxValues = {};
+    for (const [key, value] of Object.entries(merged)) {
+      if (key.startsWith('Base')) baseValues[key.slice(4)] = value;
+      if (key.startsWith('MAX')) maxValues[key.slice(3)] = value;
+    }
+    statsBySerial.set(Number(match[1]), {
+      base: normalizeStats(baseValues),
+      max: normalizeStats(maxValues),
+      sourceSet: Object.keys(china).length ? 'china-over-japan' : 'japan',
     });
   }
-  offset += results.length;
-  if (results.length === 500) await sleep(500);
-  else break;
-} while (true);
+  return statsBySerial;
+}
 
-characters.sort((a, b) => (a.serial ?? Number.MAX_SAFE_INTEGER) - (b.serial ?? Number.MAX_SAFE_INTEGER));
+function parseCombat(description, boostEffect, traits) {
+  const potency = description?.match(/威力\s*(\d+)/)?.[1];
+  if (!potency) return null;
+
+  const attackTypes = traits
+    .map(trait => ATTACK_TYPE_ALIASES.get(trait))
+    .filter(Boolean);
+  const explicitHits = description.match(/(\d+)\s*次/)?.[1];
+  const eachHits = description.match(/各\s*(\d+)\s*次/)?.[1];
+  const hitsPerType = eachHits ? Number(eachHits) : null;
+  const hitCount = explicitHits
+    ? Number(explicitHits)
+    : hitsPerType && attackTypes.length
+      ? hitsPerType * attackTypes.length
+      : 1;
+  const boostPotencies = boostEffect?.includes('威力')
+    ? [...boostEffect.matchAll(/\d+/g)].map(match => Number(match[0]))
+    : [];
+
+  let target = null;
+  if (/随机/.test(description)) target = 'random';
+  else if (/全体敌人|敌方全体/.test(description)) target = 'all-enemies';
+  else if (/敌方单体|单个敌人|敌人单体/.test(description)) target = 'single-enemy';
+
+  let damageType = null;
+  if (/物理攻击/.test(description)) damageType = 'physical';
+  else if (/属性攻击|魔法攻击/.test(description)) damageType = 'elemental';
+
+  return {
+    damageType,
+    attackTypes,
+    target,
+    hitCount,
+    hitsPerType,
+    potency: Number(potency),
+    boostPotencies,
+  };
+}
+
+function parseSkill(fields, source) {
+  const description = cleanText(fields.描述国服) ?? cleanText(fields.描述日服);
+  const boostEffect = cleanText(fields.威力强化效果国服) ?? cleanText(fields.威力强化效果日服);
+  const traits = splitList(fields.特性);
+  const name = cleanText(fields.名称国服) ?? cleanText(fields.名称日服) ?? cleanText(fields.名称);
+  const owner = cleanText(fields.拥有者) ?? source.pageTitle;
+  const sequence = numberOrNull(fields.角色技能序号);
+  const japaneseName = cleanText(fields.名称日服);
+  return {
+    id: stableId('bwiki-skill', `${owner}|${sequence ?? ''}|${japaneseName ?? name}|${fields.状态 ?? ''}`),
+    sequence,
+    relatedSequence: numberOrNull(fields.关联技能序号),
+    name,
+    japaneseName,
+    type: cleanText(fields.类型),
+    traits,
+    state: cleanText(fields.状态),
+    spCost: numberOrNull(fields.消耗SP),
+    description,
+    boostEffect,
+    upgrades: [
+      {
+        effect: cleanText(fields.能力强化效果国服) ?? cleanText(fields.能力强化效果日服),
+        requirement: cleanText(fields.强化学习条件国服) ?? cleanText(fields.强化学习条件日服),
+      },
+      {
+        effect: cleanText(fields.能力强化效果2国服) ?? cleanText(fields.能力强化效果2日服),
+        requirement: cleanText(fields.强化学习条件2国服) ?? cleanText(fields.强化学习条件2日服),
+      },
+    ].filter(upgrade => upgrade.effect || upgrade.requirement),
+    learnRequirement: cleanText(fields.习得条件国服) ?? cleanText(fields.习得条件日服),
+    relatedSkill: cleanText(fields.关联技能),
+    combat: parseCombat(description, boostEffect, traits),
+    source,
+  };
+}
+
+async function fetchCharacterIndex() {
+  const cachedFile = resolve('data/sources/bwiki/characters.json');
+  if (existsSync(cachedFile)) {
+    const cached = JSON.parse(readFileSync(cachedFile, 'utf8'));
+    if (cached.characters?.length) {
+      return cached.characters.map(character => ({
+        id: character.id,
+        serial: character.serial,
+        pageTitle: character.pageTitle,
+        names: character.names,
+        job: character.job,
+        influence: character.influence,
+        starRating: character.starRating,
+        obtainedFromChina: character.obtainedFromChina,
+        breakthroughWeaknesses: character.breakthroughWeaknesses,
+        releaseDates: character.releaseDates,
+        sourceUrl: character.sourceUrl,
+      }));
+    }
+  }
+
+  const query = [
+    '[[角色序号::+]]',
+    ...PROPERTIES.map(property => `?${property}`),
+    'sort=角色序号',
+    'order=asc',
+    'limit=500',
+  ].join('|');
+
+  const characters = [];
+  let offset = 0;
+  do {
+    const data = await fetchJson({ action: 'ask', query: `${query}|offset=${offset}` });
+    const results = Object.values(data.query.results);
+    for (const result of results) {
+      const printouts = result.printouts;
+      const serial = numberOrNull(firstValue(printouts, '角色序号'));
+      characters.push({
+        id: serial == null ? `bwiki-title:${result.fulltext}` : `bwiki-character:${serial}`,
+        serial,
+        pageTitle: result.fulltext,
+        names: {
+          zhCN: firstValue(printouts, '角色名称国服') ?? result.fulltext,
+          ja: firstValue(printouts, '角色名称日服'),
+        },
+        job: firstValue(printouts, '角色职业'),
+        influence: firstValue(printouts, '角色影响力'),
+        starRating: numberOrNull(firstValue(printouts, '角色初始星级')),
+        obtainedFromChina: firstValue(printouts, '角色入手方法国服'),
+        breakthroughWeaknesses: splitList(firstValue(printouts, '角色突破弱点'))
+          .map(item => item === '书' ? '本' : item === '扇子' ? '扇' : item),
+        releaseDates: {
+          china: firstValue(printouts, '角色国服上线时间'),
+          japan: firstValue(printouts, '角色日服上线时间'),
+        },
+        sourceUrl: result.fullurl,
+      });
+    }
+    offset += results.length;
+    if (results.length === 500) await sleep(250);
+    else break;
+  } while (true);
+  return characters.sort((a, b) => a.serial - b.serial);
+}
+
+async function fetchStats() {
+  const payload = await fetchJson({
+    action: 'parse',
+    page: '模块:角色属性数据',
+    prop: 'wikitext',
+  });
+  return parseStatsModule(payload.parse.wikitext['*']);
+}
+
+async function fetchSkills() {
+  const pages = await fetchAllPages('Data/');
+  const revisions = await fetchRevisions(pages);
+  const byOwner = new Map();
+  const failures = [];
+
+  for (const revision of revisions) {
+    if (!revision.content) {
+      failures.push({ page: revision.title, reason: 'missing-content' });
+      continue;
+    }
+    const blocks = parseTemplateBlocks(revision.content, '角色技能数据');
+    if (!blocks.length) continue;
+    const owner = cleanText(blocks[0].拥有者);
+    if (!owner) {
+      failures.push({ page: revision.title, reason: 'missing-owner' });
+      continue;
+    }
+    const group = byOwner.get(owner) ?? new Map();
+    for (const fields of blocks) {
+      const skill = parseSkill(fields, {
+        pageTitle: revision.title,
+        pageId: revision.pageId,
+        revisionId: revision.revisionId,
+      });
+      const key = `${skill.sequence}|${skill.japaneseName}|${skill.type}|${skill.state}`;
+      const previous = group.get(key);
+      if (!previous || (!previous.name && skill.name) || (!previous.description && skill.description)) {
+        group.set(key, skill);
+      }
+    }
+    byOwner.set(owner, group);
+  }
+
+  return {
+    pageCount: pages.length,
+    byOwner: new Map([...byOwner].map(([owner, skills]) => [
+      owner,
+      [...skills.values()].sort((a, b) => (a.sequence ?? 999) - (b.sequence ?? 999)),
+    ])),
+    failures,
+  };
+}
+
+async function fetchImages(characters) {
+  const expected = [];
+  for (const character of characters) {
+    expected.push({
+      characterId: character.id,
+      locale: 'zhCN',
+      title: `文件:角色立绘-角色编号${character.serial}-cn.png`,
+    });
+    expected.push({
+      characterId: character.id,
+      locale: 'ja',
+      title: `文件:角色立绘-角色编号${character.serial}.png`,
+    });
+  }
+  const byTitle = new Map(expected.map(item => [item.title, item]));
+  const byCharacter = new Map();
+
+  for (const batch of chunk(expected, 50)) {
+    const payload = await fetchJson({
+      action: 'query',
+      titles: batch.map(item => item.title).join('|'),
+      prop: 'imageinfo',
+      iiprop: 'url|mime|size',
+      iiurlwidth: '200',
+    });
+    for (const page of Object.values(payload.query.pages)) {
+      const expectedImage = byTitle.get(page.title);
+      const info = page.imageinfo?.[0];
+      if (!expectedImage || !info) continue;
+      const images = byCharacter.get(expectedImage.characterId) ?? {};
+      images[expectedImage.locale] = {
+        thumbnailUrl: info.thumburl ?? info.url,
+        filePageUrl: info.descriptionurl,
+        width: info.width,
+        height: info.height,
+      };
+      byCharacter.set(expectedImage.characterId, images);
+    }
+    await sleep(500);
+  }
+  return byCharacter;
+}
+
+const characters = await fetchCharacterIndex();
+const statsBySerial = await fetchStats();
+const skillData = await fetchSkills();
+const imagesByCharacter = await fetchImages(characters);
+
+const matchedSkillOwners = new Set();
+for (const character of characters) {
+  character.stats = statsBySerial.get(character.serial) ?? null;
+  const skills = skillData.byOwner.get(character.names.zhCN)
+    ?? skillData.byOwner.get(character.pageTitle)
+    ?? [];
+  character.skills = skills;
+  if (skills.length) {
+    matchedSkillOwners.add(character.names.zhCN);
+    matchedSkillOwners.add(character.pageTitle);
+  }
+  const images = imagesByCharacter.get(character.id) ?? {};
+  character.media = {
+    thumbnailUrl: images.zhCN?.thumbnailUrl ?? images.ja?.thumbnailUrl ?? null,
+    filePageUrl: images.zhCN?.filePageUrl ?? images.ja?.filePageUrl ?? null,
+    locale: images.zhCN ? 'zhCN' : images.ja ? 'ja' : null,
+  };
+}
+
+const unmatchedSkillOwners = [...skillData.byOwner.keys()]
+  .filter(owner => !matchedSkillOwners.has(owner))
+  .sort((a, b) => a.localeCompare(b, 'zh-CN'));
 
 writeJson(resolve('data/sources/bwiki/characters.json'), {
-  schemaVersion: 1,
+  schemaVersion: 2,
   generatedAt: new Date().toISOString(),
   source: {
     url: 'https://wiki.biligame.com/octopathsp/旅人图鉴',
@@ -93,9 +404,24 @@ writeJson(resolve('data/sources/bwiki/characters.json'), {
   counts: {
     characters: characters.length,
     releasedInChina: characters.filter(character => character.releaseDates.china).length,
-    missingJapaneseNames: characters.filter(character => !character.names.ja).length,
+    withStats: characters.filter(character => character.stats).length,
+    withSkills: characters.filter(character => character.skills.length).length,
+    withThumbnails: characters.filter(character => character.media.thumbnailUrl).length,
+    skillDataPages: skillData.pageCount,
+    unmatchedSkillOwners: unmatchedSkillOwners.length,
+    skillPageFailures: skillData.failures.length,
+  },
+  coverage: {
+    unmatchedSkillOwners,
+    skillPageFailures: skillData.failures,
   },
   characters,
 });
 
-console.log(`已写入 ${characters.length} 名BWiki角色。`);
+console.log({
+  characters: characters.length,
+  withStats: characters.filter(character => character.stats).length,
+  withSkills: characters.filter(character => character.skills.length).length,
+  withThumbnails: characters.filter(character => character.media.thumbnailUrl).length,
+  unmatchedSkillOwners: unmatchedSkillOwners.length,
+});

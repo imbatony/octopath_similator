@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { sleep, writeJson } from './lib/bwiki.mjs';
+import { sleep, stableId, writeJson } from './lib/bwiki.mjs';
 
 const COMMIT = '3b81d00193eb09a7ba9d0f4411ab634337888e29';
 const RAW_BASE = `https://raw.githubusercontent.com/vixay/cotc/${COMMIT}/data`;
@@ -41,6 +41,21 @@ const japaneseByEnglishName = new Map(
 
 const characters = enhancedData.characters.map(character => {
   const japanese = japaneseByEnglishName.get(character.name);
+  const skills = Object.fromEntries(
+    Object.entries(character.skills_full ?? {}).map(([category, entries]) => [
+      category,
+      [...new Map(entries.map(skill => {
+        const key = `${skill.name ?? ''}|${skill.description ?? ''}|${skill.sp_cost ?? ''}`;
+        return [key, {
+          id: stableId('vixay-skill', `${character.id}|${category}|${key}`),
+          name: skill.name || null,
+          description: skill.description || null,
+          spCost: skill.sp_cost,
+          incomplete: !skill.name || !skill.description,
+        }];
+      })).values()],
+    ]),
+  );
   return {
     id: character.id,
     names: {
@@ -62,6 +77,7 @@ const characters = enhancedData.characters.map(character => {
     weapons: character.weapons,
     weaknesses: character.weaknesses,
     stats: character.stats,
+    skills,
   };
 });
 

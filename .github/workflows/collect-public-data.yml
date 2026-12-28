@@ -1,0 +1,35 @@
+name: Collect public data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect BWiki data
+        run: |
+          node scripts/fetch-bwiki-characters.mjs
+          node scripts/fetch-bwiki-equipment.mjs
+          node scripts/fetch-bwiki-bosses.mjs
+      - name: Validate data
+        run: node scripts/validate-data.mjs
+      - name: Run tests
+        run: node --test
+      - name: Upload generated data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-data
+          if-no-files-found: error
+          path: |
+            data/sources/bwiki/*.json
+            data/reports/validation.json

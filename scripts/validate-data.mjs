@@ -4,62 +4,158 @@ import { writeJson } from './lib/bwiki.mjs';
 
 const readJson = file => JSON.parse(readFileSync(resolve(file), 'utf8'));
 const readJsonIfExists = file => existsSync(resolve(file)) ? readJson(file) : null;
+
 const vixayCharacters = readJsonIfExists('data/sources/vixay/characters.json');
+const vixayAccessories = readJsonIfExists('data/sources/vixay/accessories.json');
 const bwikiCharacters = readJsonIfExists('data/sources/bwiki/characters.json');
+const bwikiEquipment = readJsonIfExists('data/sources/bwiki/equipment.json');
+const bwikiBosses = readJsonIfExists('data/sources/bwiki/bosses.json');
 const crosswalk = readJsonIfExists('data/characters/crosswalk.json');
 
 const errors = [];
 const warnings = [];
 const seenByKind = new Map();
-const addUnique = (kind, item) => {
+const addUnique = (kind, id) => {
   const seen = seenByKind.get(kind) ?? new Set();
-  if (seen.has(item.id)) errors.push(`${kind} ID重复：${item.id}`);
-  seen.add(item.id);
+  if (seen.has(id)) errors.push(`${kind} ID重复：${id}`);
+  seen.add(id);
   seenByKind.set(kind, seen);
 };
 
-const jobs = new Set(['Warrior', 'Merchant', 'Thief', 'Apothecary', 'Hunter', 'Cleric', 'Scholar', 'Dancer']);
-if (vixayCharacters) {
+const finitePositive = value => Number.isFinite(value) && value > 0;
+const finiteNonNegative = value => Number.isFinite(value) && value >= 0;
+
+const englishJobs = new Set(['Warrior', 'Merchant', 'Thief', 'Apothecary', 'Hunter', 'Cleric', 'Scholar', 'Dancer']);
+if (!vixayCharacters) {
+  errors.push('缺少CC0角色数据');
+} else {
   for (const character of vixayCharacters.characters) {
-    addUnique('CC0角色', character);
+    addUnique('CC0角色', character.id);
     if (!character.names.en) errors.push(`CC0角色缺少英文名：${character.id}`);
     if (!character.names.ja) warnings.push(`CC0角色缺少日文名：${character.names.en}`);
-    if (!jobs.has(character.job)) errors.push(`CC0角色职业异常：${character.names.en} (${character.job})`);
+    if (!englishJobs.has(character.job)) errors.push(`CC0角色职业异常：${character.names.en} (${character.job})`);
     if (![3, 4, 5].includes(character.starRating)) errors.push(`CC0角色星级异常：${character.names.en} (${character.starRating})`);
-    const baseStats = character.stats?.base;
-    if (!baseStats) {
-      errors.push(`CC0角色缺少base属性：${character.names.en}`);
-    } else {
-      for (const [stat, value] of Object.entries(baseStats)) {
-        if (!Number.isFinite(value) || value <= 0) errors.push(`CC0角色属性异常：${character.names.en}.base.${stat}=${value}`);
-      }
-    }
-    const maxStats = character.stats?.max;
-    if (maxStats) {
-      const values = Object.values(maxStats);
+    for (const [tier, stats] of Object.entries(character.stats ?? {})) {
+      const values = Object.values(stats);
       const present = values.filter(value => value != null);
       if (present.length > 0 && present.length < values.length) {
-        errors.push(`CC0角色max属性部分缺失：${character.names.en}`);
+        errors.push(`CC0角色${tier}属性部分缺失：${character.names.en}`);
       }
-      for (const [stat, value] of Object.entries(maxStats)) {
-        if (value != null && (!Number.isFinite(value) || value <= 0)) {
-          errors.push(`CC0角色属性异常：${character.names.en}.max.${stat}=${value}`);
+      for (const [stat, value] of Object.entries(stats)) {
+        if (value != null && !finitePositive(value)) {
+          errors.push(`CC0角色属性异常：${character.names.en}.${tier}.${stat}=${value}`);
+        }
+      }
+    }
+    for (const [category, skills] of Object.entries(character.skills ?? {})) {
+      for (const skill of skills) {
+        addUnique('CC0技能', skill.id);
+        if (!skill.name) errors.push(`CC0技能缺少名称：${character.names.en}.${category}.${skill.id}`);
+        else if (!skill.description) warnings.push(`CC0技能缺少描述：${character.names.en}.${category}.${skill.name}`);
+        if (skill.spCost != null && !finiteNonNegative(skill.spCost)) {
+          errors.push(`CC0技能SP异常：${skill.id}=${skill.spCost}`);
         }
       }
     }
   }
 }
 
-const bwikiJobs = new Set(['剑士', '商人', '游侠', '药师', '猎人', '星官', '学者', '舞者']);
-if (bwikiCharacters) {
+if (!vixayAccessories) {
+  errors.push('缺少CC0饰品数据');
+} else {
+  for (const accessory of vixayAccessories.accessories) {
+    addUnique('CC0饰品', accessory.id);
+    if (!accessory.name) errors.push(`CC0饰品缺少名称：${accessory.id}`);
+    for (const [stat, value] of Object.entries(accessory.stats)) {
+      if (!finiteNonNegative(value)) errors.push(`CC0饰品属性异常：${accessory.name}.${stat}=${value}`);
+    }
+    for (const effect of accessory.effects) {
+      if (!effect.description) errors.push(`CC0饰品效果缺少描述：${accessory.name}`);
+    }
+  }
+}
+
+const chineseJobs = new Set(['剑士', '商人', '游侠', '药师', '猎人', '星官', '学者', '舞者']);
+const bwikiById = new Map();
+if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
+  errors.push('缺少完整BWiki角色数据（需要schemaVersion 2）');
+} else {
   for (const character of bwikiCharacters.characters) {
-    addUnique('BWiki角色', character);
-    if (!character.names.zhCN) errors.push(`BWiki角色缺少中文名：${character.id}`);
-    if (!character.names.ja) warnings.push(`BWiki角色缺少日文名：${character.names.zhCN}`);
-    if (!bwikiJobs.has(character.job)) errors.push(`BWiki角色职业异常：${character.names.zhCN} (${character.job})`);
+    bwikiById.set(character.id, character);
+    addUnique('BWiki角色', character.id);
+    if (!character.names.zhCN || !character.names.ja) errors.push(`BWiki角色名称缺失：${character.id}`);
+    if (!chineseJobs.has(character.job)) errors.push(`BWiki角色职业异常：${character.names.zhCN} (${character.job})`);
     if (![3, 4, 5].includes(character.starRating)) errors.push(`BWiki角色星级异常：${character.names.zhCN} (${character.starRating})`);
     if (!character.sourceUrl?.startsWith('https://wiki.biligame.com/octopathsp/')) {
       errors.push(`BWiki角色来源链接异常：${character.names.zhCN}`);
+    }
+    if (bwikiCharacters.schemaVersion >= 2) {
+      if (!character.stats) warnings.push(`BWiki角色缺少属性：${character.names.zhCN}`);
+      for (const [tier, stats] of Object.entries(character.stats ?? {})) {
+        if (tier === 'sourceSet') continue;
+        for (const [stat, value] of Object.entries(stats ?? {})) {
+          if (value != null && !finitePositive(value)) {
+            errors.push(`BWiki角色属性异常：${character.names.zhCN}.${tier}.${stat}=${value}`);
+          }
+        }
+      }
+      for (const skill of character.skills) {
+        addUnique('BWiki技能', skill.id);
+        if (!skill.name || !skill.description) errors.push(`BWiki技能缺少名称或描述：${skill.id}`);
+        if (skill.combat) {
+          if (!finitePositive(skill.combat.hitCount) || !finitePositive(skill.combat.potency)) {
+            errors.push(`BWiki技能伤害结构异常：${skill.id}`);
+          }
+          if (skill.combat.boostPotencies.some(value => !finitePositive(value))) {
+            errors.push(`BWiki技能BP威力异常：${skill.id}`);
+          }
+        } else if (skill.description.includes('威力')) {
+          warnings.push(`BWiki技能含威力但未结构化：${character.names.zhCN}.${skill.name}`);
+        }
+      }
+    }
+  }
+}
+
+const equipmentTypes = {
+  weapons: new Set(['剑', '枪', '短剑', '斧', '弓', '杖', '本', '扇']),
+  armor: new Set(['头', '身体']),
+  accessories: new Set(['饰品']),
+};
+if (!bwikiEquipment) {
+  errors.push('缺少BWiki装备数据');
+} else {
+  for (const [category, allowedTypes] of Object.entries(equipmentTypes)) {
+    for (const item of bwikiEquipment[category]) {
+      addUnique('BWiki装备', item.id);
+      if (!item.names.zhCN) errors.push(`BWiki装备缺少中文名：${item.id}`);
+      if (!allowedTypes.has(item.type)) errors.push(`BWiki装备类型异常：${item.names.zhCN} (${item.type})`);
+      for (const [stat, value] of Object.entries(item.stats)) {
+        if (value != null && !finiteNonNegative(value)) {
+          errors.push(`BWiki装备属性异常：${item.names.zhCN}.${stat}=${value}`);
+        }
+      }
+      if (category === 'weapons' && item.grade == null) warnings.push(`BWiki武器缺少Grade：${item.names.zhCN}`);
+      if (item.grade != null && (item.grade < 0 || item.grade > 10)) {
+        errors.push(`BWiki装备Grade异常：${item.names.zhCN} (${item.grade})`);
+      }
+    }
+  }
+}
+
+if (!bwikiBosses) {
+  errors.push('缺少BWiki Boss数据');
+} else {
+  if (bwikiBosses.failures.length) errors.push(`BWiki Boss解析失败：${bwikiBosses.failures.length}页`);
+  for (const boss of bwikiBosses.bosses) {
+    addUnique('BWiki Boss', boss.id);
+    if (!boss.names.zhCN) errors.push(`BWiki Boss缺少中文名：${boss.id}`);
+    if (!boss.weaknessGroups.length) warnings.push(`BWiki Boss缺少弱点：${boss.names.zhCN}`);
+    if (!Object.keys(boss.shields).length) warnings.push(`BWiki Boss缺少盾数：${boss.names.zhCN}`);
+    for (const [difficulty, shield] of Object.entries(boss.shields)) {
+      if (!Number.isSafeInteger(shield) || shield <= 0) {
+        errors.push(`BWiki Boss盾数异常：${boss.names.zhCN}.${difficulty}=${shield}`);
+      }
     }
   }
 }
@@ -74,15 +170,21 @@ const jobMap = {
   Scholar: '学者',
   Dancer: '舞者',
 };
-const auditExpectations = {
-  cyrus: { zhCN: '赛拉斯', ja: 'サイラス', job: '学者', starRating: 5, pAtk: 236, eAtk: 454 },
-  ochette: { zhCN: '欧修缇', ja: 'オーシュット', job: '猎人', starRating: 5, pAtk: 457, eAtk: 220 },
-  auguste: { zhCN: '亚久斯特', ja: 'アーギュスト', job: '游侠', starRating: 5, pAtk: 408, eAtk: 286 },
+const statMap = {
+  hp: 'hp',
+  sp: 'sp',
+  pAtk: 'physicalAttack',
+  pDef: 'physicalDefense',
+  eAtk: 'elementalAttack',
+  eDef: 'elementalDefense',
+  crit: 'critical',
+  spd: 'speed',
 };
+const statDifferences = [];
 const audit = [];
+
 if (crosswalk && vixayCharacters && bwikiCharacters) {
   const vixayById = new Map(vixayCharacters.characters.map(character => [character.id, character]));
-  const bwikiById = new Map(bwikiCharacters.characters.map(character => [character.id, character]));
   const matchedVixayIds = new Set();
   const matchedBwikiIds = new Set();
   for (const match of crosswalk.matches) {
@@ -100,14 +202,32 @@ if (crosswalk && vixayCharacters && bwikiCharacters) {
       errors.push(`交叉映射日文名不一致：${match.vixayId}`);
     }
     if (jobMap[vixayCharacter.job] !== bwikiCharacter.job) {
-      warnings.push(`跨源职业冲突：${match.names.zhCN} (${vixayCharacter.job} / ${bwikiCharacter.job})`);
+      errors.push(`跨源职业冲突：${match.names.zhCN} (${vixayCharacter.job} / ${bwikiCharacter.job})`);
     }
     if (vixayCharacter.starRating !== bwikiCharacter.starRating) {
-      warnings.push(`跨源星级冲突：${match.names.zhCN} (${vixayCharacter.starRating} / ${bwikiCharacter.starRating})`);
+      errors.push(`跨源星级冲突：${match.names.zhCN} (${vixayCharacter.starRating} / ${bwikiCharacter.starRating})`);
+    }
+    if (bwikiCharacter.stats) {
+      const differences = [];
+      for (const tier of ['base', 'max']) {
+        for (const [vixayStat, bwikiStat] of Object.entries(statMap)) {
+          const left = vixayCharacter.stats[tier]?.[vixayStat];
+          const right = bwikiCharacter.stats[tier]?.[bwikiStat];
+          if (left != null && right != null && left !== right) {
+            differences.push({ tier, stat: vixayStat, vixay: left, bwiki: right });
+          }
+        }
+      }
+      if (differences.length) statDifferences.push({ vixayId: match.vixayId, bwikiId: match.bwikiId, differences });
     }
   }
 
-  for (const [id, expected] of Object.entries(auditExpectations)) {
+  const expectations = {
+    cyrus: { zhCN: '赛拉斯', ja: 'サイラス', job: '学者', pAtk: 236, eAtk: 454 },
+    ochette: { zhCN: '欧修缇', ja: 'オーシュット', job: '猎人', pAtk: 457, eAtk: 220 },
+    auguste: { zhCN: '亚久斯特', ja: 'アーギュスト', job: '游侠', pAtk: 408, eAtk: 286 },
+  };
+  for (const [id, expected] of Object.entries(expectations)) {
     const match = crosswalk.matches.find(item => item.vixayId === id);
     const vixayCharacter = vixayById.get(id);
     const bwikiCharacter = match && bwikiById.get(match.bwikiId);
@@ -115,23 +235,61 @@ if (crosswalk && vixayCharacters && bwikiCharacters) {
       zhCN: bwikiCharacter?.names.zhCN,
       ja: bwikiCharacter?.names.ja,
       job: bwikiCharacter?.job,
-      starRating: bwikiCharacter?.starRating,
       pAtk: vixayCharacter?.stats.base.pAtk,
       eAtk: vixayCharacter?.stats.base.eAtk,
     };
     const passed = Object.entries(expected).every(([key, value]) => actual[key] === value);
     audit.push({ id, expected, actual, passed, sourceUrl: bwikiCharacter?.sourceUrl ?? null });
-    if (!passed) errors.push(`固定抽查失败：${id}`);
+    if (!passed) errors.push(`固定角色抽查失败：${id}`);
   }
+}
+
+if (bwikiCharacters?.schemaVersion >= 2) {
+  const cyrus = bwikiCharacters.characters.find(character => character.names.zhCN === '赛拉斯');
+  const skill = cyrus?.skills.find(item => item.name?.includes('特大冰') && item.combat?.potency === 80);
+  const passed = skill?.combat.hitCount === 3
+    && JSON.stringify(skill.combat.boostPotencies) === JSON.stringify([90, 105, 130]);
+  audit.push({ id: 'cyrus-ice-skill', passed, actual: skill?.combat ?? null });
+  if (!passed) errors.push('固定技能抽查失败：赛拉斯特大冰冻魔法');
+}
+
+if (bwikiEquipment) {
+  const weapon = bwikiEquipment.weapons.find(item => item.names.zhCN === '炼狱之书4');
+  const passed = weapon?.grade === 4.7 && weapon?.stats.elementalAttack === 515 && weapon?.type === '本';
+  audit.push({ id: 'inferno-tome-4', passed, actual: weapon ?? null });
+  if (!passed) errors.push('固定武器抽查失败：炼狱之书4');
+}
+
+if (bwikiBosses) {
+  const boss = bwikiBosses.bosses.find(item => item.bossId === 'B037SD');
+  const expectedShields = { RANK1: 15, RANK2: 17, RANK3: 19, EX1: 30, EX2: 32, EX3: 34 };
+  const passed = boss?.names.zhCN === '【宿敌】侠公子亚久斯特'
+    && JSON.stringify(boss.shields) === JSON.stringify(expectedShields);
+  audit.push({ id: 'adversary-auguste', passed, actual: boss ? { name: boss.names.zhCN, shields: boss.shields } : null });
+  if (!passed) errors.push('固定Boss抽查失败：侠公子亚久斯特');
 }
 
 const report = {
   generatedAt: new Date().toISOString(),
   summary: {
     vixayCharacters: vixayCharacters?.characters.length ?? null,
+    vixaySkills: vixayCharacters
+      ? vixayCharacters.characters.reduce(
+          (total, character) => total + Object.values(character.skills ?? {}).flat().length,
+          0,
+        )
+      : null,
+    vixayAccessories: vixayAccessories?.accessories.length ?? null,
     bwikiCharacters: bwikiCharacters?.characters.length ?? null,
+    bwikiCharactersWithStats: bwikiCharacters?.characters.filter(character => character.stats).length ?? null,
+    bwikiCharactersWithSkills: bwikiCharacters?.characters.filter(character => character.skills?.length).length ?? null,
     characterMatches: crosswalk?.matches.length ?? null,
     characterAmbiguous: crosswalk?.ambiguous.length ?? null,
+    bwikiWeapons: bwikiEquipment?.weapons.length ?? null,
+    bwikiArmor: bwikiEquipment?.armor.length ?? null,
+    bwikiAccessories: bwikiEquipment?.accessories.length ?? null,
+    bwikiBosses: bwikiBosses?.bosses.length ?? null,
+    crossSourceStatDifferences: statDifferences.length,
     auditsPassed: audit.filter(item => item.passed).length,
     auditsTotal: audit.length,
     errors: errors.length,
@@ -139,8 +297,10 @@ const report = {
   },
   errors,
   warnings,
+  statDifferences,
   audit,
 };
+
 writeJson(resolve('data/reports/validation.json'), report);
 console.log(report.summary);
 if (errors.length) {
