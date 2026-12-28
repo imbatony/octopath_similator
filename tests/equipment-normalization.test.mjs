@@ -52,8 +52,7 @@ test('keeps same-name Chinese and Japanese stat variants separate', () => {
   assert.equal(actual.length, 2);
   assert.equal(new Set(actual.map(item => item.id)).size, 2);
   assert.deepEqual(
-    actual.map(item => ({ server: item.server, critical: item.stats.critical }))
-      .sort((a, b) => a.server.localeCompare(b.server)),
+    actual.map(item => ({ server: item.server, critical: item.stats.critical })),
     [
       { server: 'china', critical: 20 },
       { server: 'japan', critical: 10 },

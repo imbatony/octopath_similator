@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T17:50:38.120Z",
+  "generatedAt": "2026-12-28T17:54:12.032Z",
   "source": {
     "name": "歧路旅人：大陆的霸者 BWIKI",
     "url": "https://wiki.biligame.com/octopathsp/",
@@ -67258,38 +67258,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-a40904a7dccf3dae",
-      "category": "首饰",
-      "sourcePage": "必敏のベルトⅠ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BF%85%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A0",
-      "names": {
-        "zhCN": "必敏腰带1",
-        "ja": "必敏のベルトⅠ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 0,
-        "elementalAttack": 0,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 10,
-        "speed": 10,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "NPC"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-666c5251ba9b3b6c",
       "category": "首饰",
       "sourcePage": "必敏腰带1",
@@ -67319,6 +67287,38 @@
         "NPC"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-a40904a7dccf3dae",
+      "category": "首饰",
+      "sourcePage": "必敏のベルトⅠ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BF%85%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A0",
+      "names": {
+        "zhCN": "必敏腰带1",
+        "ja": "必敏のベルトⅠ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 0,
+        "elementalAttack": 0,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 10,
+        "speed": 10,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "NPC"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -67386,38 +67386,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-03f0a588ac198f60",
-      "category": "首饰",
-      "sourcePage": "必敏のベルトⅣ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BF%85%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A3",
-      "names": {
-        "zhCN": "必敏腰带4",
-        "ja": "必敏のベルトⅣ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 0,
-        "elementalAttack": 0,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 40,
-        "speed": 40,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "其他"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-f606612e0ebe1608",
       "category": "首饰",
       "sourcePage": "必敏腰带4",
@@ -67447,6 +67415,38 @@
         "其他"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-03f0a588ac198f60",
+      "category": "首饰",
+      "sourcePage": "必敏のベルトⅣ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BF%85%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A3",
+      "names": {
+        "zhCN": "必敏腰带4",
+        "ja": "必敏のベルトⅣ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 0,
+        "elementalAttack": 0,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 40,
+        "speed": 40,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "其他"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -67881,38 +67881,6 @@
       ]
     },
     {
-      "id": "bwiki-equipment-126cae2d74ba0168",
-      "category": "首饰",
-      "sourcePage": "不屈の眼帯",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%B8%8D%E5%B1%88%E3%81%AE%E7%9C%BC%E5%B8%AF",
-      "names": {
-        "zhCN": "不屈的眼罩",
-        "ja": "不屈の眼帯",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 60,
-        "elementalAttack": 0,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 60,
-        "speed": 40,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "觉醒"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-62061598e4f3c009",
       "category": "首饰",
       "sourcePage": "不屈的眼罩",
@@ -67942,6 +67910,38 @@
         "觉醒"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-126cae2d74ba0168",
+      "category": "首饰",
+      "sourcePage": "不屈の眼帯",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%B8%8D%E5%B1%88%E3%81%AE%E7%9C%BC%E5%B8%AF",
+      "names": {
+        "zhCN": "不屈的眼罩",
+        "ja": "不屈の眼帯",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 60,
+        "elementalAttack": 0,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 60,
+        "speed": 40,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "觉醒"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -72966,38 +72966,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-e206ea9647ba4398",
-      "category": "首饰",
-      "sourcePage": "撃敏のベルトⅠ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A0",
-      "names": {
-        "zhCN": "击敏腰带1",
-        "ja": "撃敏のベルトⅠ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 10,
-        "elementalAttack": 0,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 0,
-        "speed": 10,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "NPC"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-fed05fa2bba88e08",
       "category": "首饰",
       "sourcePage": "击敏腰带1",
@@ -73030,13 +72998,13 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-e02ce9cb2e7f7b89",
+      "id": "bwiki-equipment-e206ea9647ba4398",
       "category": "首饰",
-      "sourcePage": "撃敏のベルトⅡ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A1",
+      "sourcePage": "撃敏のベルトⅠ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A0",
       "names": {
-        "zhCN": "击敏腰带2",
-        "ja": "撃敏のベルトⅡ",
+        "zhCN": "击敏腰带1",
+        "ja": "撃敏のベルトⅠ",
         "en": null
       },
       "type": "饰品",
@@ -73044,19 +73012,19 @@
       "level": 1,
       "grade": null,
       "stats": {
-        "physicalAttack": 20,
+        "physicalAttack": 10,
         "elementalAttack": 0,
         "physicalDefense": 0,
         "elementalDefense": 0,
         "critical": 0,
-        "speed": 20,
+        "speed": 10,
         "hp": 0,
         "sp": 0
       },
       "effects": [],
       "series": null,
       "acquisition": [
-        "NPC,宝箱"
+        "NPC"
       ],
       "server": "japan",
       "aliases": []
@@ -73094,13 +73062,13 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-55966d233ad94e7f",
+      "id": "bwiki-equipment-e02ce9cb2e7f7b89",
       "category": "首饰",
-      "sourcePage": "撃敏のベルトⅤ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A4",
+      "sourcePage": "撃敏のベルトⅡ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A1",
       "names": {
-        "zhCN": "击敏腰带5",
-        "ja": "撃敏のベルトⅤ",
+        "zhCN": "击敏腰带2",
+        "ja": "撃敏のベルトⅡ",
         "en": null
       },
       "type": "饰品",
@@ -73108,19 +73076,19 @@
       "level": 1,
       "grade": null,
       "stats": {
-        "physicalAttack": 50,
+        "physicalAttack": 20,
         "elementalAttack": 0,
         "physicalDefense": 0,
         "elementalDefense": 0,
         "critical": 0,
-        "speed": 50,
+        "speed": 20,
         "hp": 0,
         "sp": 0
       },
       "effects": [],
       "series": null,
       "acquisition": [
-        "兑换所"
+        "NPC,宝箱"
       ],
       "server": "japan",
       "aliases": []
@@ -73158,6 +73126,38 @@
       "aliases": []
     },
     {
+      "id": "bwiki-equipment-55966d233ad94e7f",
+      "category": "首饰",
+      "sourcePage": "撃敏のベルトⅤ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A4",
+      "names": {
+        "zhCN": "击敏腰带5",
+        "ja": "撃敏のベルトⅤ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 50,
+        "elementalAttack": 0,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 0,
+        "speed": 50,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "兑换所"
+      ],
+      "server": "japan",
+      "aliases": []
+    },
+    {
       "id": "bwiki-equipment-f770c93173eb0881",
       "category": "首饰",
       "sourcePage": "击耐祛除符",
@@ -73185,6 +73185,38 @@
       "series": null,
       "acquisition": [
         "NPC"
+      ],
+      "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-33d64e5f88aca102",
+      "category": "首饰",
+      "sourcePage": "击耐腰带1",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%87%BB%E8%80%90%E8%85%B0%E5%B8%A61",
+      "names": {
+        "zhCN": "击耐腰带1",
+        "ja": "撃耐のベルトⅠ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 20,
+        "elementalAttack": 0,
+        "physicalDefense": 20,
+        "elementalDefense": 0,
+        "critical": 0,
+        "speed": 0,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "NPC,宝箱"
       ],
       "server": "china",
       "aliases": []
@@ -73219,38 +73251,6 @@
         "NPC,宝箱"
       ],
       "server": "japan",
-      "aliases": []
-    },
-    {
-      "id": "bwiki-equipment-33d64e5f88aca102",
-      "category": "首饰",
-      "sourcePage": "击耐腰带1",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%87%BB%E8%80%90%E8%85%B0%E5%B8%A61",
-      "names": {
-        "zhCN": "击耐腰带1",
-        "ja": "撃耐のベルトⅠ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 20,
-        "elementalAttack": 0,
-        "physicalDefense": 20,
-        "elementalDefense": 0,
-        "critical": 0,
-        "speed": 0,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "NPC,宝箱"
-      ],
-      "server": "china",
       "aliases": []
     },
     {
@@ -73318,38 +73318,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-823b491171acab4c",
-      "category": "首饰",
-      "sourcePage": "撃耐のベルトⅣ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E8%80%90%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A3",
-      "names": {
-        "zhCN": "击耐腰带4",
-        "ja": "撃耐のベルトⅣ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 40,
-        "elementalAttack": 0,
-        "physicalDefense": 40,
-        "elementalDefense": 0,
-        "critical": 0,
-        "speed": 0,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "其他"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-c710c6171f78021e",
       "category": "首饰",
       "sourcePage": "击耐腰带4",
@@ -73379,6 +73347,38 @@
         "其他"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-823b491171acab4c",
+      "category": "首饰",
+      "sourcePage": "撃耐のベルトⅣ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%92%83%E8%80%90%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A3",
+      "names": {
+        "zhCN": "击耐腰带4",
+        "ja": "撃耐のベルトⅣ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 40,
+        "elementalAttack": 0,
+        "physicalDefense": 40,
+        "elementalDefense": 0,
+        "critical": 0,
+        "speed": 0,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "其他"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -73860,38 +73860,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-e99e3b61c6bcc88b",
-      "category": "首饰",
-      "sourcePage": "メモリアルブローチ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%96%E3%83%AD%E3%83%BC%E3%83%81",
-      "names": {
-        "zhCN": "纪念胸针",
-        "ja": "メモリアルブローチ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 15,
-        "elementalAttack": 15,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 0,
-        "speed": 0,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "其他"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-a56fa8309f71f074",
       "category": "首饰",
       "sourcePage": "纪念胸针",
@@ -73921,6 +73889,38 @@
         "其他"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-e99e3b61c6bcc88b",
+      "category": "首饰",
+      "sourcePage": "メモリアルブローチ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%96%E3%83%AD%E3%83%BC%E3%83%81",
+      "names": {
+        "zhCN": "纪念胸针",
+        "ja": "メモリアルブローチ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 15,
+        "elementalAttack": 15,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 0,
+        "speed": 0,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "其他"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -79932,38 +79932,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-3a05bfcf8605cf4e",
-      "category": "首饰",
-      "sourcePage": "耐理のベルトⅡ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%80%90%E7%90%86%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A1",
-      "names": {
-        "zhCN": "耐理腰带2",
-        "ja": "耐理のベルトⅡ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 0,
-        "elementalAttack": 0,
-        "physicalDefense": 20,
-        "elementalDefense": 20,
-        "critical": 0,
-        "speed": 0,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "NPC"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-ca135c163b866bfe",
       "category": "首饰",
       "sourcePage": "耐理腰带2",
@@ -79993,6 +79961,38 @@
         "NPC"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-3a05bfcf8605cf4e",
+      "category": "首饰",
+      "sourcePage": "耐理のベルトⅡ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%80%90%E7%90%86%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A1",
+      "names": {
+        "zhCN": "耐理腰带2",
+        "ja": "耐理のベルトⅡ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 0,
+        "elementalAttack": 0,
+        "physicalDefense": 20,
+        "elementalDefense": 20,
+        "critical": 0,
+        "speed": 0,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "NPC"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -85462,38 +85462,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-9001eb7437d17fa3",
-      "category": "首饰",
-      "sourcePage": "舞闘家の香水",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%88%9E%E9%97%98%E5%AE%B6%E3%81%AE%E9%A6%99%E6%B0%B4",
-      "names": {
-        "zhCN": "舞斗家的香水",
-        "ja": "舞闘家の香水",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 100,
-        "elementalAttack": 100,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 0,
-        "speed": 0,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "其他"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-9155e557826f5c5b",
       "category": "首饰",
       "sourcePage": "舞斗家的香水",
@@ -85523,6 +85491,38 @@
         "其他"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-9001eb7437d17fa3",
+      "category": "首饰",
+      "sourcePage": "舞闘家の香水",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%88%9E%E9%97%98%E5%AE%B6%E3%81%AE%E9%A6%99%E6%B0%B4",
+      "names": {
+        "zhCN": "舞斗家的香水",
+        "ja": "舞闘家の香水",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 100,
+        "elementalAttack": 100,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 0,
+        "speed": 0,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "其他"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -87050,38 +87050,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-cd21c0b3ae8f5fe9",
-      "category": "首饰",
-      "sourcePage": "修行僧の瓢箪",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BF%AE%E8%A1%8C%E5%83%A7%E3%81%AE%E7%93%A2%E7%AE%AA",
-      "names": {
-        "zhCN": "修行僧的葫芦",
-        "ja": "修行僧の瓢箪",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 60,
-        "elementalAttack": 0,
-        "physicalDefense": 60,
-        "elementalDefense": 60,
-        "critical": 0,
-        "speed": 60,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "其他"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-fc87fde587758a1a",
       "category": "首饰",
       "sourcePage": "修行僧的葫芦",
@@ -87111,6 +87079,38 @@
         "其他"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-cd21c0b3ae8f5fe9",
+      "category": "首饰",
+      "sourcePage": "修行僧の瓢箪",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BF%AE%E8%A1%8C%E5%83%A7%E3%81%AE%E7%93%A2%E7%AE%AA",
+      "names": {
+        "zhCN": "修行僧的葫芦",
+        "ja": "修行僧の瓢箪",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 60,
+        "elementalAttack": 0,
+        "physicalDefense": 60,
+        "elementalDefense": 60,
+        "critical": 0,
+        "speed": 60,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "其他"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {
@@ -90668,38 +90668,6 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-5c7b86d3506d1080",
-      "category": "首饰",
-      "sourcePage": "知敏のベルトⅠ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%9F%A5%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A0",
-      "names": {
-        "zhCN": "智敏腰带1",
-        "ja": "知敏のベルトⅠ",
-        "en": null
-      },
-      "type": "饰品",
-      "sourceType": "饰品",
-      "level": 1,
-      "grade": null,
-      "stats": {
-        "physicalAttack": 0,
-        "elementalAttack": 10,
-        "physicalDefense": 0,
-        "elementalDefense": 0,
-        "critical": 0,
-        "speed": 10,
-        "hp": 0,
-        "sp": 0
-      },
-      "effects": [],
-      "series": null,
-      "acquisition": [
-        "NPC"
-      ],
-      "server": "japan",
-      "aliases": []
-    },
-    {
       "id": "bwiki-equipment-b662d6f6751d5c3e",
       "category": "首饰",
       "sourcePage": "智敏腰带1",
@@ -90732,13 +90700,13 @@
       "aliases": []
     },
     {
-      "id": "bwiki-equipment-59878c66ed501b25",
+      "id": "bwiki-equipment-5c7b86d3506d1080",
       "category": "首饰",
-      "sourcePage": "知敏のベルトⅡ",
-      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%9F%A5%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A1",
+      "sourcePage": "知敏のベルトⅠ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%9F%A5%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A0",
       "names": {
-        "zhCN": "智敏腰带2",
-        "ja": "知敏のベルトⅡ",
+        "zhCN": "智敏腰带1",
+        "ja": "知敏のベルトⅠ",
         "en": null
       },
       "type": "饰品",
@@ -90747,11 +90715,11 @@
       "grade": null,
       "stats": {
         "physicalAttack": 0,
-        "elementalAttack": 20,
+        "elementalAttack": 10,
         "physicalDefense": 0,
         "elementalDefense": 0,
         "critical": 0,
-        "speed": 20,
+        "speed": 10,
         "hp": 0,
         "sp": 0
       },
@@ -90793,6 +90761,38 @@
         "NPC"
       ],
       "server": "china",
+      "aliases": []
+    },
+    {
+      "id": "bwiki-equipment-59878c66ed501b25",
+      "category": "首饰",
+      "sourcePage": "知敏のベルトⅡ",
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%9F%A5%E6%95%8F%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E2%85%A1",
+      "names": {
+        "zhCN": "智敏腰带2",
+        "ja": "知敏のベルトⅡ",
+        "en": null
+      },
+      "type": "饰品",
+      "sourceType": "饰品",
+      "level": 1,
+      "grade": null,
+      "stats": {
+        "physicalAttack": 0,
+        "elementalAttack": 20,
+        "physicalDefense": 0,
+        "elementalDefense": 0,
+        "critical": 0,
+        "speed": 20,
+        "hp": 0,
+        "sp": 0
+      },
+      "effects": [],
+      "series": null,
+      "acquisition": [
+        "NPC"
+      ],
+      "server": "japan",
       "aliases": []
     },
     {

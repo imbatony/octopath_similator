@@ -2,6 +2,12 @@ import { stableId } from './bwiki.mjs';
 
 const normalize = value => value?.normalize('NFC').trim() || null;
 const unique = items => [...new Set(items.filter(Boolean))];
+const SERVER_ORDER = new Map([
+  ['china', 0],
+  ['both', 1],
+  ['japan', 2],
+  ['unknown', 3],
+]);
 
 function inferServer(record) {
   const sourcePage = normalize(record.sourcePage);
@@ -59,5 +65,7 @@ export function mergeEquipmentAliases(records) {
   }).sort((a, b) =>
     (a.type ?? '').localeCompare(b.type ?? '', 'zh-CN')
     || (a.level ?? -1) - (b.level ?? -1)
-    || a.names.zhCN.localeCompare(b.names.zhCN, 'zh-CN'));
+    || a.names.zhCN.localeCompare(b.names.zhCN, 'zh-CN')
+    || (SERVER_ORDER.get(a.server) ?? 4) - (SERVER_ORDER.get(b.server) ?? 4)
+    || a.sourcePage.localeCompare(b.sourcePage, 'zh-CN'));
 }
