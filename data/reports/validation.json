@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-12-28T17:30:28.917Z",
+  "summary": {
+    "vixayCharacters": 244,
+    "bwikiCharacters": 294,
+    "characterMatches": 244,
+    "characterAmbiguous": 0,
+    "auditsPassed": 3,
+    "auditsTotal": 3,
+    "errors": 0,
+    "warnings": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "audit": [
+    {
+      "id": "cyrus",
+      "expected": {
+        "zhCN": "赛拉斯",
+        "ja": "サイラス",
+        "job": "学者",
+        "starRating": 5,
+        "pAtk": 236,
+        "eAtk": 454
+      },
+      "actual": {
+        "zhCN": "赛拉斯",
+        "ja": "サイラス",
+        "job": "学者",
+        "starRating": 5,
+        "pAtk": 236,
+        "eAtk": 454
+      },
+      "passed": true,
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%9B%E6%8B%89%E6%96%AF"
+    },
+    {
+      "id": "ochette",
+      "expected": {
+        "zhCN": "欧修缇",
+        "ja": "オーシュット",
+        "job": "猎人",
+        "starRating": 5,
+        "pAtk": 457,
+        "eAtk": 220
+      },
+      "actual": {
+        "zhCN": "欧修缇",
+        "ja": "オーシュット",
+        "job": "猎人",
+        "starRating": 5,
+        "pAtk": 457,
+        "eAtk": 220
+      },
+      "passed": true,
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E4%BF%AE%E7%BC%87"
+    },
+    {
+      "id": "auguste",
+      "expected": {
+        "zhCN": "亚久斯特",
+        "ja": "アーギュスト",
+        "job": "游侠",
+        "starRating": 5,
+        "pAtk": 408,
+        "eAtk": 286
+      },
+      "actual": {
+        "zhCN": "亚久斯特",
+        "ja": "アーギュスト",
+        "job": "游侠",
+        "starRating": 5,
+        "pAtk": 408,
+        "eAtk": 286
+      },
+      "passed": true,
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BA%9A%E4%B9%85%E6%96%AF%E7%89%B9"
+    }
+  ]
+}

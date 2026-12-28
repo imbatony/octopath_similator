@@ -1,0 +1,2507 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T17:29:56.105Z",
+  "method": "日文名先做Unicode NFC规范化；仅接受两侧均唯一且完全相同的匹配，不使用模糊音译。",
+  "counts": {
+    "matches": 244,
+    "ambiguous": 0,
+    "vixayOnly": 0,
+    "bwikiOnly": 50
+  },
+  "matches": [
+    {
+      "vixayId": "2b",
+      "bwikiId": "bwiki-character:128",
+      "names": {
+        "en": "2B",
+        "ja": "2B",
+        "zhCN": "2B"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "9s",
+      "bwikiId": "bwiki-character:129",
+      "names": {
+        "en": "9S",
+        "ja": "9S",
+        "zhCN": "9S"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "a2",
+      "bwikiId": "bwiki-character:130",
+      "names": {
+        "en": "A2",
+        "ja": "A2",
+        "zhCN": "A2"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "adelle",
+      "bwikiId": "bwiki-character:95",
+      "names": {
+        "en": "Adelle",
+        "ja": "アデル",
+        "zhCN": "亚黛拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "aedelgard",
+      "bwikiId": "bwiki-character:143",
+      "names": {
+        "en": "Aedelgard",
+        "ja": "エデルガルト",
+        "zhCN": "埃德加尔特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "agnea",
+      "bwikiId": "bwiki-character:186",
+      "names": {
+        "en": "Agnea",
+        "ja": "アグネア",
+        "zhCN": "爱格妮雅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "agnea_ex",
+      "bwikiId": "bwiki-character:209",
+      "names": {
+        "en": "Agnea EX",
+        "ja": "アグネアEx",
+        "zhCN": "爱格妮雅Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "agnes",
+      "bwikiId": "bwiki-character:97",
+      "names": {
+        "en": "Agnès",
+        "ja": "アニエス",
+        "zhCN": "阿尼艾斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "alaune",
+      "bwikiId": "bwiki-character:132",
+      "names": {
+        "en": "Alaune",
+        "ja": "アラウネ",
+        "zhCN": "阿拉乌妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "alaune_ex",
+      "bwikiId": "bwiki-character:161",
+      "names": {
+        "en": "Alaune EX",
+        "ja": "アラウネEx",
+        "zhCN": "阿拉乌妮Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "alfyn",
+      "bwikiId": "bwiki-character:131",
+      "names": {
+        "en": "Alfyn",
+        "ja": "アーフェン",
+        "zhCN": "亚芬"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "alrond",
+      "bwikiId": "bwiki-character:215",
+      "names": {
+        "en": "Alrond",
+        "ja": "アルロンド",
+        "zhCN": "阿尔伦多"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "aoi",
+      "bwikiId": "bwiki-character:243",
+      "names": {
+        "en": "Aoi",
+        "ja": "アオイ",
+        "zhCN": "葵"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ashlan",
+      "bwikiId": "bwiki-character:21",
+      "names": {
+        "en": "Ashlan",
+        "ja": "アシラン",
+        "zhCN": "阿什兰"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "aslyte",
+      "bwikiId": "bwiki-character:28",
+      "names": {
+        "en": "Aslyte",
+        "ja": "アズライト",
+        "zhCN": "阿孜莱特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "auguste",
+      "bwikiId": "bwiki-character:135",
+      "names": {
+        "en": "Auguste",
+        "ja": "アーギュスト",
+        "zhCN": "亚久斯特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "avar",
+      "bwikiId": "bwiki-character:236",
+      "names": {
+        "en": "Avar",
+        "ja": "アヴァル",
+        "zhCN": "阿瓦尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "aviette",
+      "bwikiId": "bwiki-character:245",
+      "names": {
+        "en": "Aviette",
+        "ja": "アヴィーテ",
+        "zhCN": "艾维特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "bargello",
+      "bwikiId": "bwiki-character:154",
+      "names": {
+        "en": "Bargello",
+        "ja": "バルジェロ",
+        "zhCN": "巴尔杰罗"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "bargello_ex",
+      "bwikiId": "bwiki-character:210",
+      "names": {
+        "en": "Bargello EX",
+        "ja": "バルジェロEx",
+        "zhCN": "巴尔杰罗Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "barrad",
+      "bwikiId": "bwiki-character:30",
+      "names": {
+        "en": "Barrad",
+        "ja": "バラッド",
+        "zhCN": "巴拉德"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "bertrand",
+      "bwikiId": "bwiki-character:25",
+      "names": {
+        "en": "Bertrand",
+        "ja": "ベルトラン",
+        "zhCN": "贝尔特朗"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "billy",
+      "bwikiId": "bwiki-character:56",
+      "names": {
+        "en": "Billy",
+        "ja": "ビリー",
+        "zhCN": "比利"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "black_knight",
+      "bwikiId": "bwiki-character:227",
+      "names": {
+        "en": "Black Knight",
+        "ja": "黒の騎士",
+        "zhCN": "黑骑士"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "black_maiden",
+      "bwikiId": "bwiki-character:228",
+      "names": {
+        "en": "Black Maiden",
+        "ja": "黒の巫女",
+        "zhCN": "黑御子"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "brigitte",
+      "bwikiId": "bwiki-character:200",
+      "names": {
+        "en": "Brigitte",
+        "ja": "ブリジット",
+        "zhCN": "普利基特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "camilla",
+      "bwikiId": "bwiki-character:27",
+      "names": {
+        "en": "Camilla",
+        "ja": "カミラ",
+        "zhCN": "卡米拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "canary",
+      "bwikiId": "bwiki-character:165",
+      "names": {
+        "en": "Canary",
+        "ja": "カナリィ",
+        "zhCN": "卡娜莉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cardona",
+      "bwikiId": "bwiki-character:107",
+      "names": {
+        "en": "Cardona",
+        "ja": "カルドナ",
+        "zhCN": "卡尔多娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "carroll",
+      "bwikiId": "bwiki-character:51",
+      "names": {
+        "en": "Carroll",
+        "ja": "キャロル",
+        "zhCN": "卡萝尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cassia",
+      "bwikiId": "bwiki-character:244",
+      "names": {
+        "en": "Cassia",
+        "ja": "ケイシア",
+        "zhCN": "凯西娅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "castti",
+      "bwikiId": "bwiki-character:193",
+      "names": {
+        "en": "Castti",
+        "ja": "キャスティ",
+        "zhCN": "卡斯蒂"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "castti_ex",
+      "bwikiId": "bwiki-character:239",
+      "names": {
+        "en": "Castti EX",
+        "ja": "キャスティEx",
+        "zhCN": "卡斯蒂Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cecil",
+      "bwikiId": "bwiki-character:206",
+      "names": {
+        "en": "Cecil",
+        "ja": "セシル",
+        "zhCN": "塞西尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cecily",
+      "bwikiId": "bwiki-character:112",
+      "names": {
+        "en": "Cecily",
+        "ja": "セシリー",
+        "zhCN": "赛西莉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cedric",
+      "bwikiId": "bwiki-character:32",
+      "names": {
+        "en": "Cedric",
+        "ja": "セドリック",
+        "zhCN": "塞德里克"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ceraphina",
+      "bwikiId": "bwiki-character:218",
+      "names": {
+        "en": "Ceraphina",
+        "ja": "セラフィナ",
+        "zhCN": "塞拉菲娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cerna",
+      "bwikiId": "bwiki-character:89",
+      "names": {
+        "en": "Cerna",
+        "ja": "チェルナ",
+        "zhCN": "雪娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "chloe",
+      "bwikiId": "bwiki-character:124",
+      "names": {
+        "en": "Chloe",
+        "ja": "クロエ",
+        "zhCN": "库洛艾"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cless",
+      "bwikiId": "bwiki-character:11",
+      "names": {
+        "en": "Cless",
+        "ja": "クレス",
+        "zhCN": "克雷斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "conny",
+      "bwikiId": "bwiki-character:50",
+      "names": {
+        "en": "Conny",
+        "ja": "コニー",
+        "zhCN": "科妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cornelia",
+      "bwikiId": "bwiki-character:73",
+      "names": {
+        "en": "Cornelia",
+        "ja": "コルネリア",
+        "zhCN": "科尔尼利亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "crick",
+      "bwikiId": "bwiki-character:222",
+      "names": {
+        "en": "Crick",
+        "ja": "クリック",
+        "zhCN": "克里克"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cyrus",
+      "bwikiId": "bwiki-character:66",
+      "names": {
+        "en": "Cyrus",
+        "ja": "サイラス",
+        "zhCN": "赛拉斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "cyrus_ex",
+      "bwikiId": "bwiki-character:229",
+      "names": {
+        "en": "Cyrus EX",
+        "ja": "サイラスEx",
+        "zhCN": "赛拉斯Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "devin",
+      "bwikiId": "bwiki-character:12",
+      "names": {
+        "en": "Devin",
+        "ja": "デヴィン",
+        "zhCN": "德文"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "diego",
+      "bwikiId": "bwiki-character:58",
+      "names": {
+        "en": "Diego",
+        "ja": "ディエゴ",
+        "zhCN": "迪艾格"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ditraina_ex",
+      "bwikiId": "bwiki-character:220",
+      "names": {
+        "en": "Ditraina EX",
+        "ja": "ディトレイナEx",
+        "zhCN": "迪特蕾娜Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ditrania",
+      "bwikiId": "bwiki-character:173",
+      "names": {
+        "en": "Ditraina",
+        "ja": "ディトレイナ",
+        "zhCN": "迪特蕾娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "dolcinaea",
+      "bwikiId": "bwiki-character:203",
+      "names": {
+        "en": "Dolcinaea",
+        "ja": "ドルシネア",
+        "zhCN": "多尔茜尼娅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "dorothea",
+      "bwikiId": "bwiki-character:79",
+      "names": {
+        "en": "Dorothea",
+        "ja": "ドロテア",
+        "zhCN": "多萝德娅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "dorrie",
+      "bwikiId": "bwiki-character:41",
+      "names": {
+        "en": "Dorrie",
+        "ja": "ドリー",
+        "zhCN": "多利"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "durand",
+      "bwikiId": "bwiki-character:71",
+      "names": {
+        "en": "Durand",
+        "ja": "デュラン",
+        "zhCN": "杜兰"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "edea",
+      "bwikiId": "bwiki-character:96",
+      "names": {
+        "en": "Edea",
+        "ja": "イデア",
+        "zhCN": "伊蒂亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "efrain",
+      "bwikiId": "bwiki-character:78",
+      "names": {
+        "en": "Efrain",
+        "ja": "エフレン",
+        "zhCN": "艾弗伦"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "eleonora",
+      "bwikiId": "bwiki-character:126",
+      "names": {
+        "en": "Eleonora",
+        "ja": "エレオノーラ",
+        "zhCN": "埃尔欧诺拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "eliza",
+      "bwikiId": "bwiki-character:90",
+      "names": {
+        "en": "Eliza",
+        "ja": "エリザ",
+        "zhCN": "爱丽莎"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "elrica",
+      "bwikiId": "bwiki-character:160",
+      "names": {
+        "en": "Elrica",
+        "ja": "エリカ",
+        "zhCN": "艾丽卡"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "elrica_ex",
+      "bwikiId": "bwiki-character:219",
+      "names": {
+        "en": "Elrica EX",
+        "ja": "エリカEx",
+        "zhCN": "艾丽卡Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "eltrix",
+      "bwikiId": "bwiki-character:149",
+      "names": {
+        "en": "Eltrix",
+        "ja": "エルトリクス",
+        "zhCN": "艾特里克斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "elvis",
+      "bwikiId": "bwiki-character:94",
+      "names": {
+        "en": "Elvis",
+        "ja": "エルヴィス",
+        "zhCN": "艾维斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "emil",
+      "bwikiId": "bwiki-character:199",
+      "names": {
+        "en": "Emil",
+        "ja": "エミール",
+        "zhCN": "艾米尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "esmeralda",
+      "bwikiId": "bwiki-character:241",
+      "names": {
+        "en": "Esmeralda",
+        "ja": "エスメラルダ",
+        "zhCN": "埃斯梅拉达"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "eunice",
+      "bwikiId": "bwiki-character:42",
+      "names": {
+        "en": "Eunice",
+        "ja": "ユニス",
+        "zhCN": "尤妮丝"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "evelyn",
+      "bwikiId": "bwiki-character:63",
+      "names": {
+        "en": "Evelyn",
+        "ja": "イヴリン",
+        "zhCN": "伊布林"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "fabio",
+      "bwikiId": "bwiki-character:38",
+      "names": {
+        "en": "Fabio",
+        "ja": "ファビオ",
+        "zhCN": "法维欧"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "falco",
+      "bwikiId": "bwiki-character:108",
+      "names": {
+        "en": "Falco",
+        "ja": "ファルコ",
+        "zhCN": "法尔可"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "felline",
+      "bwikiId": "bwiki-character:57",
+      "names": {
+        "en": "Felline",
+        "ja": "フェリーネ",
+        "zhCN": "费丽妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "fiore",
+      "bwikiId": "bwiki-character:7",
+      "names": {
+        "en": "Fiore",
+        "ja": "フィオル",
+        "zhCN": "菲欧儿"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "fiore_ex",
+      "bwikiId": "bwiki-character:148",
+      "names": {
+        "en": "Fiore EX",
+        "ja": "フィオルEx",
+        "zhCN": "菲欧儿Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "frederica",
+      "bwikiId": "bwiki-character:145",
+      "names": {
+        "en": "Frederica",
+        "ja": "フレデリカ",
+        "zhCN": "芙蕾德丽卡"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "gertrude",
+      "bwikiId": "bwiki-character:101",
+      "names": {
+        "en": "Gertrude",
+        "ja": "ガートルード",
+        "zhCN": "加特露德"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "gilderoy",
+      "bwikiId": "bwiki-character:3",
+      "names": {
+        "en": "Gilderoy",
+        "ja": "ギルデロイ",
+        "zhCN": "吉尔德罗伊"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "gloria",
+      "bwikiId": "bwiki-character:188",
+      "names": {
+        "en": "Gloria",
+        "ja": "グローリア",
+        "zhCN": "葛萝莉雅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "glossom",
+      "bwikiId": "bwiki-character:87",
+      "names": {
+        "en": "Glossom",
+        "ja": "グロッサム",
+        "zhCN": "戈洛萨姆"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "grieg",
+      "bwikiId": "bwiki-character:179",
+      "names": {
+        "en": "Grieg",
+        "ja": "グリーグ",
+        "zhCN": "葛利格"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "guti",
+      "bwikiId": "bwiki-character:49",
+      "names": {
+        "en": "Guti",
+        "ja": "グティ",
+        "zhCN": "古提"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "h’aanit",
+      "bwikiId": "bwiki-character:67",
+      "names": {
+        "en": "H’aanit",
+        "ja": "ハンイット",
+        "zhCN": "海茵特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "h’aanit_ex",
+      "bwikiId": "bwiki-character:163",
+      "names": {
+        "en": "H’aanit EX",
+        "ja": "ハンイットEx",
+        "zhCN": "海茵特Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "hammy",
+      "bwikiId": "bwiki-character:156",
+      "names": {
+        "en": "Hammy",
+        "ja": "ハミィ",
+        "zhCN": "哈米"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "harley",
+      "bwikiId": "bwiki-character:84",
+      "names": {
+        "en": "Harley",
+        "ja": "ハーレー",
+        "zhCN": "哈雷"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "harry",
+      "bwikiId": "bwiki-character:62",
+      "names": {
+        "en": "Harry",
+        "ja": "ハリー",
+        "zhCN": "哈利"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "hasumi",
+      "bwikiId": "bwiki-character:111",
+      "names": {
+        "en": "Hasumi",
+        "ja": "ハスミ",
+        "zhCN": "莲见"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "hayes",
+      "bwikiId": "bwiki-character:118",
+      "names": {
+        "en": "Hayes",
+        "ja": "ヘイズ",
+        "zhCN": "贝兹"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "heathcote",
+      "bwikiId": "bwiki-character:68",
+      "names": {
+        "en": "Heathcote",
+        "ja": "ヒースコート",
+        "zhCN": "希斯柯特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "heinz",
+      "bwikiId": "bwiki-character:13",
+      "names": {
+        "en": "Heinz",
+        "ja": "ハインツ",
+        "zhCN": "哈因茨"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "helga",
+      "bwikiId": "bwiki-character:29",
+      "names": {
+        "en": "Helga",
+        "ja": "ヘルガ",
+        "zhCN": "贝尔加"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "herminia",
+      "bwikiId": "bwiki-character:134",
+      "names": {
+        "en": "Herminia",
+        "ja": "ヘルミニア",
+        "zhCN": "赫尔米尼亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "hikari",
+      "bwikiId": "bwiki-character:192",
+      "names": {
+        "en": "Hikari",
+        "ja": "ヒカリ",
+        "zhCN": "光"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "hikari_ex",
+      "bwikiId": "bwiki-character:225",
+      "names": {
+        "en": "Hikari EX",
+        "ja": "ヒカリEx",
+        "zhCN": "光Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "hujheb",
+      "bwikiId": "bwiki-character:195",
+      "names": {
+        "en": "Hujheb",
+        "ja": "ヒュージブ",
+        "zhCN": "休吉普"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "iris",
+      "bwikiId": "bwiki-character:39",
+      "names": {
+        "en": "Iris",
+        "ja": "イリス",
+        "zhCN": "伊利斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "isla",
+      "bwikiId": "bwiki-character:184",
+      "names": {
+        "en": "Isla",
+        "ja": "アイラ",
+        "zhCN": "莱拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "jane",
+      "bwikiId": "bwiki-character:201",
+      "names": {
+        "en": "Jane",
+        "ja": "ジェイン",
+        "zhCN": "杰因"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "jillmeila",
+      "bwikiId": "bwiki-character:110",
+      "names": {
+        "en": "Jillmeila",
+        "ja": "ジルメイラ",
+        "zhCN": "吉尔梅拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "jorge",
+      "bwikiId": "bwiki-character:61",
+      "names": {
+        "en": "Jorge",
+        "ja": "ホルヘ",
+        "zhCN": "霍尔赫"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "jorn",
+      "bwikiId": "bwiki-character:86",
+      "names": {
+        "en": "Jorn",
+        "ja": "ヨルン",
+        "zhCN": "约伦"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "josé",
+      "bwikiId": "bwiki-character:55",
+      "names": {
+        "en": "José",
+        "ja": "ホセ",
+        "zhCN": "赫塞"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "joshua",
+      "bwikiId": "bwiki-character:121",
+      "names": {
+        "en": "Joshua",
+        "ja": "ジョシュア",
+        "zhCN": "约书亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "juan",
+      "bwikiId": "bwiki-character:52",
+      "names": {
+        "en": "Juan",
+        "ja": "フアン",
+        "zhCN": "弗昂"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "julio",
+      "bwikiId": "bwiki-character:43",
+      "names": {
+        "en": "Julio",
+        "ja": "フリオ",
+        "zhCN": "弗利欧"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kagemune",
+      "bwikiId": "bwiki-character:224",
+      "names": {
+        "en": "Kagemune",
+        "ja": "カゲムネ",
+        "zhCN": "影宗"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kainé",
+      "bwikiId": "bwiki-character:198",
+      "names": {
+        "en": "Kainé",
+        "ja": "カイネ",
+        "zhCN": "凯妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kazan",
+      "bwikiId": "bwiki-character:242",
+      "names": {
+        "en": "Kazan",
+        "ja": "カザン",
+        "zhCN": "霞山"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kenneth",
+      "bwikiId": "bwiki-character:75",
+      "names": {
+        "en": "Kenneth",
+        "ja": "ケネス",
+        "zhCN": "肯尼斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kersjes",
+      "bwikiId": "bwiki-character:93",
+      "names": {
+        "en": "Kersjes",
+        "ja": "カージェス",
+        "zhCN": "卡杰斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kilns",
+      "bwikiId": "bwiki-character:187",
+      "names": {
+        "en": "Kilns",
+        "ja": "キルン",
+        "zhCN": "齐路恩"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kouren",
+      "bwikiId": "bwiki-character:105",
+      "names": {
+        "en": "Kouren",
+        "ja": "コウレン",
+        "zhCN": "江连"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "krauser",
+      "bwikiId": "bwiki-character:133",
+      "names": {
+        "en": "Krauser",
+        "ja": "クラウザー",
+        "zhCN": "克拉乌泽"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "kurtz",
+      "bwikiId": "bwiki-character:10",
+      "names": {
+        "en": "Kurtz",
+        "ja": "カルツ",
+        "zhCN": "卡尔茨"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "largo",
+      "bwikiId": "bwiki-character:122",
+      "names": {
+        "en": "Largo",
+        "ja": "ラルゴ",
+        "zhCN": "拉尔戈"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lars",
+      "bwikiId": "bwiki-character:113",
+      "names": {
+        "en": "Lars",
+        "ja": "ラース",
+        "zhCN": "拉斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "laura",
+      "bwikiId": "bwiki-character:20",
+      "names": {
+        "en": "Laura",
+        "ja": "ラウラ",
+        "zhCN": "劳拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lemaire",
+      "bwikiId": "bwiki-character:157",
+      "names": {
+        "en": "Lemaire",
+        "ja": "ルメール",
+        "zhCN": "露梅尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "leon",
+      "bwikiId": "bwiki-character:152",
+      "names": {
+        "en": "Leon",
+        "ja": "レオン",
+        "zhCN": "雷欧"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "levan",
+      "bwikiId": "bwiki-character:83",
+      "names": {
+        "en": "Levan",
+        "ja": "レヴァン",
+        "zhCN": "勒凡"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "levina",
+      "bwikiId": "bwiki-character:140",
+      "names": {
+        "en": "Levina",
+        "ja": "レヴィーナ",
+        "zhCN": "雷比娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lianna",
+      "bwikiId": "bwiki-character:109",
+      "names": {
+        "en": "Lianna",
+        "ja": "リアナ",
+        "zhCN": "莉安娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lionel",
+      "bwikiId": "bwiki-character:77",
+      "names": {
+        "en": "Lionel",
+        "ja": "ライオネル",
+        "zhCN": "莱欧尼尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lolo",
+      "bwikiId": "bwiki-character:91",
+      "names": {
+        "en": "Lolo",
+        "ja": "ロロ",
+        "zhCN": "洛洛"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lucetta",
+      "bwikiId": "bwiki-character:17",
+      "names": {
+        "en": "Lucetta",
+        "ja": "ルーセッタ",
+        "zhCN": "卢塞塔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lumis",
+      "bwikiId": "bwiki-character:85",
+      "names": {
+        "en": "Lumis",
+        "ja": "リュミス",
+        "zhCN": "卢米斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lumis_ex",
+      "bwikiId": "bwiki-character:159",
+      "names": {
+        "en": "Lumis EX",
+        "ja": "リュミスEx",
+        "zhCN": "卢米斯Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "lynette",
+      "bwikiId": "bwiki-character:4",
+      "names": {
+        "en": "Lynette",
+        "ja": "リネット",
+        "zhCN": "莉妮特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "mabel",
+      "bwikiId": "bwiki-character:40",
+      "names": {
+        "en": "Mabel",
+        "ja": "メイベル",
+        "zhCN": "梅贝儿"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "madelaine",
+      "bwikiId": "bwiki-character:34",
+      "names": {
+        "en": "Madelaine",
+        "ja": "マドレーヌ",
+        "zhCN": "玛德蕾妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "magnolia",
+      "bwikiId": "bwiki-character:190",
+      "names": {
+        "en": "Magnolia",
+        "ja": "マグノリア",
+        "zhCN": "马格诺利亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "mahrez",
+      "bwikiId": "bwiki-character:240",
+      "names": {
+        "en": "Mahrez",
+        "ja": "マフレズ",
+        "zhCN": "马弗雷兹"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "manuel",
+      "bwikiId": "bwiki-character:64",
+      "names": {
+        "en": "Manuel",
+        "ja": "マヌエル",
+        "zhCN": "马努埃尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "meena",
+      "bwikiId": "bwiki-character:18",
+      "names": {
+        "en": "Meena",
+        "ja": "ミーナ",
+        "zhCN": "米娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "menno",
+      "bwikiId": "bwiki-character:31",
+      "names": {
+        "en": "Menno",
+        "ja": "メノ",
+        "zhCN": "梅诺"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "menny",
+      "bwikiId": "bwiki-character:44",
+      "names": {
+        "en": "Menny",
+        "ja": "メニー",
+        "zhCN": "梅妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "merrit",
+      "bwikiId": "bwiki-character:15",
+      "names": {
+        "en": "Merrit",
+        "ja": "メレット",
+        "zhCN": "梅蕾特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "miles",
+      "bwikiId": "bwiki-character:26",
+      "names": {
+        "en": "Miles",
+        "ja": "マイルズ",
+        "zhCN": "迈尔斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "millard",
+      "bwikiId": "bwiki-character:6",
+      "names": {
+        "en": "Millard",
+        "ja": "ミロード",
+        "zhCN": "米罗德"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "millard_ex",
+      "bwikiId": "bwiki-character:158",
+      "names": {
+        "en": "Millard EX",
+        "ja": "ミロードEx",
+        "zhCN": "米罗德Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "mirgardi",
+      "bwikiId": "bwiki-character:191",
+      "names": {
+        "en": "Mirgardi",
+        "ja": "ミルガルディ",
+        "zhCN": "米迦尔迪"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "molrusso",
+      "bwikiId": "bwiki-character:74",
+      "names": {
+        "en": "Molrusso",
+        "ja": "モルルッソ",
+        "zhCN": "莫露露"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "molrusso_ex",
+      "bwikiId": "bwiki-character:231",
+      "names": {
+        "en": "Molrusso EX",
+        "ja": "モルルッソEx",
+        "zhCN": "莫露露Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "molu",
+      "bwikiId": "bwiki-character:99",
+      "names": {
+        "en": "Molu",
+        "ja": "ムールゥ",
+        "zhCN": "穆露"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "morena",
+      "bwikiId": "bwiki-character:223",
+      "names": {
+        "en": "Morena",
+        "ja": "モレーナ",
+        "zhCN": "莫雷娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "morffins",
+      "bwikiId": "bwiki-character:180",
+      "names": {
+        "en": "Morffins",
+        "ja": "モーフィンス",
+        "zhCN": "莫芬斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "mydia",
+      "bwikiId": "bwiki-character:221",
+      "names": {
+        "en": "Mydia",
+        "ja": "ミディヤ",
+        "zhCN": "米蒂亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nanna",
+      "bwikiId": "bwiki-character:45",
+      "names": {
+        "en": "Nanna",
+        "ja": "ナンナ",
+        "zhCN": "南娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "narr",
+      "bwikiId": "bwiki-character:69",
+      "names": {
+        "en": "Narr",
+        "ja": "ナール",
+        "zhCN": "纳尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "neha",
+      "bwikiId": "bwiki-character:182",
+      "names": {
+        "en": "Neha",
+        "ja": "ネーハ",
+        "zhCN": "妮哈"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nephti",
+      "bwikiId": "bwiki-character:162",
+      "names": {
+        "en": "Nephti",
+        "ja": "ネフティ",
+        "zhCN": "奈芙蒂"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nicola",
+      "bwikiId": "bwiki-character:72",
+      "names": {
+        "en": "Nicola",
+        "ja": "ニコラ",
+        "zhCN": "妮可拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nier",
+      "bwikiId": "bwiki-character:197",
+      "names": {
+        "en": "Nier",
+        "ja": "ニーア",
+        "zhCN": "尼尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nina-lanna",
+      "bwikiId": "bwiki-character:120",
+      "names": {
+        "en": "Nina-Lanna",
+        "ja": "ニーナラーナ",
+        "zhCN": "尼兰娜拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nivelle",
+      "bwikiId": "bwiki-character:181",
+      "names": {
+        "en": "Nivelle",
+        "ja": "ニヴェル",
+        "zhCN": "尼维尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "noelle",
+      "bwikiId": "bwiki-character:33",
+      "names": {
+        "en": "Noelle",
+        "ja": "ノエル",
+        "zhCN": "诺艾尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "nona",
+      "bwikiId": "bwiki-character:125",
+      "names": {
+        "en": "Nona",
+        "ja": "ノーニャ",
+        "zhCN": "诺妮雅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "o._odio",
+      "bwikiId": "bwiki-character:168",
+      "names": {
+        "en": "O. Odio",
+        "ja": "オディオ・O",
+        "zhCN": "欧迪奥・O"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ochette",
+      "bwikiId": "bwiki-character:178",
+      "names": {
+        "en": "Ochette",
+        "ja": "オーシュット",
+        "zhCN": "欧修缇"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ochette_ex",
+      "bwikiId": "bwiki-character:237",
+      "names": {
+        "en": "Ochette EX",
+        "ja": "オーシュットEx",
+        "zhCN": "欧修缇Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "odette",
+      "bwikiId": "bwiki-character:103",
+      "names": {
+        "en": "Odette",
+        "ja": "オデット",
+        "zhCN": "奥黛特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "oersted",
+      "bwikiId": "bwiki-character:166",
+      "names": {
+        "en": "Oersted",
+        "ja": "オルステッド",
+        "zhCN": "奥尔斯特德"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ogen",
+      "bwikiId": "bwiki-character:172",
+      "names": {
+        "en": "Ogen",
+        "ja": "オーゲン",
+        "zhCN": "欧根"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "olberic",
+      "bwikiId": "bwiki-character:114",
+      "names": {
+        "en": "Olberic",
+        "ja": "オルベリク",
+        "zhCN": "欧尔贝克"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ophilia",
+      "bwikiId": "bwiki-character:115",
+      "names": {
+        "en": "Ophilia",
+        "ja": "オフィーリア",
+        "zhCN": "欧菲莉亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ophilia_ex",
+      "bwikiId": "bwiki-character:208",
+      "names": {
+        "en": "Ophilia EX",
+        "ja": "オフィーリアEx",
+        "zhCN": "欧菲莉亚Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ori",
+      "bwikiId": "bwiki-character:216",
+      "names": {
+        "en": "Ori",
+        "ja": "オリ",
+        "zhCN": "欧莉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "oskha",
+      "bwikiId": "bwiki-character:205",
+      "names": {
+        "en": "Oskha",
+        "ja": "オスカ",
+        "zhCN": "奥斯卡"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "osvald",
+      "bwikiId": "bwiki-character:194",
+      "names": {
+        "en": "Osvald",
+        "ja": "オズバルド",
+        "zhCN": "奥兹巴尔多"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "osvald_ex",
+      "bwikiId": "bwiki-character:238",
+      "names": {
+        "en": "Osvald EX",
+        "ja": "オズバルドEx",
+        "zhCN": "奥兹巴尔多Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "pardis_iii",
+      "bwikiId": "bwiki-character:217",
+      "names": {
+        "en": "Pardis III",
+        "ja": "パーディス三世",
+        "zhCN": "帕蒂斯三世"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "partitio",
+      "bwikiId": "bwiki-character:183",
+      "names": {
+        "en": "Partitio",
+        "ja": "パルテティオ",
+        "zhCN": "帕特提欧"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "partitio_ex",
+      "bwikiId": "bwiki-character:235",
+      "names": {
+        "en": "Partitio EX",
+        "ja": "パルテティオEx",
+        "zhCN": "帕特提欧Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "paula",
+      "bwikiId": "bwiki-character:81",
+      "names": {
+        "en": "Paula",
+        "ja": "ポーラ",
+        "zhCN": "波拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "pearl",
+      "bwikiId": "bwiki-character:54",
+      "names": {
+        "en": "Pearl",
+        "ja": "パール",
+        "zhCN": "帕尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "penny",
+      "bwikiId": "bwiki-character:59",
+      "names": {
+        "en": "Penny",
+        "ja": "ペニー",
+        "zhCN": "佩妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "peredir",
+      "bwikiId": "bwiki-character:19",
+      "names": {
+        "en": "Peredir",
+        "ja": "ペレディール",
+        "zhCN": "佩雷迪尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "pia",
+      "bwikiId": "bwiki-character:14",
+      "names": {
+        "en": "Pia",
+        "ja": "ピア",
+        "zhCN": "皮雅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "pirro",
+      "bwikiId": "bwiki-character:177",
+      "names": {
+        "en": "Pirro",
+        "ja": "ピルロ",
+        "zhCN": "皮尔洛"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "primrose",
+      "bwikiId": "bwiki-character:104",
+      "names": {
+        "en": "Primrose",
+        "ja": "プリムロゼ",
+        "zhCN": "普里姆萝洁"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "primrose_ex",
+      "bwikiId": "bwiki-character:151",
+      "names": {
+        "en": "Primrose EX",
+        "ja": "プリムロゼEx",
+        "zhCN": "普里姆萝洁Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "promme",
+      "bwikiId": "bwiki-character:100",
+      "names": {
+        "en": "Promme",
+        "ja": "プロメ",
+        "zhCN": "普洛梅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rai_mei",
+      "bwikiId": "bwiki-character:226",
+      "names": {
+        "en": "Rai Mei",
+        "ja": "ライ・メイ",
+        "zhCN": "鸣·雷"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ramona",
+      "bwikiId": "bwiki-character:16",
+      "names": {
+        "en": "Ramona",
+        "ja": "ラモーナ",
+        "zhCN": "拉莫纳"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "relisha",
+      "bwikiId": "bwiki-character:213",
+      "names": {
+        "en": "Relisha",
+        "ja": "レリーシャ",
+        "zhCN": "雷丽莎"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ri’tu",
+      "bwikiId": "bwiki-character:98",
+      "names": {
+        "en": "Ri’tu",
+        "ja": "リトゥ",
+        "zhCN": "利·杜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "richard",
+      "bwikiId": "bwiki-character:127",
+      "names": {
+        "en": "Richard",
+        "ja": "リシャール",
+        "zhCN": "利夏尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "ringabel",
+      "bwikiId": "bwiki-character:189",
+      "names": {
+        "en": "Ringabel",
+        "ja": "リングアベル",
+        "zhCN": "林格阿贝尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rinyuu",
+      "bwikiId": "bwiki-character:142",
+      "names": {
+        "en": "Rinyuu",
+        "ja": "リンユウ",
+        "zhCN": "林悠"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rinyuu_ex",
+      "bwikiId": "bwiki-character:214",
+      "names": {
+        "en": "Rinyuu EX",
+        "ja": "リンユウEx",
+        "zhCN": "林悠Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rique",
+      "bwikiId": "bwiki-character:196",
+      "names": {
+        "en": "Rique",
+        "ja": "リーク",
+        "zhCN": "利克"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rita",
+      "bwikiId": "bwiki-character:37",
+      "names": {
+        "en": "Rita",
+        "ja": "リタ",
+        "zhCN": "莉塔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rodion",
+      "bwikiId": "bwiki-character:35",
+      "names": {
+        "en": "Rodion",
+        "ja": "ロディオン",
+        "zhCN": "罗迪恩"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "roland",
+      "bwikiId": "bwiki-character:146",
+      "names": {
+        "en": "Roland",
+        "ja": "ロラン",
+        "zhCN": "罗兰"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "rondo",
+      "bwikiId": "bwiki-character:138",
+      "names": {
+        "en": "Rondo",
+        "ja": "ロンド",
+        "zhCN": "隆德"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "s._odio",
+      "bwikiId": "bwiki-character:169",
+      "names": {
+        "en": "S. Odio",
+        "ja": "オディオ・S",
+        "zhCN": "欧迪奥・S"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sail",
+      "bwikiId": "bwiki-character:176",
+      "names": {
+        "en": "Sail",
+        "ja": "セイル",
+        "zhCN": "塞尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "saria",
+      "bwikiId": "bwiki-character:60",
+      "names": {
+        "en": "Saria",
+        "ja": "サーリア",
+        "zhCN": "萨莉亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sarisa",
+      "bwikiId": "bwiki-character:141",
+      "names": {
+        "en": "Sarisa",
+        "ja": "サリサ",
+        "zhCN": "萨莉莎"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sazantos",
+      "bwikiId": "bwiki-character:170",
+      "names": {
+        "en": "Sazantos",
+        "ja": "サザントス",
+        "zhCN": "萨赞特斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sazantos_ex",
+      "bwikiId": "bwiki-character:207",
+      "names": {
+        "en": "Sazantos EX",
+        "ja": "サザントスEx",
+        "zhCN": "萨赞特斯Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "scarecrow",
+      "bwikiId": "bwiki-character:8",
+      "names": {
+        "en": "Scarecrow",
+        "ja": "スケアクロウ",
+        "zhCN": "斯凯亚克罗"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "serenoa",
+      "bwikiId": "bwiki-character:144",
+      "names": {
+        "en": "Serenoa",
+        "ja": "セレノア",
+        "zhCN": "瑟雷诺亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sertet",
+      "bwikiId": "bwiki-character:174",
+      "names": {
+        "en": "Sertet",
+        "ja": "セルテト",
+        "zhCN": "赛尔特托"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "shana",
+      "bwikiId": "bwiki-character:204",
+      "names": {
+        "en": "Shana",
+        "ja": "シャナ",
+        "zhCN": "夏娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "shelby",
+      "bwikiId": "bwiki-character:36",
+      "names": {
+        "en": "Shelby",
+        "ja": "シェルビー",
+        "zhCN": "歇尔薇"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "signa",
+      "bwikiId": "bwiki-character:171",
+      "names": {
+        "en": "Signa",
+        "ja": "シグナ",
+        "zhCN": "希格娜"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "signa_ex",
+      "bwikiId": "bwiki-character:233",
+      "names": {
+        "en": "Signa EX",
+        "ja": "シグナEx",
+        "zhCN": "希格娜Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sigrid",
+      "bwikiId": "bwiki-character:24",
+      "names": {
+        "en": "Sigrid",
+        "ja": "ジークリット",
+        "zhCN": "洁卡莉特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sigrid_ex",
+      "bwikiId": "bwiki-character:65",
+      "names": {
+        "en": "Sigrid EX",
+        "ja": "ジークリットEx",
+        "zhCN": "洁卡莉特Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sofia",
+      "bwikiId": "bwiki-character:1",
+      "names": {
+        "en": "Sofia",
+        "ja": "ソフィア",
+        "zhCN": "索菲亚"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sofia_ex",
+      "bwikiId": "bwiki-character:147",
+      "names": {
+        "en": "Sofia EX",
+        "ja": "ソフィアEx",
+        "zhCN": "索菲亚Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "soleil",
+      "bwikiId": "bwiki-character:102",
+      "names": {
+        "en": "Soleil",
+        "ja": "ソレイユ",
+        "zhCN": "索蕾犹"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "solon",
+      "bwikiId": "bwiki-character:164",
+      "names": {
+        "en": "Solon",
+        "ja": "ソロン",
+        "zhCN": "索隆"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sonia",
+      "bwikiId": "bwiki-character:155",
+      "names": {
+        "en": "Sonia",
+        "ja": "ソニア",
+        "zhCN": "索尼娅"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sowan",
+      "bwikiId": "bwiki-character:212",
+      "names": {
+        "en": "Sowan",
+        "ja": "ソワン",
+        "zhCN": "索瓦恩"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "stead",
+      "bwikiId": "bwiki-character:88",
+      "names": {
+        "en": "Stead",
+        "ja": "ステッド",
+        "zhCN": "斯特多"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "streibough",
+      "bwikiId": "bwiki-character:167",
+      "names": {
+        "en": "Streibough",
+        "ja": "ストレイボウ",
+        "zhCN": "斯特雷博格"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "sunny",
+      "bwikiId": "bwiki-character:47",
+      "names": {
+        "en": "Sunny",
+        "ja": "サニー",
+        "zhCN": "萨妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tahir",
+      "bwikiId": "bwiki-character:23",
+      "names": {
+        "en": "Tahir",
+        "ja": "ターヒル",
+        "zhCN": "塔希尔"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tatloch",
+      "bwikiId": "bwiki-character:153",
+      "names": {
+        "en": "Tatloch",
+        "ja": "タトゥロック",
+        "zhCN": "塔图洛克"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tatloch_ex",
+      "bwikiId": "bwiki-character:211",
+      "names": {
+        "en": "Tatloch EX",
+        "ja": "タトゥロックEx",
+        "zhCN": "塔图洛克Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "telly",
+      "bwikiId": "bwiki-character:53",
+      "names": {
+        "en": "Telly",
+        "ja": "テリー",
+        "zhCN": "特利"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "temenos",
+      "bwikiId": "bwiki-character:185",
+      "names": {
+        "en": "Temenos",
+        "ja": "テメノス",
+        "zhCN": "提米诺斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "theo",
+      "bwikiId": "bwiki-character:2",
+      "names": {
+        "en": "Theo",
+        "ja": "テオ",
+        "zhCN": "特欧"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "therese",
+      "bwikiId": "bwiki-character:70",
+      "names": {
+        "en": "Therese",
+        "ja": "テレーズ",
+        "zhCN": "泰蕾兹"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "therese_ex",
+      "bwikiId": "bwiki-character:234",
+      "names": {
+        "en": "Therese EX",
+        "ja": "テレーズEx",
+        "zhCN": "泰蕾兹Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "therion",
+      "bwikiId": "bwiki-character:123",
+      "names": {
+        "en": "Therion",
+        "ja": "テリオン",
+        "zhCN": "泰里翁"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "throne",
+      "bwikiId": "bwiki-character:175",
+      "names": {
+        "en": "Throné",
+        "ja": "ソローネ",
+        "zhCN": "斯洛妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tikilen",
+      "bwikiId": "bwiki-character:82",
+      "names": {
+        "en": "Tikilen",
+        "ja": "ティキレン",
+        "zhCN": "缇奇莲"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tithi",
+      "bwikiId": "bwiki-character:119",
+      "names": {
+        "en": "Tithi",
+        "ja": "ティティ",
+        "zhCN": "缇缇"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tiziano",
+      "bwikiId": "bwiki-character:202",
+      "names": {
+        "en": "Tiziano",
+        "ja": "ティツィアーノ",
+        "zhCN": "提齐亚诺"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tressa",
+      "bwikiId": "bwiki-character:76",
+      "names": {
+        "en": "Tressa",
+        "ja": "トレサ",
+        "zhCN": "特蕾莎"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tressa_ex",
+      "bwikiId": "bwiki-character:150",
+      "names": {
+        "en": "Tressa EX",
+        "ja": "トレサEx",
+        "zhCN": "特蕾莎Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "trish",
+      "bwikiId": "bwiki-character:22",
+      "names": {
+        "en": "Trish",
+        "ja": "トリッシュ",
+        "zhCN": "特里休"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "tytos",
+      "bwikiId": "bwiki-character:136",
+      "names": {
+        "en": "Tytos",
+        "ja": "タイタス",
+        "zhCN": "泰塔斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "varkyn",
+      "bwikiId": "bwiki-character:92",
+      "names": {
+        "en": "Varkyn",
+        "ja": "ヴァルカン",
+        "zhCN": "瓦尔堪"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "viola",
+      "bwikiId": "bwiki-character:5",
+      "names": {
+        "en": "Viola",
+        "ja": "ヴィオラ",
+        "zhCN": "薇欧拉"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "viola_ex",
+      "bwikiId": "bwiki-character:230",
+      "names": {
+        "en": "Viola EX",
+        "ja": "ヴィオラEx",
+        "zhCN": "薇欧拉Ex"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "vivian",
+      "bwikiId": "bwiki-character:48",
+      "names": {
+        "en": "Vivian",
+        "ja": "ビビアン",
+        "zhCN": "薇薇安"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "w’ludai",
+      "bwikiId": "bwiki-character:117",
+      "names": {
+        "en": "W’ludai",
+        "ja": "ウルダイ",
+        "zhCN": "乌·鲁代"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "wingate",
+      "bwikiId": "bwiki-character:9",
+      "names": {
+        "en": "Wingate",
+        "ja": "ウィンゲート",
+        "zhCN": "温格特"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "yan_long",
+      "bwikiId": "bwiki-character:116",
+      "names": {
+        "en": "Yan Long",
+        "ja": "イェンロン",
+        "zhCN": "炎龙"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "yugo",
+      "bwikiId": "bwiki-character:46",
+      "names": {
+        "en": "Yugo",
+        "ja": "ウーゴ",
+        "zhCN": "伍格"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "yukes",
+      "bwikiId": "bwiki-character:137",
+      "names": {
+        "en": "Yukes",
+        "ja": "ユークス",
+        "zhCN": "尤科斯"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "yunnie",
+      "bwikiId": "bwiki-character:106",
+      "names": {
+        "en": "Yunnie",
+        "ja": "ユーニィ",
+        "zhCN": "悠妮"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "z’aanta",
+      "bwikiId": "bwiki-character:80",
+      "names": {
+        "en": "Z’aanta",
+        "ja": "ザンター",
+        "zhCN": "闪达"
+      },
+      "method": "exact-unique-japanese-name"
+    },
+    {
+      "vixayId": "zenia",
+      "bwikiId": "bwiki-character:139",
+      "names": {
+        "en": "Zenia",
+        "ja": "ゼニア",
+        "zhCN": "泽妮亚"
+      },
+      "method": "exact-unique-japanese-name"
+    }
+  ],
+  "ambiguous": [],
+  "vixayOnly": [],
+  "bwikiOnly": [
+    "bwiki-character:232",
+    "bwiki-character:246",
+    "bwiki-character:247",
+    "bwiki-character:248",
+    "bwiki-character:249",
+    "bwiki-character:250",
+    "bwiki-character:251",
+    "bwiki-character:252",
+    "bwiki-character:253",
+    "bwiki-character:254",
+    "bwiki-character:255",
+    "bwiki-character:256",
+    "bwiki-character:257",
+    "bwiki-character:258",
+    "bwiki-character:259",
+    "bwiki-character:260",
+    "bwiki-character:261",
+    "bwiki-character:262",
+    "bwiki-character:263",
+    "bwiki-character:264",
+    "bwiki-character:265",
+    "bwiki-character:266",
+    "bwiki-character:267",
+    "bwiki-character:268",
+    "bwiki-character:269",
+    "bwiki-character:270",
+    "bwiki-character:271",
+    "bwiki-character:272",
+    "bwiki-character:273",
+    "bwiki-character:274",
+    "bwiki-character:275",
+    "bwiki-character:276",
+    "bwiki-character:277",
+    "bwiki-character:278",
+    "bwiki-character:279",
+    "bwiki-character:280",
+    "bwiki-character:281",
+    "bwiki-character:282",
+    "bwiki-character:283",
+    "bwiki-character:284",
+    "bwiki-character:285",
+    "bwiki-character:286",
+    "bwiki-character:287",
+    "bwiki-character:288",
+    "bwiki-character:289",
+    "bwiki-character:290",
+    "bwiki-character:291",
+    "bwiki-character:292",
+    "bwiki-character:293",
+    "bwiki-character:294"
+  ]
+}

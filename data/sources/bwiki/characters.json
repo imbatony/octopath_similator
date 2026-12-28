@@ -1,0 +1,6795 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T17:29:22.087Z",
+  "source": {
+    "url": "https://wiki.biligame.com/octopathsp/旅人图鉴",
+    "api": "https://wiki.biligame.com/octopathsp/api.php",
+    "license": "CC BY-NC-SA",
+    "server": "China"
+  },
+  "counts": {
+    "characters": 294,
+    "releasedInChina": 269,
+    "missingJapaneseNames": 0
+  },
+  "characters": [
+    {
+      "id": "bwiki-character:1",
+      "serial": 1,
+      "pageTitle": "索菲亚",
+      "names": {
+        "zhCN": "索菲亚",
+        "ja": "ソフィア"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E8%8F%B2%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:2",
+      "serial": 2,
+      "pageTitle": "特欧",
+      "names": {
+        "zhCN": "特欧",
+        "ja": "テオ"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%89%B9%E6%AC%A7"
+    },
+    {
+      "id": "bwiki-character:3",
+      "serial": 3,
+      "pageTitle": "吉尔德罗伊",
+      "names": {
+        "zhCN": "吉尔德罗伊",
+        "ja": "ギルデロイ"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%90%89%E5%B0%94%E5%BE%B7%E7%BD%97%E4%BC%8A"
+    },
+    {
+      "id": "bwiki-character:4",
+      "serial": 4,
+      "pageTitle": "莉妮特",
+      "names": {
+        "zhCN": "莉妮特",
+        "ja": "リネット"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%89%E5%A6%AE%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:5",
+      "serial": 5,
+      "pageTitle": "薇欧拉",
+      "names": {
+        "zhCN": "薇欧拉",
+        "ja": "ヴィオラ"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%96%87%E6%AC%A7%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:6",
+      "serial": 6,
+      "pageTitle": "米罗德",
+      "names": {
+        "zhCN": "米罗德",
+        "ja": "ミロード"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B1%B3%E7%BD%97%E5%BE%B7"
+    },
+    {
+      "id": "bwiki-character:7",
+      "serial": 7,
+      "pageTitle": "菲欧儿",
+      "names": {
+        "zhCN": "菲欧儿",
+        "ja": "フィオル"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8F%B2%E6%AC%A7%E5%84%BF"
+    },
+    {
+      "id": "bwiki-character:8",
+      "serial": 8,
+      "pageTitle": "斯凯亚克罗",
+      "names": {
+        "zhCN": "斯凯亚克罗",
+        "ja": "スケアクロウ"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%96%AF%E5%87%AF%E4%BA%9A%E5%85%8B%E7%BD%97"
+    },
+    {
+      "id": "bwiki-character:9",
+      "serial": 9,
+      "pageTitle": "温格特",
+      "names": {
+        "zhCN": "温格特",
+        "ja": "ウィンゲート"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B8%A9%E6%A0%BC%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:10",
+      "serial": 10,
+      "pageTitle": "卡尔茨",
+      "names": {
+        "zhCN": "卡尔茨",
+        "ja": "カルツ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E5%B0%94%E8%8C%A8"
+    },
+    {
+      "id": "bwiki-character:11",
+      "serial": 11,
+      "pageTitle": "克雷斯",
+      "names": {
+        "zhCN": "克雷斯",
+        "ja": "クレス"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%85%8B%E9%9B%B7%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:12",
+      "serial": 12,
+      "pageTitle": "德文",
+      "names": {
+        "zhCN": "德文",
+        "ja": "デヴィン"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BE%B7%E6%96%87"
+    },
+    {
+      "id": "bwiki-character:13",
+      "serial": 13,
+      "pageTitle": "哈因茨",
+      "names": {
+        "zhCN": "哈因茨",
+        "ja": "ハインツ"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%93%88%E5%9B%A0%E8%8C%A8"
+    },
+    {
+      "id": "bwiki-character:14",
+      "serial": 14,
+      "pageTitle": "皮雅",
+      "names": {
+        "zhCN": "皮雅",
+        "ja": "ピア"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%9A%AE%E9%9B%85"
+    },
+    {
+      "id": "bwiki-character:15",
+      "serial": 15,
+      "pageTitle": "梅蕾特",
+      "names": {
+        "zhCN": "梅蕾特",
+        "ja": "メレット"
+      },
+      "job": "药师",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%A2%85%E8%95%BE%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:16",
+      "serial": 16,
+      "pageTitle": "拉莫纳",
+      "names": {
+        "zhCN": "拉莫纳",
+        "ja": "ラモーナ"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8B%89%E8%8E%AB%E7%BA%B3"
+    },
+    {
+      "id": "bwiki-character:17",
+      "serial": 17,
+      "pageTitle": "卢塞塔",
+      "names": {
+        "zhCN": "卢塞塔",
+        "ja": "ルーセッタ"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A2%E5%A1%9E%E5%A1%94"
+    },
+    {
+      "id": "bwiki-character:18",
+      "serial": 18,
+      "pageTitle": "米娜",
+      "names": {
+        "zhCN": "米娜",
+        "ja": "ミーナ"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B1%B3%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:19",
+      "serial": 19,
+      "pageTitle": "佩雷迪尔",
+      "names": {
+        "zhCN": "佩雷迪尔",
+        "ja": "ペレディール"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BD%A9%E9%9B%B7%E8%BF%AA%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:20",
+      "serial": 20,
+      "pageTitle": "劳拉",
+      "names": {
+        "zhCN": "劳拉",
+        "ja": "ラウラ"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8A%B3%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:21",
+      "serial": 21,
+      "pageTitle": "阿什兰",
+      "names": {
+        "zhCN": "阿什兰",
+        "ja": "アシラン"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E4%BB%80%E5%85%B0"
+    },
+    {
+      "id": "bwiki-character:22",
+      "serial": 22,
+      "pageTitle": "特里休",
+      "names": {
+        "zhCN": "特里休",
+        "ja": "トリッシュ"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%89%B9%E9%87%8C%E4%BC%91"
+    },
+    {
+      "id": "bwiki-character:23",
+      "serial": 23,
+      "pageTitle": "塔希尔",
+      "names": {
+        "zhCN": "塔希尔",
+        "ja": "ターヒル"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%94%E5%B8%8C%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:24",
+      "serial": 24,
+      "pageTitle": "洁卡莉特",
+      "names": {
+        "zhCN": "洁卡莉特",
+        "ja": "ジークリット"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B4%81%E5%8D%A1%E8%8E%89%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:25",
+      "serial": 25,
+      "pageTitle": "贝尔特朗",
+      "names": {
+        "zhCN": "贝尔特朗",
+        "ja": "ベルトラン"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B4%9D%E5%B0%94%E7%89%B9%E6%9C%97"
+    },
+    {
+      "id": "bwiki-character:26",
+      "serial": 26,
+      "pageTitle": "迈尔斯",
+      "names": {
+        "zhCN": "迈尔斯",
+        "ja": "マイルズ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%BF%88%E5%B0%94%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:27",
+      "serial": 27,
+      "pageTitle": "卡米拉",
+      "names": {
+        "zhCN": "卡米拉",
+        "ja": "カミラ"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E7%B1%B3%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:28",
+      "serial": 28,
+      "pageTitle": "阿孜莱特",
+      "names": {
+        "zhCN": "阿孜莱特",
+        "ja": "アズライト"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E5%AD%9C%E8%8E%B1%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:29",
+      "serial": 29,
+      "pageTitle": "贝尔加",
+      "names": {
+        "zhCN": "贝尔加",
+        "ja": "ヘルガ"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B4%9D%E5%B0%94%E5%8A%A0"
+    },
+    {
+      "id": "bwiki-character:30",
+      "serial": 30,
+      "pageTitle": "巴拉德",
+      "names": {
+        "zhCN": "巴拉德",
+        "ja": "バラッド"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B7%B4%E6%8B%89%E5%BE%B7"
+    },
+    {
+      "id": "bwiki-character:31",
+      "serial": 31,
+      "pageTitle": "梅诺",
+      "names": {
+        "zhCN": "梅诺",
+        "ja": "メノ"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%A2%85%E8%AF%BA"
+    },
+    {
+      "id": "bwiki-character:32",
+      "serial": 32,
+      "pageTitle": "塞德里克",
+      "names": {
+        "zhCN": "塞德里克",
+        "ja": "セドリック"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%9E%E5%BE%B7%E9%87%8C%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:33",
+      "serial": 33,
+      "pageTitle": "诺艾尔",
+      "names": {
+        "zhCN": "诺艾尔",
+        "ja": "ノエル"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%AF%BA%E8%89%BE%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:34",
+      "serial": 34,
+      "pageTitle": "玛德蕾妮",
+      "names": {
+        "zhCN": "玛德蕾妮",
+        "ja": "マドレーヌ"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%8E%9B%E5%BE%B7%E8%95%BE%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:35",
+      "serial": 35,
+      "pageTitle": "罗迪恩",
+      "names": {
+        "zhCN": "罗迪恩",
+        "ja": "ロディオン"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BD%97%E8%BF%AA%E6%81%A9"
+    },
+    {
+      "id": "bwiki-character:36",
+      "serial": 36,
+      "pageTitle": "歇尔薇",
+      "names": {
+        "zhCN": "歇尔薇",
+        "ja": "シェルビー"
+      },
+      "job": "药师",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AD%87%E5%B0%94%E8%96%87"
+    },
+    {
+      "id": "bwiki-character:37",
+      "serial": 37,
+      "pageTitle": "莉塔",
+      "names": {
+        "zhCN": "莉塔",
+        "ja": "リタ"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%89%E5%A1%94"
+    },
+    {
+      "id": "bwiki-character:38",
+      "serial": 38,
+      "pageTitle": "法维欧",
+      "names": {
+        "zhCN": "法维欧",
+        "ja": "ファビオ"
+      },
+      "job": "舞者",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%95%E7%BB%B4%E6%AC%A7"
+    },
+    {
+      "id": "bwiki-character:39",
+      "serial": 39,
+      "pageTitle": "伊利斯",
+      "names": {
+        "zhCN": "伊利斯",
+        "ja": "イリス"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BC%8A%E5%88%A9%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:40",
+      "serial": 40,
+      "pageTitle": "梅贝儿",
+      "names": {
+        "zhCN": "梅贝儿",
+        "ja": "メイベル"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%A2%85%E8%B4%9D%E5%84%BF"
+    },
+    {
+      "id": "bwiki-character:41",
+      "serial": 41,
+      "pageTitle": "多利",
+      "names": {
+        "zhCN": "多利",
+        "ja": "ドリー"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A4%9A%E5%88%A9"
+    },
+    {
+      "id": "bwiki-character:42",
+      "serial": 42,
+      "pageTitle": "尤妮丝",
+      "names": {
+        "zhCN": "尤妮丝",
+        "ja": "ユニス"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%A4%E5%A6%AE%E4%B8%9D"
+    },
+    {
+      "id": "bwiki-character:43",
+      "serial": 43,
+      "pageTitle": "弗利欧",
+      "names": {
+        "zhCN": "弗利欧",
+        "ja": "フリオ"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BC%97%E5%88%A9%E6%AC%A7"
+    },
+    {
+      "id": "bwiki-character:44",
+      "serial": 44,
+      "pageTitle": "梅妮",
+      "names": {
+        "zhCN": "梅妮",
+        "ja": "メニー"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%A2%85%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:45",
+      "serial": 45,
+      "pageTitle": "南娜",
+      "names": {
+        "zhCN": "南娜",
+        "ja": "ナンナ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%97%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:46",
+      "serial": 46,
+      "pageTitle": "伍格",
+      "names": {
+        "zhCN": "伍格",
+        "ja": "ウーゴ"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BC%8D%E6%A0%BC"
+    },
+    {
+      "id": "bwiki-character:47",
+      "serial": 47,
+      "pageTitle": "萨妮",
+      "names": {
+        "zhCN": "萨妮",
+        "ja": "サニー"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%90%A8%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:48",
+      "serial": 48,
+      "pageTitle": "薇薇安",
+      "names": {
+        "zhCN": "薇薇安",
+        "ja": "ビビアン"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%96%87%E8%96%87%E5%AE%89"
+    },
+    {
+      "id": "bwiki-character:49",
+      "serial": 49,
+      "pageTitle": "古提",
+      "names": {
+        "zhCN": "古提",
+        "ja": "グティ"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8F%A4%E6%8F%90"
+    },
+    {
+      "id": "bwiki-character:50",
+      "serial": 50,
+      "pageTitle": "科妮",
+      "names": {
+        "zhCN": "科妮",
+        "ja": "コニー"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%A7%91%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:51",
+      "serial": 51,
+      "pageTitle": "卡萝尔",
+      "names": {
+        "zhCN": "卡萝尔",
+        "ja": "キャロル"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E8%90%9D%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:52",
+      "serial": 52,
+      "pageTitle": "弗昂",
+      "names": {
+        "zhCN": "弗昂",
+        "ja": "フアン"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BC%97%E6%98%82"
+    },
+    {
+      "id": "bwiki-character:53",
+      "serial": 53,
+      "pageTitle": "特利",
+      "names": {
+        "zhCN": "特利",
+        "ja": "テリー"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%89%B9%E5%88%A9"
+    },
+    {
+      "id": "bwiki-character:54",
+      "serial": 54,
+      "pageTitle": "帕尔",
+      "names": {
+        "zhCN": "帕尔",
+        "ja": "パール"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%95%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:55",
+      "serial": 55,
+      "pageTitle": "赫塞",
+      "names": {
+        "zhCN": "赫塞",
+        "ja": "ホセ"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%AB%E5%A1%9E"
+    },
+    {
+      "id": "bwiki-character:56",
+      "serial": 56,
+      "pageTitle": "比利",
+      "names": {
+        "zhCN": "比利",
+        "ja": "ビリー"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AF%94%E5%88%A9"
+    },
+    {
+      "id": "bwiki-character:57",
+      "serial": 57,
+      "pageTitle": "费丽妮",
+      "names": {
+        "zhCN": "费丽妮",
+        "ja": "フェリーネ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B4%B9%E4%B8%BD%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:58",
+      "serial": 58,
+      "pageTitle": "迪艾格",
+      "names": {
+        "zhCN": "迪艾格",
+        "ja": "ディエゴ"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%BF%AA%E8%89%BE%E6%A0%BC"
+    },
+    {
+      "id": "bwiki-character:59",
+      "serial": 59,
+      "pageTitle": "佩妮",
+      "names": {
+        "zhCN": "佩妮",
+        "ja": "ペニー"
+      },
+      "job": "药师",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BD%A9%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:60",
+      "serial": 60,
+      "pageTitle": "萨莉亚",
+      "names": {
+        "zhCN": "萨莉亚",
+        "ja": "サーリア"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%90%A8%E8%8E%89%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:61",
+      "serial": 61,
+      "pageTitle": "霍尔赫",
+      "names": {
+        "zhCN": "霍尔赫",
+        "ja": "ホルヘ"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9C%8D%E5%B0%94%E8%B5%AB"
+    },
+    {
+      "id": "bwiki-character:62",
+      "serial": 62,
+      "pageTitle": "哈利",
+      "names": {
+        "zhCN": "哈利",
+        "ja": "ハリー"
+      },
+      "job": "舞者",
+      "influence": "富足",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%93%88%E5%88%A9"
+    },
+    {
+      "id": "bwiki-character:63",
+      "serial": 63,
+      "pageTitle": "伊布林",
+      "names": {
+        "zhCN": "伊布林",
+        "ja": "イヴリン"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BC%8A%E5%B8%83%E6%9E%97"
+    },
+    {
+      "id": "bwiki-character:64",
+      "serial": 64,
+      "pageTitle": "马努埃尔",
+      "names": {
+        "zhCN": "马努埃尔",
+        "ja": "マヌエル"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 3,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2020/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%A9%AC%E5%8A%AA%E5%9F%83%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:65",
+      "serial": 65,
+      "pageTitle": "洁卡莉特Ex",
+      "names": {
+        "zhCN": "洁卡莉特Ex",
+        "ja": "ジークリットEx"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "活动赠送,普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2025/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B4%81%E5%8D%A1%E8%8E%89%E7%89%B9Ex"
+    },
+    {
+      "id": "bwiki-character:66",
+      "serial": 66,
+      "pageTitle": "赛拉斯",
+      "names": {
+        "zhCN": "赛拉斯",
+        "ja": "サイラス"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "冰",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": "2021/03/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%9B%E6%8B%89%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:67",
+      "serial": 67,
+      "pageTitle": "海茵特",
+      "names": {
+        "zhCN": "海茵特",
+        "ja": "ハンイット"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "弓",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/30",
+        "japan": "2020/11/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B5%B7%E8%8C%B5%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:68",
+      "serial": 68,
+      "pageTitle": "希斯柯特",
+      "names": {
+        "zhCN": "希斯柯特",
+        "ja": "ヒースコート"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/07/04",
+        "japan": "2020/11/12"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%8C%E6%96%AF%E6%9F%AF%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:69",
+      "serial": 69,
+      "pageTitle": "纳尔",
+      "names": {
+        "zhCN": "纳尔",
+        "ja": "ナール"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BA%B3%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:70",
+      "serial": 70,
+      "pageTitle": "泰蕾兹",
+      "names": {
+        "zhCN": "泰蕾兹",
+        "ja": "テレーズ"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/06/13",
+        "japan": "2020/11/26"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%B0%E8%95%BE%E5%85%B9"
+    },
+    {
+      "id": "bwiki-character:71",
+      "serial": 71,
+      "pageTitle": "杜兰",
+      "names": {
+        "zhCN": "杜兰",
+        "ja": "デュラン"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9D%9C%E5%85%B0"
+    },
+    {
+      "id": "bwiki-character:72",
+      "serial": 72,
+      "pageTitle": "妮可拉",
+      "names": {
+        "zhCN": "妮可拉",
+        "ja": "ニコラ"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/12/12",
+        "japan": "2020/12/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A6%AE%E5%8F%AF%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:73",
+      "serial": 73,
+      "pageTitle": "科尔尼利亚",
+      "names": {
+        "zhCN": "科尔尼利亚",
+        "ja": "コルネリア"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%A7%91%E5%B0%94%E5%B0%BC%E5%88%A9%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:74",
+      "serial": 74,
+      "pageTitle": "莫露露",
+      "names": {
+        "zhCN": "莫露露",
+        "ja": "モルルッソ"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/08/29",
+        "japan": "2020/12/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%AB%E9%9C%B2%E9%9C%B2"
+    },
+    {
+      "id": "bwiki-character:75",
+      "serial": 75,
+      "pageTitle": "肯尼斯",
+      "names": {
+        "zhCN": "肯尼斯",
+        "ja": "ケネス"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%82%AF%E5%B0%BC%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:76",
+      "serial": 76,
+      "pageTitle": "特蕾莎",
+      "names": {
+        "zhCN": "特蕾莎",
+        "ja": "トレサ"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "活动赠送，普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/11/14",
+        "japan": "2021/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%89%B9%E8%95%BE%E8%8E%8E"
+    },
+    {
+      "id": "bwiki-character:77",
+      "serial": 77,
+      "pageTitle": "莱欧尼尔",
+      "names": {
+        "zhCN": "莱欧尼尔",
+        "ja": "ライオネル"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/05/30",
+        "japan": "2021/01/14"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%B1%E6%AC%A7%E5%B0%BC%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:78",
+      "serial": 78,
+      "pageTitle": "艾弗伦",
+      "names": {
+        "zhCN": "艾弗伦",
+        "ja": "エフレン"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E5%BC%97%E4%BC%A6"
+    },
+    {
+      "id": "bwiki-character:79",
+      "serial": 79,
+      "pageTitle": "多萝德娅",
+      "names": {
+        "zhCN": "多萝德娅",
+        "ja": "ドロテア"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/06/27",
+        "japan": "2021/01/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A4%9A%E8%90%9D%E5%BE%B7%E5%A8%85"
+    },
+    {
+      "id": "bwiki-character:80",
+      "serial": 80,
+      "pageTitle": "闪达",
+      "names": {
+        "zhCN": "闪达",
+        "ja": "ザンター"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "弓",
+        "扇子",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/08/22",
+        "japan": "2021/01/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%97%AA%E8%BE%BE"
+    },
+    {
+      "id": "bwiki-character:81",
+      "serial": 81,
+      "pageTitle": "波拉",
+      "names": {
+        "zhCN": "波拉",
+        "ja": "ポーラ"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%A2%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:82",
+      "serial": 82,
+      "pageTitle": "缇奇莲",
+      "names": {
+        "zhCN": "缇奇莲",
+        "ja": "ティキレン"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/05/30",
+        "japan": "2021/02/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BC%87%E5%A5%87%E8%8E%B2"
+    },
+    {
+      "id": "bwiki-character:83",
+      "serial": 83,
+      "pageTitle": "勒凡",
+      "names": {
+        "zhCN": "勒凡",
+        "ja": "レヴァン"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8B%92%E5%87%A1"
+    },
+    {
+      "id": "bwiki-character:84",
+      "serial": 84,
+      "pageTitle": "哈雷",
+      "names": {
+        "zhCN": "哈雷",
+        "ja": "ハーレー"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/07/04",
+        "japan": "2021/02/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%93%88%E9%9B%B7"
+    },
+    {
+      "id": "bwiki-character:85",
+      "serial": 85,
+      "pageTitle": "卢米斯",
+      "names": {
+        "zhCN": "卢米斯",
+        "ja": "リュミス"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "斧",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/10/3",
+        "japan": "2021/02/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A2%E7%B1%B3%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:86",
+      "serial": 86,
+      "pageTitle": "约伦",
+      "names": {
+        "zhCN": "约伦",
+        "ja": "ヨルン"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BA%A6%E4%BC%A6"
+    },
+    {
+      "id": "bwiki-character:87",
+      "serial": 87,
+      "pageTitle": "戈洛萨姆",
+      "names": {
+        "zhCN": "戈洛萨姆",
+        "ja": "グロッサム"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/06/20",
+        "japan": "2021/03/11"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%88%88%E6%B4%9B%E8%90%A8%E5%A7%86"
+    },
+    {
+      "id": "bwiki-character:88",
+      "serial": 88,
+      "pageTitle": "斯特多",
+      "names": {
+        "zhCN": "斯特多",
+        "ja": "ステッド"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/03/20",
+        "japan": "2021/03/11"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%96%AF%E7%89%B9%E5%A4%9A"
+    },
+    {
+      "id": "bwiki-character:89",
+      "serial": 89,
+      "pageTitle": "雪娜",
+      "names": {
+        "zhCN": "雪娜",
+        "ja": "チェルナ"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%AA%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:90",
+      "serial": 90,
+      "pageTitle": "爱丽莎",
+      "names": {
+        "zhCN": "爱丽莎",
+        "ja": "エリザ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/08/29",
+        "japan": "2021/03/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%88%B1%E4%B8%BD%E8%8E%8E"
+    },
+    {
+      "id": "bwiki-character:91",
+      "serial": 91,
+      "pageTitle": "洛洛",
+      "names": {
+        "zhCN": "洛洛",
+        "ja": "ロロ"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "杖",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B4%9B%E6%B4%9B"
+    },
+    {
+      "id": "bwiki-character:92",
+      "serial": 92,
+      "pageTitle": "瓦尔堪",
+      "names": {
+        "zhCN": "瓦尔堪",
+        "ja": "ヴァルカン"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "书",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/07/11",
+        "japan": "2021/04/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%93%A6%E5%B0%94%E5%A0%AA"
+    },
+    {
+      "id": "bwiki-character:93",
+      "serial": 93,
+      "pageTitle": "卡杰斯",
+      "names": {
+        "zhCN": "卡杰斯",
+        "ja": "カージェス"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/09/19",
+        "japan": "2021/04/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E6%9D%B0%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:94",
+      "serial": 94,
+      "pageTitle": "艾维斯",
+      "names": {
+        "zhCN": "艾维斯",
+        "ja": "エルヴィス"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "活动赠送",
+      "breakthroughWeaknesses": [
+        "书",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/06/06",
+        "japan": "2021/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E7%BB%B4%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:95",
+      "serial": 95,
+      "pageTitle": "亚黛拉",
+      "names": {
+        "zhCN": "亚黛拉",
+        "ja": "アデル"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（勇气默示录）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/06/06",
+        "japan": "2021/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BA%9A%E9%BB%9B%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:96",
+      "serial": 96,
+      "pageTitle": "伊蒂亚",
+      "names": {
+        "zhCN": "伊蒂亚",
+        "ja": "イデア"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（勇气默示录）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/06/06",
+        "japan": "2021/05/06"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BC%8A%E8%92%82%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:97",
+      "serial": 97,
+      "pageTitle": "阿尼艾斯",
+      "names": {
+        "zhCN": "阿尼艾斯",
+        "ja": "アニエス"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（勇气默示录）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/06/06",
+        "japan": "2021/05/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E5%B0%BC%E8%89%BE%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:98",
+      "serial": 98,
+      "pageTitle": "利·杜",
+      "names": {
+        "zhCN": "利·杜",
+        "ja": "リトゥ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/07/25",
+        "japan": "2021/05/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%88%A9%C2%B7%E6%9D%9C"
+    },
+    {
+      "id": "bwiki-character:99",
+      "serial": 99,
+      "pageTitle": "穆露",
+      "names": {
+        "zhCN": "穆露",
+        "ja": "ムールゥ"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/03/27",
+        "japan": "2021/05/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%A9%86%E9%9C%B2"
+    },
+    {
+      "id": "bwiki-character:100",
+      "serial": 100,
+      "pageTitle": "普洛梅",
+      "names": {
+        "zhCN": "普洛梅",
+        "ja": "プロメ"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/05/08",
+        "japan": "2021/06/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%99%AE%E6%B4%9B%E6%A2%85"
+    },
+    {
+      "id": "bwiki-character:101",
+      "serial": 101,
+      "pageTitle": "加特露德",
+      "names": {
+        "zhCN": "加特露德",
+        "ja": "ガートルード"
+      },
+      "job": "药师",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/08/08",
+        "japan": "2021/06/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8A%A0%E7%89%B9%E9%9C%B2%E5%BE%B7"
+    },
+    {
+      "id": "bwiki-character:102",
+      "serial": 102,
+      "pageTitle": "索蕾犹",
+      "names": {
+        "zhCN": "索蕾犹",
+        "ja": "ソレイユ"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/08/01",
+        "japan": "2021/06/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E8%95%BE%E7%8A%B9"
+    },
+    {
+      "id": "bwiki-character:103",
+      "serial": 103,
+      "pageTitle": "奥黛特",
+      "names": {
+        "zhCN": "奥黛特",
+        "ja": "オデット"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "书",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/09/05",
+        "japan": "2021/07/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%A5%E9%BB%9B%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:104",
+      "serial": 104,
+      "pageTitle": "普里姆萝洁",
+      "names": {
+        "zhCN": "普里姆萝洁",
+        "ja": "プリムロゼ"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/05/23",
+        "japan": "2021/07/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%99%AE%E9%87%8C%E5%A7%86%E8%90%9D%E6%B4%81"
+    },
+    {
+      "id": "bwiki-character:105",
+      "serial": 105,
+      "pageTitle": "江连",
+      "names": {
+        "zhCN": "江连",
+        "ja": "コウレン"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/10/17",
+        "japan": "2021/07/21"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B1%9F%E8%BF%9E"
+    },
+    {
+      "id": "bwiki-character:106",
+      "serial": 106,
+      "pageTitle": "悠妮",
+      "names": {
+        "zhCN": "悠妮",
+        "ja": "ユーニィ"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "斧",
+        "弓",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/08/22",
+        "japan": "2021/07/21"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%82%A0%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:107",
+      "serial": 107,
+      "pageTitle": "卡尔多娜",
+      "names": {
+        "zhCN": "卡尔多娜",
+        "ja": "カルドナ"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/11/07",
+        "japan": "2021/08/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E5%B0%94%E5%A4%9A%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:108",
+      "serial": 108,
+      "pageTitle": "法尔克",
+      "names": {
+        "zhCN": "法尔可",
+        "ja": "ファルコ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2025/05/08",
+        "japan": "2021/08/26"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%95%E5%B0%94%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:109",
+      "serial": 109,
+      "pageTitle": "莉安娜",
+      "names": {
+        "zhCN": "莉安娜",
+        "ja": "リアナ"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/11/07",
+        "japan": "2021/09/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%89%E5%AE%89%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:110",
+      "serial": 110,
+      "pageTitle": "吉尔梅拉",
+      "names": {
+        "zhCN": "吉尔梅拉",
+        "ja": "ジルメイラ"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/10/31",
+        "japan": "2021/09/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%90%89%E5%B0%94%E6%A2%85%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:111",
+      "serial": 111,
+      "pageTitle": "莲见",
+      "names": {
+        "zhCN": "莲见",
+        "ja": "ハスミ"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/07/25",
+        "japan": "2021/09/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%B2%E8%A7%81"
+    },
+    {
+      "id": "bwiki-character:112",
+      "serial": 112,
+      "pageTitle": "赛西莉",
+      "names": {
+        "zhCN": "赛西莉",
+        "ja": "セシリー"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "斧",
+        "书",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/07/25",
+        "japan": "2021/10/07"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%9B%E8%A5%BF%E8%8E%89"
+    },
+    {
+      "id": "bwiki-character:113",
+      "serial": 113,
+      "pageTitle": "拉斯",
+      "names": {
+        "zhCN": "拉斯",
+        "ja": "ラース"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/07/25",
+        "japan": "2021/10/07"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8B%89%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:114",
+      "serial": 114,
+      "pageTitle": "欧尔贝克",
+      "names": {
+        "zhCN": "欧尔贝克",
+        "ja": "オルベリク"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/07/11",
+        "japan": "2021/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E5%B0%94%E8%B4%9D%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:115",
+      "serial": 115,
+      "pageTitle": "欧菲莉亚",
+      "names": {
+        "zhCN": "欧菲莉亚",
+        "ja": "オフィーリア"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/07/11",
+        "japan": "2021/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E8%8F%B2%E8%8E%89%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:116",
+      "serial": 116,
+      "pageTitle": "炎龙",
+      "names": {
+        "zhCN": "炎龙",
+        "ja": "イェンロン"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/09/12",
+        "japan": "2021/10/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%82%8E%E9%BE%99"
+    },
+    {
+      "id": "bwiki-character:117",
+      "serial": 117,
+      "pageTitle": "乌·鲁代",
+      "names": {
+        "zhCN": "乌·鲁代",
+        "ja": "ウルダイ"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/06/13",
+        "japan": "2021/11/11"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%B9%8C%C2%B7%E9%B2%81%E4%BB%A3"
+    },
+    {
+      "id": "bwiki-character:118",
+      "serial": 118,
+      "pageTitle": "贝兹",
+      "names": {
+        "zhCN": "贝兹",
+        "ja": "ヘイズ"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/08/15",
+        "japan": "2021/11/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B4%9D%E5%85%B9"
+    },
+    {
+      "id": "bwiki-character:119",
+      "serial": 119,
+      "pageTitle": "缇缇",
+      "names": {
+        "zhCN": "缇缇",
+        "ja": "ティティ"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/05/22",
+        "japan": "2021/12/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BC%87%E7%BC%87"
+    },
+    {
+      "id": "bwiki-character:120",
+      "serial": 120,
+      "pageTitle": "尼兰娜拉",
+      "names": {
+        "zhCN": "尼兰娜拉",
+        "ja": "ニーナラーナ"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "书",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/07/18",
+        "japan": "2021/12/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%BC%E5%85%B0%E5%A8%9C%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:121",
+      "serial": 121,
+      "pageTitle": "约书亚",
+      "names": {
+        "zhCN": "约书亚",
+        "ja": "ジョシュア"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/11/28",
+        "japan": "2021/12/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BA%A6%E4%B9%A6%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:122",
+      "serial": 122,
+      "pageTitle": "拉尔戈",
+      "names": {
+        "zhCN": "拉尔戈",
+        "ja": "ラルゴ"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "弓",
+        "火",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/10/10",
+        "japan": "2021/12/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8B%89%E5%B0%94%E6%88%88"
+    },
+    {
+      "id": "bwiki-character:123",
+      "serial": 123,
+      "pageTitle": "泰里翁",
+      "names": {
+        "zhCN": "泰里翁",
+        "ja": "テリオン"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/08/08",
+        "japan": "2022/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%B0%E9%87%8C%E7%BF%81"
+    },
+    {
+      "id": "bwiki-character:124",
+      "serial": 124,
+      "pageTitle": "库洛艾",
+      "names": {
+        "zhCN": "库洛艾",
+        "ja": "クロエ"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/02/20",
+        "japan": "2022/01/06"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BA%93%E6%B4%9B%E8%89%BE"
+    },
+    {
+      "id": "bwiki-character:125",
+      "serial": 125,
+      "pageTitle": "诺妮雅",
+      "names": {
+        "zhCN": "诺妮雅",
+        "ja": "ノーニャ"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "枪",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/01/16",
+        "japan": "2022/01/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%AF%BA%E5%A6%AE%E9%9B%85"
+    },
+    {
+      "id": "bwiki-character:126",
+      "serial": 126,
+      "pageTitle": "埃尔欧诺拉",
+      "names": {
+        "zhCN": "埃尔欧诺拉",
+        "ja": "エレオノーラ"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2025/04/17",
+        "japan": "2022/02/03"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%9F%83%E5%B0%94%E6%AC%A7%E8%AF%BA%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:127",
+      "serial": 127,
+      "pageTitle": "利夏尔",
+      "names": {
+        "zhCN": "利夏尔",
+        "ja": "リシャール"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/09/12",
+        "japan": "2022/02/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%88%A9%E5%A4%8F%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:128",
+      "serial": 128,
+      "pageTitle": "2B",
+      "names": {
+        "zhCN": "2B",
+        "ja": "2B"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（尼尔：机械纪元）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "斧",
+        "火",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/09/26",
+        "japan": "2022/03/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/2B"
+    },
+    {
+      "id": "bwiki-character:129",
+      "serial": 129,
+      "pageTitle": "9S",
+      "names": {
+        "zhCN": "9S",
+        "ja": "9S"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（尼尔：机械纪元）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "火",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/09/26",
+        "japan": "2022/03/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/9S"
+    },
+    {
+      "id": "bwiki-character:130",
+      "serial": 130,
+      "pageTitle": "A2",
+      "names": {
+        "zhCN": "A2",
+        "ja": "A2"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（尼尔：机械纪元）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "斧"
+      ],
+      "releaseDates": {
+        "china": "2024/09/26",
+        "japan": "2022/03/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/A2"
+    },
+    {
+      "id": "bwiki-character:131",
+      "serial": 131,
+      "pageTitle": "亚芬",
+      "names": {
+        "zhCN": "亚芬",
+        "ja": "アーフェン"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/06/20",
+        "japan": "2022/03/17"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BA%9A%E8%8A%AC"
+    },
+    {
+      "id": "bwiki-character:132",
+      "serial": 132,
+      "pageTitle": "阿拉乌妮",
+      "names": {
+        "zhCN": "阿拉乌妮",
+        "ja": "アラウネ"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/11/21",
+        "japan": "2022/03/31"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E6%8B%89%E4%B9%8C%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:133",
+      "serial": 133,
+      "pageTitle": "克拉乌泽",
+      "names": {
+        "zhCN": "克拉乌泽",
+        "ja": "クラウザー"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/10/10",
+        "japan": "2022/04/14"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%85%8B%E6%8B%89%E4%B9%8C%E6%B3%BD"
+    },
+    {
+      "id": "bwiki-character:134",
+      "serial": 134,
+      "pageTitle": "赫尔米尼亚",
+      "names": {
+        "zhCN": "赫尔米尼亚",
+        "ja": "ヘルミニア"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "扇子",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2024/11/14",
+        "japan": "2022/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%AB%E5%B0%94%E7%B1%B3%E5%B0%BC%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:135",
+      "serial": 135,
+      "pageTitle": "亚久斯特",
+      "names": {
+        "zhCN": "亚久斯特",
+        "ja": "アーギュスト"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "书",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/11/14",
+        "japan": "2022/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BA%9A%E4%B9%85%E6%96%AF%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:136",
+      "serial": 136,
+      "pageTitle": "泰塔斯",
+      "names": {
+        "zhCN": "泰塔斯",
+        "ja": "タイタス"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/11/14",
+        "japan": "2022/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%B0%E5%A1%94%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:137",
+      "serial": 137,
+      "pageTitle": "尤科斯",
+      "names": {
+        "zhCN": "尤科斯",
+        "ja": "ユークス"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池（闪光的旅人）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/01/23",
+        "japan": "2022/05/12"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%A4%E7%A7%91%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:138",
+      "serial": 138,
+      "pageTitle": "隆德",
+      "names": {
+        "zhCN": "隆德",
+        "ja": "ロンド"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/02/06",
+        "japan": "2022/05/26"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9A%86%E5%BE%B7"
+    },
+    {
+      "id": "bwiki-character:139",
+      "serial": 139,
+      "pageTitle": "泽妮亚",
+      "names": {
+        "zhCN": "泽妮亚",
+        "ja": "ゼニア"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/10/17",
+        "japan": "2022/06/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%BD%E5%A6%AE%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:140",
+      "serial": 140,
+      "pageTitle": "雷比娜",
+      "names": {
+        "zhCN": "雷比娜",
+        "ja": "レヴィーナ"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "书",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/10/03",
+        "japan": "2022/06/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%B7%E6%AF%94%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:141",
+      "serial": 141,
+      "pageTitle": "萨莉莎",
+      "names": {
+        "zhCN": "萨莉莎",
+        "ja": "サリサ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/12/12",
+        "japan": "2022/06/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%90%A8%E8%8E%89%E8%8E%8E"
+    },
+    {
+      "id": "bwiki-character:142",
+      "serial": 142,
+      "pageTitle": "林悠",
+      "names": {
+        "zhCN": "林悠",
+        "ja": "リンユウ"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "杖",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/01/23",
+        "japan": "2022/06/30"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9E%97%E6%82%A0"
+    },
+    {
+      "id": "bwiki-character:143",
+      "serial": 143,
+      "pageTitle": "埃德加尔特",
+      "names": {
+        "zhCN": "埃德加尔特",
+        "ja": "エデルガルト"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/01/16",
+        "japan": "2022/07/14"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%9F%83%E5%BE%B7%E5%8A%A0%E5%B0%94%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:144",
+      "serial": 144,
+      "pageTitle": "瑟雷诺亚",
+      "names": {
+        "zhCN": "瑟雷诺亚",
+        "ja": "セレノア"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "活动赠送",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/10/24",
+        "japan": "2022/07/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%91%9F%E9%9B%B7%E8%AF%BA%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:145",
+      "serial": 145,
+      "pageTitle": "芙蕾德丽卡",
+      "names": {
+        "zhCN": "芙蕾德丽卡",
+        "ja": "フレデリカ"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（三角战略）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/10/24",
+        "japan": "2022/07/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8A%99%E8%95%BE%E5%BE%B7%E4%B8%BD%E5%8D%A1"
+    },
+    {
+      "id": "bwiki-character:146",
+      "serial": 146,
+      "pageTitle": "罗兰",
+      "names": {
+        "zhCN": "罗兰",
+        "ja": "ロラン"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（三角战略）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/10/24",
+        "japan": "2022/07/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BD%97%E5%85%B0"
+    },
+    {
+      "id": "bwiki-character:147",
+      "serial": 147,
+      "pageTitle": "索菲亚Ex",
+      "names": {
+        "zhCN": "索菲亚Ex",
+        "ja": "ソフィアEx"
+      },
+      "job": "药师",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2024/08/15",
+        "japan": "2022/08/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E8%8F%B2%E4%BA%9AEx"
+    },
+    {
+      "id": "bwiki-character:148",
+      "serial": 148,
+      "pageTitle": "菲欧儿Ex",
+      "names": {
+        "zhCN": "菲欧儿Ex",
+        "ja": "フィオルEx"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "扇子"
+      ],
+      "releaseDates": {
+        "china": "2024/08/15",
+        "japan": "2022/08/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8F%B2%E6%AC%A7%E5%84%BFEx"
+    },
+    {
+      "id": "bwiki-character:149",
+      "serial": 149,
+      "pageTitle": "艾特里克斯",
+      "names": {
+        "zhCN": "艾特里克斯",
+        "ja": "エルトリクス"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "斧",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2024/12/05",
+        "japan": "2022/08/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E7%89%B9%E9%87%8C%E5%85%8B%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:150",
+      "serial": 150,
+      "pageTitle": "特蕾莎Ex",
+      "names": {
+        "zhCN": "特蕾莎Ex",
+        "ja": "トレサEx"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2024/12/26",
+        "japan": "2022/09/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%89%B9%E8%95%BE%E8%8E%8EEx"
+    },
+    {
+      "id": "bwiki-character:151",
+      "serial": 151,
+      "pageTitle": "普里姆萝洁Ex",
+      "names": {
+        "zhCN": "普里姆萝洁Ex",
+        "ja": "プリムロゼEx"
+      },
+      "job": "药师",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/12/26",
+        "japan": "2022/09/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%99%AE%E9%87%8C%E5%A7%86%E8%90%9D%E6%B4%81Ex"
+    },
+    {
+      "id": "bwiki-character:152",
+      "serial": 152,
+      "pageTitle": "雷欧",
+      "names": {
+        "zhCN": "雷欧",
+        "ja": "レオン"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "杖"
+      ],
+      "releaseDates": {
+        "china": "2024/11/28",
+        "japan": "2022/09/29"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%B7%E6%AC%A7"
+    },
+    {
+      "id": "bwiki-character:153",
+      "serial": 153,
+      "pageTitle": "塔图洛克",
+      "names": {
+        "zhCN": "塔图洛克",
+        "ja": "タトゥロック"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "斧",
+        "杖",
+        "扇子",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/05/15",
+        "japan": "2022/10/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%94%E5%9B%BE%E6%B4%9B%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:154",
+      "serial": 154,
+      "pageTitle": "巴尔杰罗",
+      "names": {
+        "zhCN": "巴尔杰罗",
+        "ja": "バルジェロ"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/01/30",
+        "japan": "2022/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B7%B4%E5%B0%94%E6%9D%B0%E7%BD%97"
+    },
+    {
+      "id": "bwiki-character:155",
+      "serial": 155,
+      "pageTitle": "索尼娅",
+      "names": {
+        "zhCN": "索尼娅",
+        "ja": "ソニア"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/01/30",
+        "japan": "2022/10/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E5%B0%BC%E5%A8%85"
+    },
+    {
+      "id": "bwiki-character:156",
+      "serial": 156,
+      "pageTitle": "哈米",
+      "names": {
+        "zhCN": "哈米",
+        "ja": "ハミィ"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "发放（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "书",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2025/02/06",
+        "japan": "2022/11/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%93%88%E7%B1%B3"
+    },
+    {
+      "id": "bwiki-character:157",
+      "serial": 157,
+      "pageTitle": "露梅尔",
+      "names": {
+        "zhCN": "露梅尔",
+        "ja": "ルメール"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/02/13",
+        "japan": "2022/11/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9C%B2%E6%A2%85%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:158",
+      "serial": 158,
+      "pageTitle": "米罗德Ex",
+      "names": {
+        "zhCN": "米罗德Ex",
+        "ja": "ミロードEx"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（圣诞）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2024/12/19",
+        "japan": "2022/12/15"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B1%B3%E7%BD%97%E5%BE%B7Ex"
+    },
+    {
+      "id": "bwiki-character:159",
+      "serial": 159,
+      "pageTitle": "卢米斯Ex",
+      "names": {
+        "zhCN": "卢米斯Ex",
+        "ja": "リュミスEx"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（圣诞）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2024/12/19",
+        "japan": "2022/12/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A2%E7%B1%B3%E6%96%AFEx"
+    },
+    {
+      "id": "bwiki-character:160",
+      "serial": 160,
+      "pageTitle": "艾丽卡",
+      "names": {
+        "zhCN": "艾丽卡",
+        "ja": "エリカ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "雷",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/02/20",
+        "japan": "2023/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E4%B8%BD%E5%8D%A1"
+    },
+    {
+      "id": "bwiki-character:161",
+      "serial": 161,
+      "pageTitle": "阿拉乌妮Ex",
+      "names": {
+        "zhCN": "阿拉乌妮Ex",
+        "ja": "アラウネEx"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2025/02/20",
+        "japan": "2023/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E6%8B%89%E4%B9%8C%E5%A6%AEEx"
+    },
+    {
+      "id": "bwiki-character:162",
+      "serial": 162,
+      "pageTitle": "奈芙蒂",
+      "names": {
+        "zhCN": "奈芙蒂",
+        "ja": "ネフティ"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "杖",
+        "书"
+      ],
+      "releaseDates": {
+        "china": "2025/03/13",
+        "japan": "2023/01/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%88%E8%8A%99%E8%92%82"
+    },
+    {
+      "id": "bwiki-character:163",
+      "serial": 163,
+      "pageTitle": "海茵特Ex",
+      "names": {
+        "zhCN": "海茵特Ex",
+        "ja": "ハンイットEx"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "扇子",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/01/09",
+        "japan": "2023/02/02"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B5%B7%E8%8C%B5%E7%89%B9Ex"
+    },
+    {
+      "id": "bwiki-character:164",
+      "serial": 164,
+      "pageTitle": "索隆",
+      "names": {
+        "zhCN": "索隆",
+        "ja": "ソロン"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "书",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/04/10",
+        "japan": "2023/02/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E9%9A%86"
+    },
+    {
+      "id": "bwiki-character:165",
+      "serial": 165,
+      "pageTitle": "卡娜莉",
+      "names": {
+        "zhCN": "卡娜莉",
+        "ja": "カナリィ"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/05/01",
+        "japan": "2023/03/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E5%A8%9C%E8%8E%89"
+    },
+    {
+      "id": "bwiki-character:166",
+      "serial": 166,
+      "pageTitle": "奥尔斯特德",
+      "names": {
+        "zhCN": "奥尔斯特德",
+        "ja": "オルステッド"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（时空勇士联动）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "杖",
+        "火",
+        "风",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/03/20",
+        "japan": "2023/03/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%A5%E5%B0%94%E6%96%AF%E7%89%B9%E5%BE%B7"
+    },
+    {
+      "id": "bwiki-character:167",
+      "serial": 167,
+      "pageTitle": "斯特雷博格",
+      "names": {
+        "zhCN": "斯特雷博格",
+        "ja": "ストレイボウ"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（时空勇士联动）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/03/20",
+        "japan": "2023/03/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%96%AF%E7%89%B9%E9%9B%B7%E5%8D%9A%E6%A0%BC"
+    },
+    {
+      "id": "bwiki-character:168",
+      "serial": 168,
+      "pageTitle": "欧迪奥・O",
+      "names": {
+        "zhCN": "欧迪奥・O",
+        "ja": "オディオ・O"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（时空勇士联动）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/03/27",
+        "japan": "2023/04/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E8%BF%AA%E5%A5%A5%E3%83%BBO"
+    },
+    {
+      "id": "bwiki-character:169",
+      "serial": 169,
+      "pageTitle": "欧迪奥・S",
+      "names": {
+        "zhCN": "欧迪奥・S",
+        "ja": "オディオ・S"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（时空勇士联动）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/03/27",
+        "japan": "2023/04/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E8%BF%AA%E5%A5%A5%E3%83%BBS"
+    },
+    {
+      "id": "bwiki-character:170",
+      "serial": 170,
+      "pageTitle": "萨赞特斯",
+      "names": {
+        "zhCN": "萨赞特斯",
+        "ja": "サザントス"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/04/24",
+        "japan": "2023/04/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%90%A8%E8%B5%9E%E7%89%B9%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:171",
+      "serial": 171,
+      "pageTitle": "希格娜",
+      "names": {
+        "zhCN": "希格娜",
+        "ja": "シグナ"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "火",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/04/24",
+        "japan": "2023/04/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%8C%E6%A0%BC%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:172",
+      "serial": 172,
+      "pageTitle": "欧根",
+      "names": {
+        "zhCN": "欧根",
+        "ja": "オーゲン"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2025/02/27",
+        "japan": "2023/05/11"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E6%A0%B9"
+    },
+    {
+      "id": "bwiki-character:173",
+      "serial": 173,
+      "pageTitle": "迪特蕾娜",
+      "names": {
+        "zhCN": "迪特蕾娜",
+        "ja": "ディトレイナ"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "书",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/04/17",
+        "japan": "2023/06/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%BF%AA%E7%89%B9%E8%95%BE%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:174",
+      "serial": 174,
+      "pageTitle": "赛尔特托",
+      "names": {
+        "zhCN": "赛尔特托",
+        "ja": "セルテト"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "弓",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/04/03",
+        "japan": "2023/06/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%9B%E5%B0%94%E7%89%B9%E6%89%98"
+    },
+    {
+      "id": "bwiki-character:175",
+      "serial": 175,
+      "pageTitle": "斯洛妮",
+      "names": {
+        "zhCN": "斯洛妮",
+        "ja": "ソローネ"
+      },
+      "job": "游侠",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/05/22",
+        "japan": "2023/06/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%96%AF%E6%B4%9B%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:176",
+      "serial": 176,
+      "pageTitle": "塞尔",
+      "names": {
+        "zhCN": "塞尔",
+        "ja": "セイル"
+      },
+      "job": "剑士",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "活动赠送,限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "冰",
+        "雷",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/05/15",
+        "japan": "2023/06/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%9E%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:177",
+      "serial": 177,
+      "pageTitle": "皮尔洛",
+      "names": {
+        "zhCN": "皮尔洛",
+        "ja": "ピルロ"
+      },
+      "job": "游侠",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/05/29",
+        "japan": "2023/07/06"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%9A%AE%E5%B0%94%E6%B4%9B"
+    },
+    {
+      "id": "bwiki-character:178",
+      "serial": 178,
+      "pageTitle": "欧修缇",
+      "names": {
+        "zhCN": "欧修缇",
+        "ja": "オーシュット"
+      },
+      "job": "猎人",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "斧",
+        "弓",
+        "雷",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/06/12",
+        "japan": "2023/07/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E4%BF%AE%E7%BC%87"
+    },
+    {
+      "id": "bwiki-character:179",
+      "serial": 179,
+      "pageTitle": "葛利格",
+      "names": {
+        "zhCN": "葛利格",
+        "ja": "グリーグ"
+      },
+      "job": "剑士",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/06/05",
+        "japan": "2023/08/03"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%91%9B%E5%88%A9%E6%A0%BC"
+    },
+    {
+      "id": "bwiki-character:180",
+      "serial": 180,
+      "pageTitle": "莫芬斯",
+      "names": {
+        "zhCN": "莫芬斯",
+        "ja": "モーフィンス"
+      },
+      "job": "药师",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2025/07/17",
+        "japan": "2023/08/17"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%AB%E8%8A%AC%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:181",
+      "serial": 181,
+      "pageTitle": "尼维尔",
+      "names": {
+        "zhCN": "尼维尔",
+        "ja": "ニヴェル"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/08/21",
+        "japan": "2023/08/31"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%BC%E7%BB%B4%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:182",
+      "serial": 182,
+      "pageTitle": "妮哈",
+      "names": {
+        "zhCN": "妮哈",
+        "ja": "ネーハ"
+      },
+      "job": "舞者",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "冰",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/09/25",
+        "japan": "2023/09/14"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A6%AE%E5%93%88"
+    },
+    {
+      "id": "bwiki-character:183",
+      "serial": 183,
+      "pageTitle": "帕特提欧",
+      "names": {
+        "zhCN": "帕特提欧",
+        "ja": "パルテティオ"
+      },
+      "job": "商人",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "弓"
+      ],
+      "releaseDates": {
+        "china": "2025/06/26",
+        "japan": "2023/10/12"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%95%E7%89%B9%E6%8F%90%E6%AC%A7"
+    },
+    {
+      "id": "bwiki-character:184",
+      "serial": 184,
+      "pageTitle": "莱拉",
+      "names": {
+        "zhCN": "莱拉",
+        "ja": "アイラ"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/06/26",
+        "japan": "2023/10/12"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%B1%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:185",
+      "serial": 185,
+      "pageTitle": "提米诺斯",
+      "names": {
+        "zhCN": "提米诺斯",
+        "ja": "テメノス"
+      },
+      "job": "星官",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/07/10",
+        "japan": "2023/10/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8F%90%E7%B1%B3%E8%AF%BA%E6%96%AF"
+    },
+    {
+      "id": "bwiki-character:186",
+      "serial": 186,
+      "pageTitle": "爱格妮雅",
+      "names": {
+        "zhCN": "爱格妮雅",
+        "ja": "アグネア"
+      },
+      "job": "舞者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/07/10",
+        "japan": "2023/10/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%88%B1%E6%A0%BC%E5%A6%AE%E9%9B%85"
+    },
+    {
+      "id": "bwiki-character:187",
+      "serial": 187,
+      "pageTitle": "齐路恩",
+      "names": {
+        "zhCN": "齐路恩",
+        "ja": "キルン"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/10/02",
+        "japan": "2023/11/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%BD%90%E8%B7%AF%E6%81%A9"
+    },
+    {
+      "id": "bwiki-character:188",
+      "serial": 188,
+      "pageTitle": "葛萝莉雅",
+      "names": {
+        "zhCN": "葛萝莉雅",
+        "ja": "グローリア"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（勇气默示录2期）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "冰",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/08/28",
+        "japan": "2023/11/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%91%9B%E8%90%9D%E8%8E%89%E9%9B%85"
+    },
+    {
+      "id": "bwiki-character:189",
+      "serial": 189,
+      "pageTitle": "林格阿贝尔",
+      "names": {
+        "zhCN": "林格阿贝尔",
+        "ja": "リングアベル"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（勇气默示录2期）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/08/28",
+        "japan": "2023/11/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9E%97%E6%A0%BC%E9%98%BF%E8%B4%9D%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:190",
+      "serial": 190,
+      "pageTitle": "马格诺利亚",
+      "names": {
+        "zhCN": "马格诺利亚",
+        "ja": "マグノリア"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（勇气默示录2期）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/09/11",
+        "japan": "2023/12/07"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%A9%AC%E6%A0%BC%E8%AF%BA%E5%88%A9%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:191",
+      "serial": 191,
+      "pageTitle": "米迦尔迪",
+      "names": {
+        "zhCN": "米迦尔迪",
+        "ja": "ミルガルディ"
+      },
+      "job": "舞者",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "扇子",
+        "火",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/10/02",
+        "japan": "2023/12/21"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B1%B3%E8%BF%A6%E5%B0%94%E8%BF%AA"
+    },
+    {
+      "id": "bwiki-character:192",
+      "serial": 192,
+      "pageTitle": "光",
+      "names": {
+        "zhCN": "光",
+        "ja": "ヒカリ"
+      },
+      "job": "剑士",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子"
+      ],
+      "releaseDates": {
+        "china": "2025/09/25",
+        "japan": "2024/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%85%89"
+    },
+    {
+      "id": "bwiki-character:193",
+      "serial": 193,
+      "pageTitle": "卡斯蒂",
+      "names": {
+        "zhCN": "卡斯蒂",
+        "ja": "キャスティ"
+      },
+      "job": "药师",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "斧"
+      ],
+      "releaseDates": {
+        "china": "2025/09/25",
+        "japan": "2024/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E6%96%AF%E8%92%82"
+    },
+    {
+      "id": "bwiki-character:194",
+      "serial": 194,
+      "pageTitle": "奥兹巴尔多",
+      "names": {
+        "zhCN": "奥兹巴尔多",
+        "ja": "オズバルド"
+      },
+      "job": "学者",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "冰",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/09/04",
+        "japan": "2024/01/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%A5%E5%85%B9%E5%B7%B4%E5%B0%94%E5%A4%9A"
+    },
+    {
+      "id": "bwiki-character:195",
+      "serial": 195,
+      "pageTitle": "休吉普",
+      "names": {
+        "zhCN": "休吉普",
+        "ja": "ヒュージブ"
+      },
+      "job": "猎人",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "弓"
+      ],
+      "releaseDates": {
+        "china": "2025/07/24",
+        "japan": "2024/02/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BC%91%E5%90%89%E6%99%AE"
+    },
+    {
+      "id": "bwiki-character:196",
+      "serial": 196,
+      "pageTitle": "利克",
+      "names": {
+        "zhCN": "利克",
+        "ja": "リーク"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/10/30",
+        "japan": "2024/02/15"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%88%A9%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:197",
+      "serial": 197,
+      "pageTitle": "尼尔",
+      "names": {
+        "zhCN": "尼尔",
+        "ja": "ニーア"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（尼尔：人工生命）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/11/13",
+        "japan": "2024/02/29"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%BC%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:198",
+      "serial": 198,
+      "pageTitle": "凯妮",
+      "names": {
+        "zhCN": "凯妮",
+        "ja": "カイネ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（尼尔：人工生命）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/11/13",
+        "japan": "2024/02/29"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%87%AF%E5%A6%AE"
+    },
+    {
+      "id": "bwiki-character:199",
+      "serial": 199,
+      "pageTitle": "艾米尔",
+      "names": {
+        "zhCN": "艾米尔",
+        "ja": "エミール"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "联动限定（尼尔：人工生命）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "书",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/11/13",
+        "japan": "2024/02/29"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E7%B1%B3%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:200",
+      "serial": 200,
+      "pageTitle": "普利基特",
+      "names": {
+        "zhCN": "普利基特",
+        "ja": "ブリジット"
+      },
+      "job": "星官",
+      "influence": "富足",
+      "starRating": 4,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖"
+      ],
+      "releaseDates": {
+        "china": "2024/05/16",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%99%AE%E5%88%A9%E5%9F%BA%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:201",
+      "serial": 201,
+      "pageTitle": "杰因",
+      "names": {
+        "zhCN": "杰因",
+        "ja": "ジェイン"
+      },
+      "job": "药师",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "斧"
+      ],
+      "releaseDates": {
+        "china": "2025/11/20",
+        "japan": "2024/03/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9D%B0%E5%9B%A0"
+    },
+    {
+      "id": "bwiki-character:202",
+      "serial": 202,
+      "pageTitle": "提齐亚诺",
+      "names": {
+        "zhCN": "提齐亚诺",
+        "ja": "ティツィアーノ"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/11/27",
+        "japan": "2024/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8F%90%E9%BD%90%E4%BA%9A%E8%AF%BA"
+    },
+    {
+      "id": "bwiki-character:203",
+      "serial": 203,
+      "pageTitle": "多尔茜尼娅",
+      "names": {
+        "zhCN": "多尔茜尼娅",
+        "ja": "ドルシネア"
+      },
+      "job": "舞者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "火",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/11/27",
+        "japan": "2024/04/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A4%9A%E5%B0%94%E8%8C%9C%E5%B0%BC%E5%A8%85"
+    },
+    {
+      "id": "bwiki-character:204",
+      "serial": 204,
+      "pageTitle": "夏娜",
+      "names": {
+        "zhCN": "夏娜",
+        "ja": "シャナ"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2025/10/16",
+        "japan": "2024/04/11"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A4%8F%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:205",
+      "serial": 205,
+      "pageTitle": "奥斯卡",
+      "names": {
+        "zhCN": "奥斯卡",
+        "ja": "オスカ"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2025/12/25",
+        "japan": "2024/05/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%A5%E6%96%AF%E5%8D%A1"
+    },
+    {
+      "id": "bwiki-character:206",
+      "serial": 206,
+      "pageTitle": "塞西尔",
+      "names": {
+        "zhCN": "塞西尔",
+        "ja": "セシル"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "赠送",
+      "breakthroughWeaknesses": [
+        "剑",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/04/09",
+        "japan": "2024/06/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%9E%E8%A5%BF%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:207",
+      "serial": 207,
+      "pageTitle": "萨赞特斯Ex",
+      "names": {
+        "zhCN": "萨赞特斯Ex",
+        "ja": "サザントスEx"
+      },
+      "job": "商人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "幻界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "火",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/04/09",
+        "japan": "2024/06/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%90%A8%E8%B5%9E%E7%89%B9%E6%96%AFEx"
+    },
+    {
+      "id": "bwiki-character:208",
+      "serial": 208,
+      "pageTitle": "欧菲莉亚Ex",
+      "names": {
+        "zhCN": "欧菲莉亚Ex",
+        "ja": "オフィーリアEx"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "幻界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/04/09",
+        "japan": "2024/06/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E8%8F%B2%E8%8E%89%E4%BA%9AEx"
+    },
+    {
+      "id": "bwiki-character:209",
+      "serial": 209,
+      "pageTitle": "爱格妮雅Ex",
+      "names": {
+        "zhCN": "爱格妮雅Ex",
+        "ja": "アグネアEx"
+      },
+      "job": "猎人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "幻界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/04/09",
+        "japan": "2024/06/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%88%B1%E6%A0%BC%E5%A6%AE%E9%9B%85Ex"
+    },
+    {
+      "id": "bwiki-character:210",
+      "serial": 210,
+      "pageTitle": "巴尔杰罗Ex",
+      "names": {
+        "zhCN": "巴尔杰罗Ex",
+        "ja": "バルジェロEx"
+      },
+      "job": "舞者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "扇子"
+      ],
+      "releaseDates": {
+        "china": "2026/01/01",
+        "japan": "2024/07/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B7%B4%E5%B0%94%E6%9D%B0%E7%BD%97Ex"
+    },
+    {
+      "id": "bwiki-character:211",
+      "serial": 211,
+      "pageTitle": "塔图洛克Ex",
+      "names": {
+        "zhCN": "塔图洛克Ex",
+        "ja": "タトゥロックEx"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/01/01",
+        "japan": "2024/07/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%94%E5%9B%BE%E6%B4%9B%E5%85%8BEx"
+    },
+    {
+      "id": "bwiki-character:212",
+      "serial": 212,
+      "pageTitle": "索瓦恩",
+      "names": {
+        "zhCN": "索瓦恩",
+        "ja": "ソワン"
+      },
+      "job": "药师",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/01/15",
+        "japan": "2024/08/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E7%93%A6%E6%81%A9"
+    },
+    {
+      "id": "bwiki-character:213",
+      "serial": 213,
+      "pageTitle": "雷丽莎",
+      "names": {
+        "zhCN": "雷丽莎",
+        "ja": "レリーシャ"
+      },
+      "job": "星官",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2026/02/05",
+        "japan": "2024/08/15"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%B7%E4%B8%BD%E8%8E%8E"
+    },
+    {
+      "id": "bwiki-character:214",
+      "serial": 214,
+      "pageTitle": "林悠Ex",
+      "names": {
+        "zhCN": "林悠Ex",
+        "ja": "リンユウEx"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "火",
+        "冰",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/12/11",
+        "japan": "2024/08/29"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9E%97%E6%82%A0Ex"
+    },
+    {
+      "id": "bwiki-character:215",
+      "serial": 215,
+      "pageTitle": "阿尔伦多",
+      "names": {
+        "zhCN": "阿尔伦多",
+        "ja": "アルロンド"
+      },
+      "job": "商人",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2025/12/04",
+        "japan": "2024/09/12"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E5%B0%94%E4%BC%A6%E5%A4%9A"
+    },
+    {
+      "id": "bwiki-character:216",
+      "serial": 216,
+      "pageTitle": "欧莉",
+      "names": {
+        "zhCN": "欧莉",
+        "ja": "オリ"
+      },
+      "job": "商人",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/03/05",
+        "japan": "2024/09/26"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E8%8E%89"
+    },
+    {
+      "id": "bwiki-character:217",
+      "serial": 217,
+      "pageTitle": "帕蒂斯三世",
+      "names": {
+        "zhCN": "帕蒂斯三世",
+        "ja": "パーディス三世"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "弓",
+        "火",
+        "雷",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/02/19",
+        "japan": "2024/10/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%95%E8%92%82%E6%96%AF%E4%B8%89%E4%B8%96"
+    },
+    {
+      "id": "bwiki-character:218",
+      "serial": 218,
+      "pageTitle": "塞拉菲娜",
+      "names": {
+        "zhCN": "塞拉菲娜",
+        "ja": "セラフィナ"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/02/19",
+        "japan": "2024/10/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%9E%E6%8B%89%E8%8F%B2%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:219",
+      "serial": 219,
+      "pageTitle": "艾丽卡Ex",
+      "names": {
+        "zhCN": "艾丽卡Ex",
+        "ja": "エリカEx"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2026/02/12",
+        "japan": "2024/10/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E4%B8%BD%E5%8D%A1Ex"
+    },
+    {
+      "id": "bwiki-character:220",
+      "serial": 220,
+      "pageTitle": "迪特蕾娜Ex",
+      "names": {
+        "zhCN": "迪特蕾娜Ex",
+        "ja": "ディトレイナEx"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/02/12",
+        "japan": "2024/10/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%BF%AA%E7%89%B9%E8%95%BE%E5%A8%9CEx"
+    },
+    {
+      "id": "bwiki-character:221",
+      "serial": 221,
+      "pageTitle": "米蒂亚",
+      "names": {
+        "zhCN": "米蒂亚",
+        "ja": "ミディヤ"
+      },
+      "job": "星官",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/03/26",
+        "japan": "2024/11/07"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B1%B3%E8%92%82%E4%BA%9A"
+    },
+    {
+      "id": "bwiki-character:222",
+      "serial": 222,
+      "pageTitle": "克里克",
+      "names": {
+        "zhCN": "克里克",
+        "ja": "クリック"
+      },
+      "job": "剑士",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "杖",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/04/23",
+        "japan": "2024/11/21"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%85%8B%E9%87%8C%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:223",
+      "serial": 223,
+      "pageTitle": "莫雷娜",
+      "names": {
+        "zhCN": "莫雷娜",
+        "ja": "モレーナ"
+      },
+      "job": "学者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "普通卡池",
+      "breakthroughWeaknesses": [
+        "杖",
+        "书",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/03/26",
+        "japan": "2024/12/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%AB%E9%9B%B7%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:224",
+      "serial": 224,
+      "pageTitle": "影宗",
+      "names": {
+        "zhCN": "影宗",
+        "ja": "カゲムネ"
+      },
+      "job": "游侠",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火",
+        "冰",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/04/02",
+        "japan": "2024/12/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BD%B1%E5%AE%97"
+    },
+    {
+      "id": "bwiki-character:225",
+      "serial": 225,
+      "pageTitle": "光Ex",
+      "names": {
+        "zhCN": "光Ex",
+        "ja": "ヒカリEx"
+      },
+      "job": "星官",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/04/30",
+        "japan": "2025/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%85%89Ex"
+    },
+    {
+      "id": "bwiki-character:226",
+      "serial": 226,
+      "pageTitle": "鸣·雷",
+      "names": {
+        "zhCN": "鸣·雷",
+        "ja": "ライ・メイ"
+      },
+      "job": "商人",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "火",
+        "雷",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/04/30",
+        "japan": "2025/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%B8%A3%C2%B7%E9%9B%B7"
+    },
+    {
+      "id": "bwiki-character:227",
+      "serial": 227,
+      "pageTitle": "黑骑士",
+      "names": {
+        "zhCN": "黑骑士",
+        "ja": "黒の騎士"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/05/14",
+        "japan": "2025/01/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%BB%91%E9%AA%91%E5%A3%AB"
+    },
+    {
+      "id": "bwiki-character:228",
+      "serial": 228,
+      "pageTitle": "黑御子",
+      "names": {
+        "zhCN": "黑御子",
+        "ja": "黒の巫女"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/05/14",
+        "japan": "2025/01/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%BB%91%E5%BE%A1%E5%AD%90"
+    },
+    {
+      "id": "bwiki-character:229",
+      "serial": 229,
+      "pageTitle": "赛拉斯Ex",
+      "names": {
+        "zhCN": "赛拉斯Ex",
+        "ja": "サイラスEx"
+      },
+      "job": "剑士",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "龙界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/06/11",
+        "japan": "2025/02/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%9B%E6%8B%89%E6%96%AFEx"
+    },
+    {
+      "id": "bwiki-character:230",
+      "serial": 230,
+      "pageTitle": "薇欧拉Ex",
+      "names": {
+        "zhCN": "薇欧拉Ex",
+        "ja": "ヴィオラEx"
+      },
+      "job": "学者",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "龙界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "冰",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/06/11",
+        "japan": "2025/02/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%96%87%E6%AC%A7%E6%8B%89Ex"
+    },
+    {
+      "id": "bwiki-character:231",
+      "serial": 231,
+      "pageTitle": "莫露露Ex",
+      "names": {
+        "zhCN": "莫露露Ex",
+        "ja": "モルルッソEx"
+      },
+      "job": "舞者",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "龙界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "剑",
+        "斧",
+        "书",
+        "杖",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2026/06/11",
+        "japan": "2025/02/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%AB%E9%9C%B2%E9%9C%B2Ex"
+    },
+    {
+      "id": "bwiki-character:232",
+      "serial": 232,
+      "pageTitle": "雷比娜Ex",
+      "names": {
+        "zhCN": "雷比娜Ex",
+        "ja": "レヴィーナEx"
+      },
+      "job": "舞者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "短剑",
+        "书",
+        "风",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2025/03/06",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%B7%E6%AF%94%E5%A8%9CEx"
+    },
+    {
+      "id": "bwiki-character:233",
+      "serial": 233,
+      "pageTitle": "希格娜Ex",
+      "names": {
+        "zhCN": "希格娜Ex",
+        "ja": "シグナEx"
+      },
+      "job": "药师",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "龙界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "斧",
+        "杖"
+      ],
+      "releaseDates": {
+        "china": "2026/07/09",
+        "japan": "2025/03/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%8C%E6%A0%BC%E5%A8%9CEx"
+    },
+    {
+      "id": "bwiki-character:234",
+      "serial": 234,
+      "pageTitle": "泰蕾兹Ex",
+      "names": {
+        "zhCN": "泰蕾兹Ex",
+        "ja": "テレーズEx"
+      },
+      "job": "星官",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "龙界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/07/09",
+        "japan": "2025/03/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B3%B0%E8%95%BE%E5%85%B9Ex"
+    },
+    {
+      "id": "bwiki-character:235",
+      "serial": 235,
+      "pageTitle": "帕特提欧Ex",
+      "names": {
+        "zhCN": "帕特提欧Ex",
+        "ja": "パルテティオEx"
+      },
+      "job": "游侠",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "龙界的旅人（限定）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "杖"
+      ],
+      "releaseDates": {
+        "china": "2026/07/09",
+        "japan": "2025/03/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%95%E7%89%B9%E6%8F%90%E6%AC%A7Ex"
+    },
+    {
+      "id": "bwiki-character:236",
+      "serial": 236,
+      "pageTitle": "阿瓦尔",
+      "names": {
+        "zhCN": "阿瓦尔",
+        "ja": "アヴァル"
+      },
+      "job": "药师",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "斧",
+        "火",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/08/13",
+        "japan": "2025/04/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E7%93%A6%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:237",
+      "serial": 237,
+      "pageTitle": "欧修缇Ex",
+      "names": {
+        "zhCN": "欧修缇Ex",
+        "ja": "オーシュットEx"
+      },
+      "job": "剑士",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子",
+        "火",
+        "冰",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2026/06/25",
+        "japan": "2025/04/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%AC%A7%E4%BF%AE%E7%BC%87Ex"
+    },
+    {
+      "id": "bwiki-character:238",
+      "serial": 238,
+      "pageTitle": "奥兹巴尔多Ex",
+      "names": {
+        "zhCN": "奥兹巴尔多Ex",
+        "ja": "オズバルドEx"
+      },
+      "job": "星官",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/06/25",
+        "japan": "2025/04/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%A5%E5%85%B9%E5%B7%B4%E5%B0%94%E5%A4%9AEx"
+    },
+    {
+      "id": "bwiki-character:239",
+      "serial": 239,
+      "pageTitle": "卡斯蒂Ex",
+      "names": {
+        "zhCN": "卡斯蒂Ex",
+        "ja": "キャスティEx"
+      },
+      "job": "舞者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "冰",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/06/04",
+        "japan": "2025/05/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8D%A1%E6%96%AF%E8%92%82Ex"
+    },
+    {
+      "id": "bwiki-character:240",
+      "serial": 240,
+      "pageTitle": "马弗雷兹",
+      "names": {
+        "zhCN": "马弗雷兹",
+        "ja": "マフレズ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子",
+        "雷",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/07/23",
+        "japan": "2025/05/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%A9%AC%E5%BC%97%E9%9B%B7%E5%85%B9"
+    },
+    {
+      "id": "bwiki-character:241",
+      "serial": 241,
+      "pageTitle": "埃斯梅拉达",
+      "names": {
+        "zhCN": "埃斯梅拉达",
+        "ja": "エスメラルダ"
+      },
+      "job": "游侠",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "短剑"
+      ],
+      "releaseDates": {
+        "china": "2026/08/13",
+        "japan": "2025/06/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%9F%83%E6%96%AF%E6%A2%85%E6%8B%89%E8%BE%BE"
+    },
+    {
+      "id": "bwiki-character:242",
+      "serial": 242,
+      "pageTitle": "霞山",
+      "names": {
+        "zhCN": "霞山",
+        "ja": "カザン"
+      },
+      "job": "学者",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/10/08",
+        "japan": "2025/06/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9C%9E%E5%B1%B1"
+    },
+    {
+      "id": "bwiki-character:243",
+      "serial": 243,
+      "pageTitle": "葵",
+      "names": {
+        "zhCN": "葵",
+        "ja": "アオイ"
+      },
+      "job": "剑士",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/09/17",
+        "japan": "2025/06/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%91%B5"
+    },
+    {
+      "id": "bwiki-character:244",
+      "serial": 244,
+      "pageTitle": "凯西娅",
+      "names": {
+        "zhCN": "凯西娅",
+        "ja": "ケイシア"
+      },
+      "job": "猎人",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣炎的指引）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/09/17",
+        "japan": "2025/06/30"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%87%AF%E8%A5%BF%E5%A8%85"
+    },
+    {
+      "id": "bwiki-character:245",
+      "serial": 245,
+      "pageTitle": "艾维特",
+      "names": {
+        "zhCN": "艾维特",
+        "ja": "アヴィーテ"
+      },
+      "job": "星官",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "杖",
+        "书",
+        "扇",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/08/27",
+        "japan": "2025/07/17"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E7%BB%B4%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:246",
+      "serial": 246,
+      "pageTitle": "隆德Ex",
+      "names": {
+        "zhCN": "隆德Ex",
+        "ja": "ロンドEx"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "书",
+        "冰",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/08/06",
+        "japan": "2025/07/31"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9A%86%E5%BE%B7Ex"
+    },
+    {
+      "id": "bwiki-character:247",
+      "serial": 247,
+      "pageTitle": "艾特里克斯Ex",
+      "names": {
+        "zhCN": "艾特里克斯Ex",
+        "ja": "エルトリクスEx"
+      },
+      "job": "猎人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "斧",
+        "弓",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": "2026/08/06",
+        "japan": "2025/07/31"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E7%89%B9%E9%87%8C%E5%85%8B%E6%96%AFEx"
+    },
+    {
+      "id": "bwiki-character:248",
+      "serial": 248,
+      "pageTitle": "莉妮特Ex",
+      "names": {
+        "zhCN": "莉妮特Ex",
+        "ja": "リネットEx"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2025/08/07",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8E%89%E5%A6%AE%E7%89%B9Ex"
+    },
+    {
+      "id": "bwiki-character:249",
+      "serial": 249,
+      "pageTitle": "蒂娜",
+      "names": {
+        "zhCN": "蒂娜",
+        "ja": "ティナ"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（崩界的旅人）",
+      "breakthroughWeaknesses": [
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/09/03",
+        "japan": "2025/08/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%92%82%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:250",
+      "serial": 250,
+      "pageTitle": "洛克",
+      "names": {
+        "zhCN": "洛克",
+        "ja": "ロック"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（崩界的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "弓",
+        "火",
+        "冰",
+        "雷"
+      ],
+      "releaseDates": {
+        "china": "2026/09/03",
+        "japan": "2025/08/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%B4%9B%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:251",
+      "serial": 251,
+      "pageTitle": "埃德加",
+      "names": {
+        "zhCN": "埃德加",
+        "ja": "エドガー"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（崩界的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "斧",
+        "弓",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/09/03",
+        "japan": "2025/08/28"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%9F%83%E5%BE%B7%E5%8A%A0"
+    },
+    {
+      "id": "bwiki-character:252",
+      "serial": 252,
+      "pageTitle": "塞丽丝",
+      "names": {
+        "zhCN": "塞丽丝",
+        "ja": "セリス"
+      },
+      "job": "剑士",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（崩界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "冰",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/10/01",
+        "japan": "2025/09/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%9E%E4%B8%BD%E4%B8%9D"
+    },
+    {
+      "id": "bwiki-character:253",
+      "serial": 253,
+      "pageTitle": "塞策",
+      "names": {
+        "zhCN": "塞策",
+        "ja": "セッツァー"
+      },
+      "job": "猎人",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（崩界的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "火",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/10/01",
+        "japan": "2025/09/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A1%9E%E7%AD%96"
+    },
+    {
+      "id": "bwiki-character:254",
+      "serial": 254,
+      "pageTitle": "瑞姆",
+      "names": {
+        "zhCN": "瑞姆",
+        "ja": "リルム"
+      },
+      "job": "舞者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（崩界的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "扇",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/10/01",
+        "japan": "2025/09/25"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%91%9E%E5%A7%86"
+    },
+    {
+      "id": "bwiki-character:255",
+      "serial": 255,
+      "pageTitle": "帕蒂斯三世Ex",
+      "names": {
+        "zhCN": "帕蒂斯三世Ex",
+        "ja": "パーディス三世Ex"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣心的旅人）",
+      "breakthroughWeaknesses": [
+        "冰",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/10/15",
+        "japan": "2025/10/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B8%95%E8%92%82%E6%96%AF%E4%B8%89%E4%B8%96Ex"
+    },
+    {
+      "id": "bwiki-character:256",
+      "serial": 256,
+      "pageTitle": "艾丽卡Ex2",
+      "names": {
+        "zhCN": "艾丽卡Ex2",
+        "ja": "エリカEx2"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（圣心的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "雷",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/10/15",
+        "japan": "2025/10/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E4%B8%BD%E5%8D%A1Ex2"
+    },
+    {
+      "id": "bwiki-character:257",
+      "serial": 257,
+      "pageTitle": "利夏尔Ex",
+      "names": {
+        "zhCN": "利夏尔Ex",
+        "ja": "リシャールEx"
+      },
+      "job": "商人",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子"
+      ],
+      "releaseDates": {
+        "china": "2026/12/10",
+        "japan": "2025/10/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%88%A9%E5%A4%8F%E5%B0%94Ex"
+    },
+    {
+      "id": "bwiki-character:258",
+      "serial": 258,
+      "pageTitle": "阿拉乌妮Ex2",
+      "names": {
+        "zhCN": "阿拉乌妮Ex2",
+        "ja": "アラウネEx2"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/12/10",
+        "japan": "2025/10/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E6%8B%89%E4%B9%8C%E5%A6%AEEx2"
+    },
+    {
+      "id": "bwiki-character:259",
+      "serial": 259,
+      "pageTitle": "芬茨",
+      "names": {
+        "zhCN": "芬茨",
+        "ja": "フェインツ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "火"
+      ],
+      "releaseDates": {
+        "china": "2026/12/17",
+        "japan": "2025/11/06"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8A%AC%E8%8C%A8"
+    },
+    {
+      "id": "bwiki-character:260",
+      "serial": 260,
+      "pageTitle": "小夜",
+      "names": {
+        "zhCN": "小夜",
+        "ja": "ヨミ"
+      },
+      "job": "舞者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "扇",
+        "冰",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/10/29",
+        "japan": "2025/11/20"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%8F%E5%A4%9C"
+    },
+    {
+      "id": "bwiki-character:261",
+      "serial": 261,
+      "pageTitle": "那达",
+      "names": {
+        "zhCN": "那达",
+        "ja": "ナーダ"
+      },
+      "job": "学者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "书",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/11/19",
+        "japan": "2025/12/04"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%82%A3%E8%BE%BE"
+    },
+    {
+      "id": "bwiki-character:262",
+      "serial": 262,
+      "pageTitle": "雷梅",
+      "names": {
+        "zhCN": "雷梅",
+        "ja": "レイメ"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "配布（斗技大赛）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/11/19",
+        "japan": "2025/12/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%B7%E6%A2%85"
+    },
+    {
+      "id": "bwiki-character:263",
+      "serial": 263,
+      "pageTitle": "提齐亚诺Ex",
+      "names": {
+        "zhCN": "提齐亚诺Ex",
+        "ja": "ティツィアーノEx"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（艳装的旅人）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8F%90%E9%BD%90%E4%BA%9A%E8%AF%BAEx"
+    },
+    {
+      "id": "bwiki-character:264",
+      "serial": 264,
+      "pageTitle": "雷比娜Ex2",
+      "names": {
+        "zhCN": "雷比娜Ex2",
+        "ja": "レヴィーナEx2"
+      },
+      "job": "游侠",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（艳装的旅人）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/01/01"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9B%B7%E6%AF%94%E5%A8%9CEx2"
+    },
+    {
+      "id": "bwiki-character:265",
+      "serial": 265,
+      "pageTitle": "赛卢克",
+      "names": {
+        "zhCN": "赛卢克",
+        "ja": "セルク"
+      },
+      "job": "学者",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/01/29",
+        "japan": "2026/07/30"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%B5%9B%E5%8D%A2%E5%85%8B"
+    },
+    {
+      "id": "bwiki-character:266",
+      "serial": 266,
+      "pageTitle": "斯蒂娅",
+      "names": {
+        "zhCN": "斯蒂娅",
+        "ja": "スティア"
+      },
+      "job": "药师",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "斧",
+        "杖",
+        "书",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/01/15"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%96%AF%E8%92%82%E5%A8%85"
+    },
+    {
+      "id": "bwiki-character:267",
+      "serial": 267,
+      "pageTitle": "最终皇帝（男）",
+      "names": {
+        "zhCN": "最终皇帝（男）",
+        "ja": "最終皇帝(男)"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（英界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "火",
+        "冰",
+        "雷",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/11/12",
+        "japan": "2026/02/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9C%80%E7%BB%88%E7%9A%87%E5%B8%9D%EF%BC%88%E7%94%B7%EF%BC%89"
+    },
+    {
+      "id": "bwiki-character:268",
+      "serial": 268,
+      "pageTitle": "最终皇帝（女）",
+      "names": {
+        "zhCN": "最终皇帝（女）",
+        "ja": "最終皇帝(女)"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（英界的旅人）",
+      "breakthroughWeaknesses": [
+        "书",
+        "火",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": "2026/11/12",
+        "japan": "2026/02/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9C%80%E7%BB%88%E7%9A%87%E5%B8%9D%EF%BC%88%E5%A5%B3%EF%BC%89"
+    },
+    {
+      "id": "bwiki-character:269",
+      "serial": 269,
+      "pageTitle": "七英雄洛克布凯",
+      "names": {
+        "zhCN": "七英雄洛克布凯",
+        "ja": "七英雄ロックブーケ"
+      },
+      "job": "舞者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（英界的旅人）",
+      "breakthroughWeaknesses": [
+        "扇子",
+        "雷",
+        "风",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/11/26",
+        "japan": "2026/02/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%B8%83%E8%8B%B1%E9%9B%84%E6%B4%9B%E5%85%8B%E5%B8%83%E5%87%AF"
+    },
+    {
+      "id": "bwiki-character:270",
+      "serial": 270,
+      "pageTitle": "七英雄诺维尔",
+      "names": {
+        "zhCN": "七英雄诺维尔",
+        "ja": "七英雄ノエル"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（英界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇子",
+        "火",
+        "冰",
+        "风"
+      ],
+      "releaseDates": {
+        "china": "2026/11/26",
+        "japan": "2026/02/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%B8%83%E8%8B%B1%E9%9B%84%E8%AF%BA%E7%BB%B4%E5%B0%94"
+    },
+    {
+      "id": "bwiki-character:271",
+      "serial": 271,
+      "pageTitle": "黑蚀剑士",
+      "names": {
+        "zhCN": "黑蚀剑士",
+        "ja": "黒蝕の剣士"
+      },
+      "job": "剑士",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": "2026/12/31",
+        "japan": "2026/03/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%BB%91%E8%9A%80%E5%89%91%E5%A3%AB"
+    },
+    {
+      "id": "bwiki-character:272",
+      "serial": 272,
+      "pageTitle": "双炎圣者",
+      "names": {
+        "zhCN": "双炎圣者",
+        "ja": "双炎の聖者"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "火",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/04/09"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%8F%8C%E7%82%8E%E5%9C%A3%E8%80%85"
+    },
+    {
+      "id": "bwiki-character:273",
+      "serial": 273,
+      "pageTitle": "米蒂亚Ex",
+      "names": {
+        "zhCN": "米蒂亚Ex",
+        "ja": "ミディヤEx"
+      },
+      "job": "舞者",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "扇",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/04/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B1%B3%E8%92%82%E4%BA%9AEx"
+    },
+    {
+      "id": "bwiki-character:274",
+      "serial": 274,
+      "pageTitle": "提米诺斯Ex",
+      "names": {
+        "zhCN": "提米诺斯Ex",
+        "ja": "テメノスEx"
+      },
+      "job": "学者",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（索里苏提亚的追忆）",
+      "breakthroughWeaknesses": [
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/04/23"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8F%90%E7%B1%B3%E8%AF%BA%E6%96%AFEx"
+    },
+    {
+      "id": "bwiki-character:275",
+      "serial": 275,
+      "pageTitle": "弗恩",
+      "names": {
+        "zhCN": "弗恩",
+        "ja": "フェン"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "斧"
+      ],
+      "releaseDates": {
+        "china": "2026/05/21",
+        "japan": null
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%BC%97%E6%81%A9"
+    },
+    {
+      "id": "bwiki-character:276",
+      "serial": 276,
+      "pageTitle": "西尔莎",
+      "names": {
+        "zhCN": "西尔莎",
+        "ja": "シアーシャ"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "扇",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/05/07"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%A5%BF%E5%B0%94%E8%8E%8E"
+    },
+    {
+      "id": "bwiki-character:277",
+      "serial": 277,
+      "pageTitle": "薇欧拉Ex2",
+      "names": {
+        "zhCN": "薇欧拉Ex2",
+        "ja": "ヴィオラEx2"
+      },
+      "job": "剑士",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/05/21"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%96%87%E6%AC%A7%E6%8B%89Ex2"
+    },
+    {
+      "id": "bwiki-character:278",
+      "serial": 278,
+      "pageTitle": "提达",
+      "names": {
+        "zhCN": "提达",
+        "ja": "ティーダ"
+      },
+      "job": "游侠",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（梦界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "斧",
+        "扇",
+        "冰",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/06/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%8F%90%E8%BE%BE"
+    },
+    {
+      "id": "bwiki-character:279",
+      "serial": 279,
+      "pageTitle": "尤娜",
+      "names": {
+        "zhCN": "尤娜",
+        "ja": "ユウナ"
+      },
+      "job": "星官",
+      "influence": "支配",
+      "starRating": 5,
+      "obtainedFromChina": "限定（梦界的旅人）",
+      "breakthroughWeaknesses": [
+        "火",
+        "冰",
+        "雷",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/06/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B0%A4%E5%A8%9C"
+    },
+    {
+      "id": "bwiki-character:280",
+      "serial": 280,
+      "pageTitle": "奥隆",
+      "names": {
+        "zhCN": "奥隆",
+        "ja": "アーロン"
+      },
+      "job": "剑士",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（梦界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "斧",
+        "书",
+        "扇",
+        "火",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/06/18"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%A5%A5%E9%9A%86"
+    },
+    {
+      "id": "bwiki-character:281",
+      "serial": 281,
+      "pageTitle": "琉库",
+      "names": {
+        "zhCN": "琉库",
+        "ja": "リュック"
+      },
+      "job": "学者",
+      "influence": "拥有",
+      "starRating": 5,
+      "obtainedFromChina": "限定（梦界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "斧",
+        "书",
+        "光"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/07/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%90%89%E5%BA%93"
+    },
+    {
+      "id": "bwiki-character:282",
+      "serial": 282,
+      "pageTitle": "杰克特",
+      "names": {
+        "zhCN": "杰克特",
+        "ja": "ジェクト"
+      },
+      "job": "药师",
+      "influence": "认可",
+      "starRating": 5,
+      "obtainedFromChina": "限定（梦界的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "斧",
+        "火",
+        "光"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/07/16"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9D%B0%E5%85%8B%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:283",
+      "serial": 283,
+      "pageTitle": "林悠Ex2",
+      "names": {
+        "zhCN": "林悠Ex2",
+        "ja": "リンユウEx2"
+      },
+      "job": "舞者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "冰",
+        "风",
+        "光"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/08/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%9E%97%E6%82%A0Ex2"
+    },
+    {
+      "id": "bwiki-character:284",
+      "serial": 284,
+      "pageTitle": "亚久斯特Ex",
+      "names": {
+        "zhCN": "亚久斯特Ex",
+        "ja": "アーギュストEx"
+      },
+      "job": "学者",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "季节限定（夏日）",
+      "breakthroughWeaknesses": [
+        "冰",
+        "雷",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/08/13"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E4%BA%9A%E4%B9%85%E6%96%AF%E7%89%B9Ex"
+    },
+    {
+      "id": "bwiki-character:285",
+      "serial": 285,
+      "pageTitle": "戴莉蒂娅",
+      "names": {
+        "zhCN": "戴莉蒂娅",
+        "ja": "デリティア"
+      },
+      "job": "猎人",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "弓",
+        "冰"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/08/27"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%88%B4%E8%8E%89%E8%92%82%E5%A8%85"
+    },
+    {
+      "id": "bwiki-character:286",
+      "serial": 286,
+      "pageTitle": "隆德Ex2",
+      "names": {
+        "zhCN": "隆德Ex2",
+        "ja": "ロンドEx2"
+      },
+      "job": "游侠",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "短剑",
+        "斧",
+        "弓",
+        "杖",
+        "书",
+        "扇"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/09/10"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%9A%86%E5%BE%B7Ex2"
+    },
+    {
+      "id": "bwiki-character:287",
+      "serial": 287,
+      "pageTitle": "艾尔哈特",
+      "names": {
+        "zhCN": "艾尔哈特",
+        "ja": "エアハルト"
+      },
+      "job": "剑士",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "短剑",
+        "扇",
+        "风",
+        "光",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/09/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%89%BE%E5%B0%94%E5%93%88%E7%89%B9"
+    },
+    {
+      "id": "bwiki-character:288",
+      "serial": 288,
+      "pageTitle": "普里姆萝洁Ex2",
+      "names": {
+        "zhCN": "普里姆萝洁Ex2",
+        "ja": "プリムロゼEx2"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "火",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/09/24"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E6%99%AE%E9%87%8C%E5%A7%86%E8%90%9D%E6%B4%81Ex2"
+    },
+    {
+      "id": "bwiki-character:289",
+      "serial": 289,
+      "pageTitle": "芭芭拉",
+      "names": {
+        "zhCN": "芭芭拉",
+        "ja": "バルバラ"
+      },
+      "job": "剑士",
+      "influence": "名望",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "剑",
+        "枪",
+        "雷",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/10/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E8%8A%AD%E8%8A%AD%E6%8B%89"
+    },
+    {
+      "id": "bwiki-character:290",
+      "serial": 290,
+      "pageTitle": "狂躁的愚者",
+      "names": {
+        "zhCN": "狂躁的愚者",
+        "ja": "狂騒の愚者"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "斧",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/10/08"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%8B%82%E8%BA%81%E7%9A%84%E6%84%9A%E8%80%85"
+    },
+    {
+      "id": "bwiki-character:291",
+      "serial": 291,
+      "pageTitle": "巴尔杰罗Ex2",
+      "names": {
+        "zhCN": "巴尔杰罗Ex2",
+        "ja": "バルジェロEx2"
+      },
+      "job": "商人",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（祝祭）",
+      "breakthroughWeaknesses": [
+        "枪",
+        "短剑",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/10/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E5%B7%B4%E5%B0%94%E6%9D%B0%E7%BD%97Ex2"
+    },
+    {
+      "id": "bwiki-character:292",
+      "serial": 292,
+      "pageTitle": "索尼娅Ex",
+      "names": {
+        "zhCN": "索尼娅Ex",
+        "ja": "ソニアEx"
+      },
+      "job": "药师",
+      "influence": "富足",
+      "starRating": 5,
+      "obtainedFromChina": "限定（祝祭）",
+      "breakthroughWeaknesses": [
+        "短剑",
+        "斧",
+        "风"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/10/22"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%B4%A2%E5%B0%BC%E5%A8%85Ex"
+    },
+    {
+      "id": "bwiki-character:293",
+      "serial": 293,
+      "pageTitle": "绯红断罪者",
+      "names": {
+        "zhCN": "绯红断罪者",
+        "ja": "緋き断罪者"
+      },
+      "job": "星官",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的旅人）",
+      "breakthroughWeaknesses": [
+        "杖",
+        "书",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/11/05"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E7%BB%AF%E7%BA%A2%E6%96%AD%E7%BD%AA%E8%80%85"
+    },
+    {
+      "id": "bwiki-character:294",
+      "serial": 294,
+      "pageTitle": "阿玛兰西亚",
+      "names": {
+        "zhCN": "阿玛兰西亚",
+        "ja": "アマランシア"
+      },
+      "job": "学者",
+      "influence": "权威",
+      "starRating": 5,
+      "obtainedFromChina": "限定（追忆的霸者）",
+      "breakthroughWeaknesses": [
+        "火",
+        "雷",
+        "暗"
+      ],
+      "releaseDates": {
+        "china": null,
+        "japan": "2026/11/19"
+      },
+      "sourceUrl": "https://wiki.biligame.com/octopathsp/%E9%98%BF%E7%8E%9B%E5%85%B0%E8%A5%BF%E4%BA%9A"
+    }
+  ]
+}

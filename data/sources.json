@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "vixay-cotc": {
+      "type": "git-repository",
+      "repository": "https://github.com/vixay/cotc",
+      "commit": "3b81d00193eb09a7ba9d0f4411ab634337888e29",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/vixay/cotc/blob/3b81d00193eb09a7ba9d0f4411ab634337888e29/LICENSE",
+      "server": "Global/JP",
+      "files": {
+        "characters": "data/characters_enhanced_v3.json",
+        "japaneseNames": "data/characters_jp.json"
+      }
+    },
+    "bwiki": {
+      "type": "mediawiki-api",
+      "baseUrl": "https://wiki.biligame.com/octopathsp/",
+      "apiUrl": "https://wiki.biligame.com/octopathsp/api.php",
+      "license": "CC BY-NC-SA",
+      "licenseUrl": "https://wiki.biligame.com/octopathsp/版权声明",
+      "server": "China"
+    }
+  }
+}
