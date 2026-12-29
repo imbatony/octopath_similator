@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { writeJson } from './lib/bwiki.mjs';
-import { auditAccessoryEffects } from './lib/equipment.mjs';
+import { auditAccessoryEffects, supportsSouls } from './lib/equipment.mjs';
 
 const readJson = file => JSON.parse(readFileSync(resolve(file), 'utf8'));
 const readJsonIfExists = file => existsSync(resolve(file)) ? readJson(file) : null;
@@ -179,9 +179,9 @@ if (!bwikiEquipment) {
       if (category === 'weapons' && item.grade == null) warnings.push(`BWiki武器缺少Grade：${item.names.zhCN}`);
       if (category === 'weapons') {
         const souls = item.souls;
-        if (!['supported', 'unsupported', 'unknown'].includes(souls?.status)
-            || (souls.status === 'supported' && (!souls.slots?.length || !Array.isArray(souls.bonuses)))
-            || (souls.status === 'unsupported' && !souls.evidence)) {
+        if (!['supported', 'unsupported'].includes(souls?.status)
+            || (souls.status === 'supported' && (!supportsSouls(item.series, souls.slots, item.sourcePage) || !Array.isArray(souls.bonuses)))
+            || (souls.status === 'unsupported' && (souls.slots || souls.bonuses || supportsSouls(item.series, souls.reportedSlots, item.sourcePage)))) {
           errors.push(`BWiki武器魂槽状态异常：${item.sourcePage}`);
         }
       }

@@ -28,18 +28,32 @@ function accessory(sourcePage, zhCN, ja, critical) {
   };
 }
 
-test('preserves repeated slots, bonus text and the distinction between missing and confirmed absent', () => {
-  const souls = weaponSouls({ 装备插槽: ['人金,人金,星虹'], 装备插槽奖励: ['【付与数1】HP+50<br/>【付与数2】属攻+10'] });
+test('enables only eligible weapon stages with listed slots and preserves repeated slots', () => {
+  const souls = weaponSouls({ 装备系列: ['边狱・蚀'], 装备插槽: ['人金,人金,星虹'], 装备插槽奖励: ['【付与数1】HP+50<br/>【付与数2】属攻+10'] });
   assert.deepEqual(souls.slots, ['人金', '人金', '星虹']);
   assert.deepEqual(souls.bonuses, ['【付与数1】HP+50\n【付与数2】属攻+10']);
-  assert.equal(weaponSouls({}, '虚空魔法书3').status, 'unknown');
+  assert.equal(weaponSouls({}, '虚空魔法书3').status, 'unsupported');
+  assert.equal(weaponSouls({ 装备系列: ['神域・煌'] }).status, 'unsupported');
+  assert.equal(weaponSouls({ 装备系列: ['幸运'], 装备插槽: ['星虹'] }).status, 'supported');
+  const other = weaponSouls({ 装备系列: ['专业'], 装备插槽: ['人虹,人金'] });
+  assert.equal(other.status, 'unsupported');
+  assert.equal(other.slots, undefined);
+  assert.deepEqual(other.reportedSlots, ['人虹', '人金']);
   assert.equal(weaponSouls({}, '炼狱之书4').status, 'unsupported');
+});
+
+test('only enables fourth-stage void weapons with recorded slots', () => {
+  const fields = { 装备系列: ['虚空'], 装备插槽: ['人虹,人金,星虹,月金'] };
+  assert.equal(weaponSouls(fields, '虚空魔法书3').status, 'unsupported');
+  assert.equal(weaponSouls(fields, '虚空魔法书4').status, 'supported');
+  assert.equal(weaponSouls(fields, 'エリアルグリモアⅣ').status, 'supported');
+  assert.equal(weaponSouls({ 装备系列: ['虚空'] }, '虚空魔法书4').status, 'unsupported');
 });
 
 test('does not merge weapons with different soul slots or rewards', () => {
   const weapon = (page, slots, bonus) => ({
     ...accessory(page, '剑', '剣', 0), category: '武器', type: '剑',
-    souls: weaponSouls({ 装备插槽: [slots], 装备插槽奖励: [bonus] }),
+    souls: weaponSouls({ 装备系列: ['神域・秘'], 装备插槽: [slots], 装备插槽奖励: [bonus] }),
   });
   const china = weapon('剑', '人金', 'HP+10');
   assert.equal(mergeEquipmentAliases([china, weapon('剣', '人銀', 'HP+10')]).length, 2);

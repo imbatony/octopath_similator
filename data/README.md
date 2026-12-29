@@ -43,7 +43,7 @@
 
 ### 第一阶段核对口径
 
-- 武器 `souls.status`：328条 `supported`、1条 `unsupported`（玩家确认的国服炼狱之书4）、1283条 `unknown`。按强化阶段分别读取，不能由系列名推断。`slots` 保留顺序、重复槽位和上游名称，1至4槽各8、72、88、160条。`bonuses` 保留镶嵌奖励文本；40条仅有档位标题，不能视为零奖励，也未假设奖励累加。
+- 武器 `souls.status` 表示模拟器是否启用魂槽，不等同于实机核实结果。默认 `unsupported`（1324条），边狱、神域、幸运及虚空第四阶中明确列出槽位的武器为 `supported`（288条，2至4槽各64、64、160条）。`slots` 保留顺序、重复槽位和上游名称，`bonuses` 保留奖励文本，不假设奖励累加。其他系列及未标系列的40条来源记录仅存入 `reportedSlots`、`reportedBonuses` 供复核，不启用。
 - Boss 与随从：单难度的阶段值用 `shields.PHASE1` 等表示；多难度时 `shields.RANK1`、`shields.EX1` 等为初始盾数，`shieldPhases` 按难度保存含初始值的阶段序列。问号和省略号保留在 `shieldNote`，不推算未知阶段。B114–B118 的盾数、弱点仍无来源值。
 - 角色：保留203名已有角色的3623条技能；按名称索引和角色序号补齐66名角色的1533条中文模块记录。来源修订见 `source.modules`，技能按角色及序号关联。模块中的 EX 次数、分级 SP 保留在 `costText`，不作为固定 SP；灯火档位可在 `boostVariants` 中分别记录 `hitCounts`。
 - 属性：`stats.chinaFields` 仅列出国服明确覆盖的字段，其他已填值来自日服参考。报告 `statDifferences` 逐项列出双方数值及 `bwikiServer`。详见[核对依据](../docs/research-status.md#公共数据交付)。

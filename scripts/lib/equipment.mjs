@@ -1,17 +1,26 @@
-import { stableId, values } from './bwiki.mjs';
+import { firstValue, stableId, values } from './bwiki.mjs';
 
 export const EFFECT_PROPERTY = '装备特性';
+
+export function supportsSouls(series, slots, sourcePage) {
+  if (!slots?.length) return false;
+  if (series === '虚空') return /(?:[^0-9]4|Ⅳ)$/.test(sourcePage);
+  return /^(边狱|神域|幸运)(?:・|$)/.test(series);
+}
 
 export function weaponSouls(printouts, sourcePage) {
   const slots = values(printouts, '装备插槽').flatMap(value => value.split(/[,，]/))
     .map(slot => slot.trim()).filter(Boolean);
   const bonuses = values(printouts, '装备插槽奖励')
     .map(value => value.replace(/<br\s*\/?>/gi, '\n'));
-  if (slots.length) return { status: 'supported', slots, bonuses };
+  const series = firstValue(printouts, '装备系列');
+  if (supportsSouls(series, slots, sourcePage)) return { status: 'supported', slots, bonuses };
   if (sourcePage === '炼狱之书4') {
     return { status: 'unsupported', evidence: '国服玩家确认，2026-12-29' };
   }
-  return { status: 'unknown' };
+  return slots.length
+    ? { status: 'unsupported', reportedSlots: slots, reportedBonuses: bonuses }
+    : { status: 'unsupported' };
 }
 
 export function equipmentEffects(printouts) {

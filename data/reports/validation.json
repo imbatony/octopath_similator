@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:14:44.743Z",
+  "generatedAt": "2026-12-29T06:27:35.746Z",
   "summary": {
     "vixayCharacters": 244,
     "vixaySkills": 3743,
@@ -12,7 +12,7 @@
     "characterMatches": 244,
     "characterAmbiguous": 0,
     "bwikiWeapons": 1612,
-    "bwikiWeaponsWithSouls": 328,
+    "bwikiWeaponsWithSouls": 288,
     "bwikiArmor": 403,
     "bwikiAccessories": 917,
     "bwikiBosses": 124,
