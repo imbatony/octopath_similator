@@ -1,8 +1,38 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { supplementSkills } from '../scripts/lib/character-modules.mjs';
 
 const readJson = file => JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
+
+test('numbered modules require a matching name and do not replace existing skills', () => {
+  const character = { id: 'test', serial: 201, names: { zhCN: '杰因' }, releaseDates: { china: '2026' }, skills: [] };
+  const index = { title: '模块:角色名称索引', content: '["201"] = "其他角色"' };
+  const page = {
+    title: '模块:角色技能数据中文/3', pageId: 15100, revisionId: 21864,
+    content: '{owner_order="201",owner_skill={{skill_order="1",skill_type="EX",skill_name="试验",skill_sp="2次",skill_content="攻击<br/>目标"},},}',
+  };
+  assert.throws(() => supplementSkills([character], [index, page]), /索引冲突/);
+  index.content = '["201"] = "杰因"';
+  supplementSkills([character], [index, page]);
+  const [skill] = character.skills;
+  assert.equal(skill.spCost, null);
+  assert.equal(skill.costText, '2次');
+  assert.equal(skill.description, '攻击\n目标');
+  page.content = page.content.replace('试验', '更名');
+  supplementSkills([character], [index, page]);
+  assert.equal(character.skills[0], skill);
+});
+
+test('released characters include module-only travelers with verifiable source revisions', () => {
+  const { characters } = readJson('data/sources/bwiki/characters.json');
+  assert.deepEqual(characters.filter(c => c.releaseDates.china && !c.skills.length).map(c => c.id), []);
+  const slash = characters.find(c => c.names.zhCN === '赛拉斯Ex').skills.find(s => s.name === '火焰斩');
+  assert.equal(slash.source.pageTitle, '模块:角色技能数据中文/3');
+  assert.ok(slash.source.revisionId);
+  assert.equal(slash.combat.hitCount, 2);
+  assert.deepEqual(slash.combat.boostPotencies, [105, 125, 180]);
+});
 
 test('character crosswalk only contains exact unique Japanese-name matches', () => {
   const vixay = readJson('data/sources/vixay/characters.json');

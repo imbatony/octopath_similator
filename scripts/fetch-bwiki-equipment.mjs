@@ -9,7 +9,7 @@ import {
   values,
   writeJson,
 } from './lib/bwiki.mjs';
-import { EFFECT_PROPERTY, auditAccessoryEffects, equipmentEffects, mergeEquipmentAliases } from './lib/equipment.mjs';
+import { EFFECT_PROPERTY, auditAccessoryEffects, equipmentEffects, mergeEquipmentAliases, weaponSouls } from './lib/equipment.mjs';
 
 const CATEGORIES = [
   { source: '武器', output: 'weapons' },
@@ -69,6 +69,7 @@ function normalizeRecord(result, category) {
       sp: numberOrNull(firstValue(printouts, '装备SP')),
     },
     effects: equipmentEffects(printouts),
+    ...(category === '武器' ? { souls: weaponSouls(printouts, result.fulltext) } : {}),
     series: firstValue(printouts, '装备系列'),
     acquisition: values(printouts, '装备入手方法'),
   };
@@ -81,6 +82,7 @@ async function fetchCategory(category) {
     const query = [
       `[[装备类型::${category}]]`,
       ...PROPERTIES.map(property => `?${property}`),
+      ...(category === '武器' ? ['?装备插槽', '?装备插槽奖励'] : []),
       'limit=500',
       `offset=${offset}`,
     ].join('|');
@@ -108,6 +110,9 @@ for (const category of CATEGORIES) {
   if (category !== CATEGORIES.at(-1)) await sleep(4000);
 }
 
+if (!outputGroups.weapons.some(item => item.souls.status === 'supported' && item.souls.bonuses.length)) {
+  throw new Error('BWiki魂槽或奖励缺失，停止覆盖装备快照');
+}
 for (const check of auditAccessoryEffects(outputGroups.accessories)) {
   if (!check.passed) throw new Error(`首饰特性抽查失败：${check.name}，停止覆盖装备快照`);
 }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { auditAccessoryEffects, equipmentEffects, mergeEquipmentAliases } from '../scripts/lib/equipment.mjs';
+import { auditAccessoryEffects, equipmentEffects, mergeEquipmentAliases, weaponSouls } from '../scripts/lib/equipment.mjs';
 
 function accessory(sourcePage, zhCN, ja, critical) {
   return {
@@ -27,6 +27,24 @@ function accessory(sourcePage, zhCN, ja, critical) {
     acquisition: [],
   };
 }
+
+test('preserves repeated slots, bonus text and the distinction between missing and confirmed absent', () => {
+  const souls = weaponSouls({ 装备插槽: ['人金,人金,星虹'], 装备插槽奖励: ['【付与数1】HP+50<br/>【付与数2】属攻+10'] });
+  assert.deepEqual(souls.slots, ['人金', '人金', '星虹']);
+  assert.deepEqual(souls.bonuses, ['【付与数1】HP+50\n【付与数2】属攻+10']);
+  assert.equal(weaponSouls({}, '虚空魔法书3').status, 'unknown');
+  assert.equal(weaponSouls({}, '炼狱之书4').status, 'unsupported');
+});
+
+test('does not merge weapons with different soul slots or rewards', () => {
+  const weapon = (page, slots, bonus) => ({
+    ...accessory(page, '剑', '剣', 0), category: '武器', type: '剑',
+    souls: weaponSouls({ 装备插槽: [slots], 装备插槽奖励: [bonus] }),
+  });
+  const china = weapon('剑', '人金', 'HP+10');
+  assert.equal(mergeEquipmentAliases([china, weapon('剣', '人銀', 'HP+10')]).length, 2);
+  assert.equal(mergeEquipmentAliases([china, weapon('剣', '人金', 'HP+20')]).length, 2);
+});
 
 test('merges identical Chinese and Japanese equipment pages as a shared variant', () => {
   const records = [

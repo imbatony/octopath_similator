@@ -5,7 +5,7 @@ import {
   fetchAllPages,
   fetchRevisions,
   numberOrNull,
-  parseShieldVariants,
+  parseShieldData,
   parseTemplateBlocks,
   parseWeaknessGroups,
   writeJson,
@@ -43,7 +43,7 @@ function minions(fields) {
         ja: japaneseName ?? null,
       },
       level: numberOrNull(fields[`随从等级${index}`]),
-      shields: parseShieldVariants(fields[`随从护盾值${index}`]),
+      ...parseShieldData(fields[`随从护盾值${index}`]),
       weaknessGroups: parseWeaknessGroups(fields[`随从弱点${index}`]),
       weaknessNote: fields[`随从弱点描述${index}`] || null,
       skills: minionSkills(fields, index),
@@ -79,7 +79,7 @@ for (const revision of revisions) {
     chapter: fields.所属主章节 || null,
     subchapter: fields.所属子章节 || null,
     level: numberOrNull(fields.BOSS等级),
-    shields: parseShieldVariants(fields.BOSS护盾值),
+    ...parseShieldData(fields.BOSS护盾值),
     weaknessGroups: parseWeaknessGroups(fields.BOSS弱点),
     weaknessNote: fields.BOSS弱点描述 || null,
     skills: bossSkills(fields),
@@ -93,6 +93,9 @@ for (const revision of revisions) {
   });
 }
 
+if (!bosses.length || failures.length || bosses.length !== pages.length) {
+  throw new Error('BWiki Boss页面不完整，停止覆盖快照');
+}
 bosses.sort((a, b) => a.bossId.localeCompare(b.bossId, 'en'));
 
 writeJson(resolve('data/sources/bwiki/bosses.json'), {

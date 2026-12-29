@@ -179,26 +179,47 @@ export function parseTemplateBlocks(wikitext, templateName) {
   return blocks;
 }
 
+export function parseShieldData(value) {
+  const shields = {};
+  if (!value) return { shields };
+  const shieldPhases = {};
+  const pattern = /(Rank|EX)?\s*(\d+)(?:\s*[~～-]\s*(?:Rank|EX)?(\d+))?\s*[：:]\s*([\d?？]+(?:\s*[→/]\s*[\d?？]+)*)/gi;
+  const ranks = [...value.matchAll(pattern)];
+  const phases = text => text.split(/\s*[→/]\s*/).map(item => /^\d+$/.test(item) ? Number(item) : null);
+  for (const [, kind, first, last = first, text] of ranks) {
+    if (Number(last) - Number(first) > 100 || !Number.isSafeInteger(Number(last))) {
+      throw new Error(`异常盾数难度范围：${value}`);
+    }
+    for (let index = Number(first); index <= Number(last); index++) {
+      const key = `${kind?.toUpperCase() ?? 'RANK'}${index}`;
+      const steps = phases(text);
+      if (steps[0] != null) shields[key] = steps[0];
+      if (steps.length > 1) shieldPhases[key] = steps;
+    }
+  }
+  if (!ranks.length) {
+    const text = value.trim().replace(/(?:…+|\.{3,})$/, '');
+    if (/^\d+$/.test(text)) shields.DEFAULT = Number(text);
+    else if (/^[\d?？]+(?:\s*[→/]\s*[\d?？]+)+$/.test(text)) {
+      phases(text).forEach((shield, index) => {
+        if (shield != null) shields[`PHASE${index + 1}`] = shield;
+      });
+    }
+  }
+  return {
+    shields,
+    ...(Object.keys(shieldPhases).length ? { shieldPhases } : {}),
+    ...(/[?？…]|\.\.\./.test(value) ? { shieldNote: value } : {}),
+  };
+}
+
 export function parseShieldVariants(value) {
-  if (!value) return {};
-  const variants = {};
-  for (const match of value.matchAll(/(Rank\s*)?(EX\d+|\d+)\s*[：:]\s*(\d+)/gi)) {
-    const rank = match[2].toUpperCase();
-    variants[rank.startsWith('EX') ? rank : `RANK${rank}`] = Number(match[3]);
-  }
-  if (!Object.keys(variants).length && /^\d+(?:\s*\/\s*\d+)+$/.test(value.trim())) {
-    value.split('/').forEach((shield, index) => {
-      variants[`PHASE${index + 1}`] = Number(shield.trim());
-    });
-  } else if (!Object.keys(variants).length && /^\d+$/.test(value.trim())) {
-    variants.DEFAULT = Number(value.trim());
-  }
-  return variants;
+  return parseShieldData(value).shields;
 }
 
 export function parseWeaknessGroups(value) {
   if (!value) return [];
-  const aliases = new Map([['扇子', '扇'], ['书', '本']]);
+  const aliases = new Map([['扇子', '扇'], ['书', '本'], ['槍', '枪'], ['短', '短剑'], ['風', '风'], ['氷', '冰']]);
   return value.split(';')
     .map(group => group.split(/[,，]/)
       .map(item => item.trim())

@@ -2,6 +2,18 @@ import { stableId, values } from './bwiki.mjs';
 
 export const EFFECT_PROPERTY = '装备特性';
 
+export function weaponSouls(printouts, sourcePage) {
+  const slots = values(printouts, '装备插槽').flatMap(value => value.split(/[,，]/))
+    .map(slot => slot.trim()).filter(Boolean);
+  const bonuses = values(printouts, '装备插槽奖励')
+    .map(value => value.replace(/<br\s*\/?>/gi, '\n'));
+  if (slots.length) return { status: 'supported', slots, bonuses };
+  if (sourcePage === '炼狱之书4') {
+    return { status: 'unsupported', evidence: '国服玩家确认，2026-12-29' };
+  }
+  return { status: 'unknown' };
+}
+
 export function equipmentEffects(printouts) {
   return values(printouts, EFFECT_PROPERTY)
     .map(effect => effect.split('<battle_hide>', 1)[0]
@@ -50,6 +62,7 @@ export function mergeEquipmentAliases(records) {
       record.type,
       record.level,
       record.grade,
+      record.souls,
       ...Object.values(record.stats),
       ...unique(record.effects).sort(),
     ]);

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  parseShieldData,
   parseShieldVariants,
   parseTemplateBlocks,
   parseWeaknessGroups,
@@ -33,8 +34,26 @@ test('parses rank, EX and phase shield variants', () => {
 });
 
 test('normalizes weakness aliases', () => {
+  assert.deepEqual(parseWeaknessGroups('槍,短,風,氷'), [['枪', '短剑', '风', '冰']]);
   assert.deepEqual(parseWeaknessGroups('剑,书,冰;短剑,扇子,雷'), [
     ['剑', '本', '冰'],
     ['短剑', '扇', '雷'],
   ]);
+});
+
+test('keeps unknown phases in place without guessing a final shield count', () => {
+  assert.deepEqual(parseShieldData('9/??/11'), {
+    shields: { PHASE1: 9, PHASE3: 11 }, shieldNote: '9/??/11',
+  });
+  assert.deepEqual(parseShieldVariants('28→99→40→20'), {
+    PHASE1: 28, PHASE2: 99, PHASE3: 40, PHASE4: 20,
+  });
+});
+
+test('keeps difficulty ranges distinct from phases within a difficulty', () => {
+  const raw = 'Rank1~3：15→18→21→24……\nEX1~3：33→36→39→42……';
+  const { shields, shieldPhases, shieldNote } = parseShieldData(raw);
+  assert.deepEqual(shields, { RANK1: 15, RANK2: 15, RANK3: 15, EX1: 33, EX2: 33, EX3: 33 });
+  assert.deepEqual(shieldPhases.EX2, [33, 36, 39, 42]);
+  assert.equal(shieldNote, raw);
 });

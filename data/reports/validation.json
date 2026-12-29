@@ -1,23 +1,30 @@
 {
-  "generatedAt": "2026-12-29T02:40:06.077Z",
+  "generatedAt": "2026-12-29T06:14:44.743Z",
   "summary": {
     "vixayCharacters": 244,
     "vixaySkills": 3743,
     "vixayAccessories": 415,
     "bwikiCharacters": 294,
     "bwikiCharactersWithStats": 294,
-    "bwikiCharactersWithSkills": 203,
+    "bwikiCharactersWithSkills": 269,
+    "bwikiSkills": 5156,
+    "bwikiCharactersWithBaseStats": 191,
     "characterMatches": 244,
     "characterAmbiguous": 0,
     "bwikiWeapons": 1612,
+    "bwikiWeaponsWithSouls": 328,
     "bwikiArmor": 403,
     "bwikiAccessories": 917,
     "bwikiBosses": 124,
     "crossSourceStatDifferences": 43,
-    "auditsPassed": 10,
-    "auditsTotal": 10,
+    "statDifferencesByServer": {
+      "china": 11,
+      "japan": 103
+    },
+    "auditsPassed": 12,
+    "auditsTotal": 12,
     "errors": 0,
-    "warnings": 128
+    "warnings": 48
   },
   "errors": [],
   "warnings": [
@@ -30,81 +37,15 @@
     "CC0技能缺少描述：Sail.battle.Complete Side Story “A Merchant’s Insight”",
     "CC0技能缺少描述：Sail.battle.Complete Side Story “A Scholar’s Way of Thinking”",
     "CC0技能缺少描述：Sail.battle.Complete Side Story “?” (Currently unavailable",
-    "BWiki技能拥有者未匹配角色：简",
-    "BWiki技能拥有者未匹配角色：猎人猫",
-    "BWiki技能拥有者未匹配角色：米尔加蒂",
-    "BWiki技能拥有者未匹配角色：赛尔",
-    "BWiki技能拥有者未匹配角色：索妮雅",
-    "BWiki技能拥有者未匹配角色：尤妮",
     "BWiki技能BP威力未知：莱欧尼尔.（改）三连铠甲破坏",
     "BWiki技能BP威力未知：莱欧尼尔.（改）三连冰煞",
     "BWiki技能BP威力未知：多萝德娅.（改）不安定的火焰",
-    "BWiki国服已实装角色缺少技能：悠妮",
-    "BWiki国服已实装角色缺少技能：索尼娅",
-    "BWiki国服已实装角色缺少技能：塞尔",
-    "BWiki国服已实装角色缺少技能：齐路恩",
-    "BWiki国服已实装角色缺少技能：米迦尔迪",
-    "BWiki国服已实装角色缺少技能：杰因",
-    "BWiki国服已实装角色缺少技能：巴尔杰罗Ex",
-    "BWiki国服已实装角色缺少技能：塔图洛克Ex",
-    "BWiki国服已实装角色缺少技能：索瓦恩",
-    "BWiki国服已实装角色缺少技能：雷丽莎",
-    "BWiki国服已实装角色缺少技能：林悠Ex",
-    "BWiki国服已实装角色缺少技能：阿尔伦多",
-    "BWiki国服已实装角色缺少技能：欧莉",
-    "BWiki国服已实装角色缺少技能：帕蒂斯三世",
-    "BWiki国服已实装角色缺少技能：塞拉菲娜",
-    "BWiki国服已实装角色缺少技能：艾丽卡Ex",
-    "BWiki国服已实装角色缺少技能：迪特蕾娜Ex",
-    "BWiki国服已实装角色缺少技能：米蒂亚",
-    "BWiki国服已实装角色缺少技能：克里克",
-    "BWiki国服已实装角色缺少技能：莫雷娜",
-    "BWiki国服已实装角色缺少技能：影宗",
-    "BWiki国服已实装角色缺少技能：光Ex",
-    "BWiki国服已实装角色缺少技能：鸣·雷",
-    "BWiki国服已实装角色缺少技能：黑骑士",
-    "BWiki国服已实装角色缺少技能：黑御子",
-    "BWiki国服已实装角色缺少技能：赛拉斯Ex",
-    "BWiki国服已实装角色缺少技能：薇欧拉Ex",
-    "BWiki国服已实装角色缺少技能：莫露露Ex",
-    "BWiki国服已实装角色缺少技能：雷比娜Ex",
-    "BWiki国服已实装角色缺少技能：希格娜Ex",
-    "BWiki国服已实装角色缺少技能：泰蕾兹Ex",
-    "BWiki国服已实装角色缺少技能：帕特提欧Ex",
-    "BWiki国服已实装角色缺少技能：阿瓦尔",
-    "BWiki国服已实装角色缺少技能：欧修缇Ex",
-    "BWiki国服已实装角色缺少技能：奥兹巴尔多Ex",
-    "BWiki国服已实装角色缺少技能：卡斯蒂Ex",
-    "BWiki国服已实装角色缺少技能：马弗雷兹",
-    "BWiki国服已实装角色缺少技能：埃斯梅拉达",
-    "BWiki国服已实装角色缺少技能：霞山",
-    "BWiki国服已实装角色缺少技能：葵",
-    "BWiki国服已实装角色缺少技能：凯西娅",
-    "BWiki国服已实装角色缺少技能：艾维特",
-    "BWiki国服已实装角色缺少技能：隆德Ex",
-    "BWiki国服已实装角色缺少技能：艾特里克斯Ex",
-    "BWiki国服已实装角色缺少技能：莉妮特Ex",
-    "BWiki国服已实装角色缺少技能：蒂娜",
-    "BWiki国服已实装角色缺少技能：洛克",
-    "BWiki国服已实装角色缺少技能：埃德加",
-    "BWiki国服已实装角色缺少技能：塞丽丝",
-    "BWiki国服已实装角色缺少技能：塞策",
-    "BWiki国服已实装角色缺少技能：瑞姆",
-    "BWiki国服已实装角色缺少技能：帕蒂斯三世Ex",
-    "BWiki国服已实装角色缺少技能：艾丽卡Ex2",
-    "BWiki国服已实装角色缺少技能：利夏尔Ex",
-    "BWiki国服已实装角色缺少技能：阿拉乌妮Ex2",
-    "BWiki国服已实装角色缺少技能：芬茨",
-    "BWiki国服已实装角色缺少技能：小夜",
-    "BWiki国服已实装角色缺少技能：那达",
-    "BWiki国服已实装角色缺少技能：雷梅",
-    "BWiki国服已实装角色缺少技能：赛卢克",
-    "BWiki国服已实装角色缺少技能：最终皇帝（男）",
-    "BWiki国服已实装角色缺少技能：最终皇帝（女）",
-    "BWiki国服已实装角色缺少技能：七英雄洛克布凯",
-    "BWiki国服已实装角色缺少技能：七英雄诺维尔",
-    "BWiki国服已实装角色缺少技能：黑蚀剑士",
-    "BWiki国服已实装角色缺少技能：弗恩",
+    "BWiki技能含威力但未结构化：鸣·雷.迅雷架势",
+    "BWiki技能含威力但未结构化：瑞姆.速写：齐格弗里德",
+    "BWiki技能含威力但未结构化：阿拉乌妮Ex2.四元素魔剑",
+    "BWiki技能含威力但未结构化：阿拉乌妮Ex2.双极之魔剑",
+    "BWiki技能含威力但未结构化：赛卢克.精灵石理论实践",
+    "BWiki技能含威力但未结构化：赛卢克.精灵石理论实践",
     "BWiki角色缺少缩略图：巴尔杰罗Ex2",
     "BWiki角色缺少缩略图：索尼娅Ex",
     "BWiki角色缺少缩略图：绯红断罪者",
@@ -125,19 +66,6 @@
     "BWiki武器缺少Grade：闪亮的普利斯",
     "BWiki武器缺少Grade：阿维耶斯员工",
     "BWiki武器缺少Grade：闪耀棒",
-    "BWiki Boss缺少盾数：尤根(3章)",
-    "BWiki Boss缺少盾数：将军克拉乌泽",
-    "BWiki Boss缺少盾数：铁腕的贡扎雷斯",
-    "BWiki Boss缺少盾数：小丑贡斯卡",
-    "BWiki Boss缺少盾数：将军克拉乌泽(8章)",
-    "BWiki Boss缺少盾数：捍卫名誉的艾德拉斯士兵",
-    "BWiki Boss缺少盾数：穷极一切之人",
-    "BWiki Boss缺少盾数：一无所有之人奥斯卡",
-    "BWiki Boss缺少盾数：绅商伯奥斯卡",
-    "BWiki Boss缺少盾数：莫那利斯",
-    "BWiki Boss缺少盾数：咒王艾丽卡",
-    "BWiki Boss缺少盾数：圣火守指长松佐恩",
-    "BWiki Boss缺少盾数：圣火神艾尔福林克",
     "BWiki Boss缺少弱点：授予一切之人(第1战)",
     "BWiki Boss缺少盾数：授予一切之人(第1战)",
     "BWiki Boss缺少弱点：授予一切之人(第2战)",
@@ -147,8 +75,7 @@
     "BWiki Boss缺少弱点：授予一切之人(第4战)",
     "BWiki Boss缺少盾数：授予一切之人(第4战)",
     "BWiki Boss缺少弱点：授予一切之人(第5战)",
-    "BWiki Boss缺少盾数：授予一切之人(第5战)",
-    "BWiki Boss缺少盾数：亡者莱布兰特"
+    "BWiki Boss缺少盾数：授予一切之人(第5战)"
   ],
   "statDifferences": [
     {
@@ -159,13 +86,15 @@
           "tier": "max",
           "stat": "pAtk",
           "vixay": 430,
-          "bwiki": 445
+          "bwiki": 445,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 351,
-          "bwiki": 336
+          "bwiki": 336,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -177,7 +106,8 @@
           "tier": "max",
           "stat": "spd",
           "vixay": 380,
-          "bwiki": 365
+          "bwiki": 365,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -189,13 +119,15 @@
           "tier": "base",
           "stat": "eAtk",
           "vixay": 286,
-          "bwiki": 330
+          "bwiki": 330,
+          "bwikiServer": "china"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 336,
-          "bwiki": 380
+          "bwiki": 380,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -207,7 +139,8 @@
           "tier": "base",
           "stat": "pDef",
           "vixay": 168,
-          "bwiki": 164
+          "bwiki": 164,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -219,43 +152,50 @@
           "tier": "base",
           "stat": "hp",
           "vixay": 1740,
-          "bwiki": 1727
+          "bwiki": 1727,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pAtk",
           "vixay": 175,
-          "bwiki": 170
+          "bwiki": 170,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pDef",
           "vixay": 160,
-          "bwiki": 156
+          "bwiki": 156,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eAtk",
           "vixay": 145,
-          "bwiki": 142
+          "bwiki": 142,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 145,
-          "bwiki": 142
+          "bwiki": 142,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 185,
-          "bwiki": 180
+          "bwiki": 180,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "spd",
           "vixay": 204,
-          "bwiki": 202
+          "bwiki": 202,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -267,25 +207,29 @@
           "tier": "max",
           "stat": "pDef",
           "vixay": 243,
-          "bwiki": 273
+          "bwiki": 273,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eDef",
           "vixay": 308,
-          "bwiki": 278
+          "bwiki": 278,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "crit",
           "vixay": 360,
-          "bwiki": 375
+          "bwiki": 375,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "spd",
           "vixay": 440,
-          "bwiki": 425
+          "bwiki": 425,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -297,13 +241,15 @@
           "tier": "base",
           "stat": "pAtk",
           "vixay": 379,
-          "bwiki": 415
+          "bwiki": 415,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pAtk",
           "vixay": 444,
-          "bwiki": 480
+          "bwiki": 480,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -315,7 +261,8 @@
           "tier": "base",
           "stat": "eAtk",
           "vixay": 263,
-          "bwiki": 163
+          "bwiki": 163,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -327,19 +274,22 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 3636,
-          "bwiki": 3476
+          "bwiki": 3476,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "sp",
           "vixay": 652,
-          "bwiki": 662
+          "bwiki": 662,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 479,
-          "bwiki": 494
+          "bwiki": 494,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -351,7 +301,8 @@
           "tier": "max",
           "stat": "pDef",
           "vixay": 371,
-          "bwiki": 411
+          "bwiki": 411,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -363,7 +314,8 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 3916,
-          "bwiki": 3856
+          "bwiki": 3856,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -375,7 +327,8 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 3916,
-          "bwiki": 3856
+          "bwiki": 3856,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -387,7 +340,8 @@
           "tier": "base",
           "stat": "hp",
           "vixay": 2662,
-          "bwiki": 2664
+          "bwiki": 2664,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -399,19 +353,22 @@
           "tier": "base",
           "stat": "hp",
           "vixay": 3372,
-          "bwiki": 3172
+          "bwiki": 3172,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pDef",
           "vixay": 268,
-          "bwiki": 248
+          "bwiki": 248,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 293,
-          "bwiki": 273
+          "bwiki": 273,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -423,13 +380,15 @@
           "tier": "base",
           "stat": "sp",
           "vixay": 291,
-          "bwiki": 341
+          "bwiki": 341,
+          "bwikiServer": "china"
         },
         {
           "tier": "max",
           "stat": "sp",
           "vixay": 361,
-          "bwiki": 411
+          "bwiki": 411,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -441,7 +400,8 @@
           "tier": "max",
           "stat": "crit",
           "vixay": 305,
-          "bwiki": 306
+          "bwiki": 306,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -453,19 +413,22 @@
           "tier": "base",
           "stat": "sp",
           "vixay": 371,
-          "bwiki": 387
+          "bwiki": 387,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pAtk",
           "vixay": 178,
-          "bwiki": 181
+          "bwiki": 181,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 171,
-          "bwiki": 191
+          "bwiki": 191,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -477,19 +440,22 @@
           "tier": "base",
           "stat": "pDef",
           "vixay": 176,
-          "bwiki": 178
+          "bwiki": 178,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eAtk",
           "vixay": 177,
-          "bwiki": 180
+          "bwiki": 180,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 196,
-          "bwiki": 198
+          "bwiki": 198,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -501,13 +467,15 @@
           "tier": "max",
           "stat": "pAtk",
           "vixay": 415,
-          "bwiki": 430
+          "bwiki": 430,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 368,
-          "bwiki": 353
+          "bwiki": 353,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -519,7 +487,8 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 4080,
-          "bwiki": 4082
+          "bwiki": 4082,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -531,43 +500,50 @@
           "tier": "base",
           "stat": "hp",
           "vixay": 1706,
-          "bwiki": 1694
+          "bwiki": 1694,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pAtk",
           "vixay": 150,
-          "bwiki": 147
+          "bwiki": 147,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pDef",
           "vixay": 150,
-          "bwiki": 147
+          "bwiki": 147,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eAtk",
           "vixay": 185,
-          "bwiki": 179
+          "bwiki": 179,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 170,
-          "bwiki": 165
+          "bwiki": 165,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 160,
-          "bwiki": 156
+          "bwiki": 156,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "spd",
           "vixay": 175,
-          "bwiki": 170
+          "bwiki": 170,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -579,19 +555,22 @@
           "tier": "base",
           "stat": "sp",
           "vixay": 303,
-          "bwiki": 333
+          "bwiki": 333,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 178,
-          "bwiki": 176
+          "bwiki": 176,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 173,
-          "bwiki": 170
+          "bwiki": 170,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -603,13 +582,15 @@
           "tier": "max",
           "stat": "pAtk",
           "vixay": 465,
-          "bwiki": 480
+          "bwiki": 480,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 357,
-          "bwiki": 342
+          "bwiki": 342,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -621,19 +602,22 @@
           "tier": "base",
           "stat": "pAtk",
           "vixay": 201,
-          "bwiki": 216
+          "bwiki": 216,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pDef",
           "vixay": 236,
-          "bwiki": 251
+          "bwiki": 251,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eDef",
           "vixay": 343,
-          "bwiki": 345
+          "bwiki": 345,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -645,13 +629,15 @@
           "tier": "base",
           "stat": "pAtk",
           "vixay": 179,
-          "bwiki": 175
+          "bwiki": 175,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 180,
-          "bwiki": 177
+          "bwiki": 177,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -663,19 +649,22 @@
           "tier": "max",
           "stat": "pAtk",
           "vixay": 474,
-          "bwiki": 489
+          "bwiki": 489,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pDef",
           "vixay": 403,
-          "bwiki": 418
+          "bwiki": 418,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "spd",
           "vixay": 320,
-          "bwiki": 305
+          "bwiki": 305,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -687,7 +676,8 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 3452,
-          "bwiki": 3542
+          "bwiki": 3542,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -699,13 +689,15 @@
           "tier": "base",
           "stat": "pAtk",
           "vixay": 176,
-          "bwiki": 171
+          "bwiki": 171,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 181,
-          "bwiki": 178
+          "bwiki": 178,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -717,7 +709,8 @@
           "tier": "max",
           "stat": "eDef",
           "vixay": 285,
-          "bwiki": 283
+          "bwiki": 283,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -729,19 +722,22 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 3602,
-          "bwiki": 3622
+          "bwiki": 3622,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pDef",
           "vixay": 279,
-          "bwiki": 280
+          "bwiki": 280,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eDef",
           "vixay": 282,
-          "bwiki": 288
+          "bwiki": 288,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -753,7 +749,8 @@
           "tier": "max",
           "stat": "eDef",
           "vixay": 301,
-          "bwiki": 311
+          "bwiki": 311,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -765,49 +762,57 @@
           "tier": "base",
           "stat": "hp",
           "vixay": 2283,
-          "bwiki": 2483
+          "bwiki": 2483,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "sp",
           "vixay": 222,
-          "bwiki": 290
+          "bwiki": 290,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pAtk",
           "vixay": 170,
-          "bwiki": 240
+          "bwiki": 240,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "pDef",
           "vixay": 197,
-          "bwiki": 282
+          "bwiki": 282,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eAtk",
           "vixay": 175,
-          "bwiki": 241
+          "bwiki": 241,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 160,
-          "bwiki": 176
+          "bwiki": 176,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 159,
-          "bwiki": 174
+          "bwiki": 174,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "spd",
           "vixay": 170,
-          "bwiki": 216
+          "bwiki": 216,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -819,37 +824,43 @@
           "tier": "base",
           "stat": "pDef",
           "vixay": 328,
-          "bwiki": 278
+          "bwiki": 278,
+          "bwikiServer": "china"
         },
         {
           "tier": "max",
           "stat": "hp",
           "vixay": 3920,
-          "bwiki": 4000
+          "bwiki": 4000,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pAtk",
           "vixay": 459,
-          "bwiki": 474
+          "bwiki": 474,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pDef",
           "vixay": 378,
-          "bwiki": 328
+          "bwiki": 328,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "crit",
           "vixay": 351,
-          "bwiki": 336
+          "bwiki": 336,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "spd",
           "vixay": 400,
-          "bwiki": 385
+          "bwiki": 385,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -861,13 +872,15 @@
           "tier": "max",
           "stat": "sp",
           "vixay": 426,
-          "bwiki": 436
+          "bwiki": 436,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pDef",
           "vixay": 408,
-          "bwiki": 393
+          "bwiki": 393,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -879,25 +892,29 @@
           "tier": "max",
           "stat": "sp",
           "vixay": 371,
-          "bwiki": 361
+          "bwiki": 361,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pAtk",
           "vixay": 444,
-          "bwiki": 459
+          "bwiki": 459,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pDef",
           "vixay": 403,
-          "bwiki": 398
+          "bwiki": 398,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "spd",
           "vixay": 350,
-          "bwiki": 335
+          "bwiki": 335,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -909,7 +926,8 @@
           "tier": "max",
           "stat": "eAtk",
           "vixay": 252,
-          "bwiki": 270
+          "bwiki": 270,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -921,13 +939,15 @@
           "tier": "base",
           "stat": "eDef",
           "vixay": 183,
-          "bwiki": 180
+          "bwiki": 180,
+          "bwikiServer": "japan"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 178,
-          "bwiki": 173
+          "bwiki": 173,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -939,79 +959,92 @@
           "tier": "base",
           "stat": "hp",
           "vixay": 3130,
-          "bwiki": 3210
+          "bwiki": 3210,
+          "bwikiServer": "china"
         },
         {
           "tier": "base",
           "stat": "sp",
           "vixay": 286,
-          "bwiki": 323
+          "bwiki": 323,
+          "bwikiServer": "china"
         },
         {
           "tier": "base",
           "stat": "pAtk",
           "vixay": 384,
-          "bwiki": 445
+          "bwiki": 445,
+          "bwikiServer": "china"
         },
         {
           "tier": "base",
           "stat": "pDef",
           "vixay": 335,
-          "bwiki": 330
+          "bwiki": 330,
+          "bwikiServer": "china"
         },
         {
           "tier": "base",
           "stat": "eAtk",
           "vixay": 237,
-          "bwiki": 259
+          "bwiki": 259,
+          "bwikiServer": "china"
         },
         {
           "tier": "base",
           "stat": "eDef",
           "vixay": 230,
-          "bwiki": 250
+          "bwiki": 250,
+          "bwikiServer": "china"
         },
         {
           "tier": "base",
           "stat": "crit",
           "vixay": 328,
-          "bwiki": 292
+          "bwiki": 292,
+          "bwikiServer": "china"
         },
         {
           "tier": "max",
           "stat": "sp",
           "vixay": 366,
-          "bwiki": 393
+          "bwiki": 393,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pAtk",
           "vixay": 449,
-          "bwiki": 510
+          "bwiki": 510,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "pDef",
           "vixay": 385,
-          "bwiki": 395
+          "bwiki": 395,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 287,
-          "bwiki": 309
+          "bwiki": 309,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eDef",
           "vixay": 280,
-          "bwiki": 300
+          "bwiki": 300,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "crit",
           "vixay": 363,
-          "bwiki": 342
+          "bwiki": 342,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -1023,19 +1056,22 @@
           "tier": "max",
           "stat": "hp",
           "vixay": 3656,
-          "bwiki": 3496
+          "bwiki": 3496,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "sp",
           "vixay": 657,
-          "bwiki": 667
+          "bwiki": 667,
+          "bwikiServer": "japan"
         },
         {
           "tier": "max",
           "stat": "eAtk",
           "vixay": 484,
-          "bwiki": 499
+          "bwiki": 499,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -1047,7 +1083,8 @@
           "tier": "max",
           "stat": "crit",
           "vixay": 340,
-          "bwiki": 348
+          "bwiki": 348,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -1059,13 +1096,15 @@
           "tier": "base",
           "stat": "sp",
           "vixay": 292,
-          "bwiki": 358
+          "bwiki": 358,
+          "bwikiServer": "china"
         },
         {
           "tier": "max",
           "stat": "sp",
           "vixay": 372,
-          "bwiki": 438
+          "bwiki": 438,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -1077,7 +1116,8 @@
           "tier": "max",
           "stat": "pDef",
           "vixay": 323,
-          "bwiki": 322
+          "bwiki": 322,
+          "bwikiServer": "japan"
         }
       ]
     },
@@ -1089,7 +1129,8 @@
           "tier": "base",
           "stat": "spd",
           "vixay": 340,
-          "bwiki": 350
+          "bwiki": 350,
+          "bwikiServer": "japan"
         }
       ]
     }
@@ -1199,6 +1240,22 @@
       }
     },
     {
+      "id": "fortune-tome-3-souls",
+      "passed": true,
+      "actual": {
+        "status": "supported",
+        "slots": [
+          "遊魂虹",
+          "遊魂金",
+          "遊魂金",
+          "星虹"
+        ],
+        "bonuses": [
+          "【付与数1】会心+20\n【付与数2】物防+20、属防+20\n【付与数3】HP+50、SP+10\n【付与数4】物攻+20、属攻+20"
+        ]
+      }
+    },
+    {
       "id": "inferno-tome-4",
       "passed": true,
       "actual": {
@@ -1226,6 +1283,10 @@
           "sp": 59
         },
         "effects": [],
+        "souls": {
+          "status": "unsupported",
+          "evidence": "国服玩家确认，2026-12-29"
+        },
         "series": "地狱",
         "acquisition": [
           "强化"
@@ -1263,6 +1324,48 @@
       "actual": [
         "赋予冰属性伤害提升10%的效果\n支援能力和装备性能带来的效果上限：30%"
       ]
+    },
+    {
+      "id": "adversary-shield-phases",
+      "passed": true,
+      "actual": {
+        "RANK1": [
+          15,
+          18,
+          21,
+          24
+        ],
+        "RANK2": [
+          15,
+          18,
+          21,
+          24
+        ],
+        "RANK3": [
+          15,
+          18,
+          21,
+          24
+        ],
+        "EX1": [
+          33,
+          36,
+          39,
+          42
+        ],
+        "EX2": [
+          33,
+          36,
+          39,
+          42
+        ],
+        "EX3": [
+          33,
+          36,
+          39,
+          42
+        ]
+      }
     },
     {
       "id": "adversary-auguste",
