@@ -46,6 +46,14 @@ test('preserves four tiers and stores changing hit counts separately', () => {
   assert.deepEqual(bullet.boostHitCounts, [4, 5, 6, 8]);
 });
 
+test('keeps torch levels separate and ignores weakness grant counts', () => {
+  const hit = parseCombat('对单体施以3次杖物理攻击（威力65）并赋予雷、风弱点（各2次）',
+    '【灯火LV1】威力95/85/100攻击次数3/4/5次\n【灯火LV2】威力95/85/100攻击次数4/5/6次', ['杖', '雷', '风']);
+  assert.equal(hit.hitCount, 3);
+  assert.deepEqual(hit.boostVariants.map(v => v.hitCounts), [[3, 4, 5], [4, 5, 6]]);
+  assert.equal(parseCombat('对敌方单体施以1～8次的无魔法攻击（威力25）', null, ['无属性']), null);
+});
+
 test('keeps unknown positions and excludes duration from potency', () => {
   const parse = text => parseCombat('剑物理攻击（威力55）', text, ['剣']);
   assert.deepEqual(parse('威力？/？/100').boostPotencies, [null, null, 100]);

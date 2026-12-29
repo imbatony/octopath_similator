@@ -14,6 +14,7 @@ import {
   writeJson,
 } from './lib/bwiki.mjs';
 import { parseCombat } from './lib/skill-combat.mjs';
+import { supplementSkills } from './lib/character-modules.mjs';
 
 const PROPERTIES = [
   '角色序号',
@@ -119,6 +120,10 @@ function parseStatsModule(wikitext) {
       base: normalizeStats(baseValues),
       max: normalizeStats(maxValues),
       sourceSet: Object.keys(china).length ? 'china-over-japan' : 'japan',
+      ...(Object.keys(china).length ? { chinaFields: Object.keys(china).map(key => {
+        const tier = key.startsWith('Base') ? 'base' : 'max';
+        return tier + '.' + STAT_FIELDS[key.slice(tier.length)];
+      }) } : {}),
     });
   }
   return statsBySerial;
@@ -224,13 +229,26 @@ async function fetchCharacterIndex() {
   return characters.sort((a, b) => a.serial - b.serial);
 }
 
-async function fetchStats() {
-  const payload = await fetchJson({
-    action: 'parse',
-    page: '模块:角色属性数据',
-    prop: 'wikitext',
+async function fetchModules(characters) {
+  const chunks = new Set(characters.filter(c => c.releaseDates.china && !c.skills.length)
+    .map(c => Math.ceil(c.serial / 100)));
+  const titles = ['模块:角色属性数据', '模块:角色名称索引',
+    ...[...chunks].map(n => '模块:角色技能数据中文/' + n)];
+  const inputs = process.argv.slice(2).filter(arg => !arg.startsWith('--'));
+  const pages = inputs.length
+    ? inputs.flatMap(file => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, '')).query.pages)
+    : (await fetchJson({
+        action: 'query', prop: 'revisions', rvprop: 'ids|content', formatversion: 2, titles: titles.join('|'),
+      })).query.pages;
+  return titles.map(title => {
+    const matches = pages.filter(item => item.title === title);
+    const [page] = matches;
+    const revision = page?.revisions?.[0];
+    if (matches.length !== 1 || !page.pageid || !revision?.revid || !revision.content) {
+      throw new Error('角色模块缺失或重复：' + title);
+    }
+    return { title, pageId: page.pageid, revisionId: revision.revid, content: revision.content };
   });
-  return parseStatsModule(payload.parse.wikitext['*']);
 }
 
 async function fetchSkills() {
@@ -321,41 +339,67 @@ async function fetchImages(characters) {
   return byCharacter;
 }
 
-const characters = await fetchCharacterIndex();
-const statsBySerial = await fetchStats();
-const skillData = await fetchSkills();
-const imagesByCharacter = await fetchImages(characters);
-
-const matchedSkillOwners = new Set();
-for (const character of characters) {
-  character.stats = statsBySerial.get(character.serial) ?? null;
-  const skills = skillData.byOwner.get(character.names.zhCN)
-    ?? skillData.byOwner.get(character.pageTitle)
-    ?? [];
-  character.skills = skills.map(skill => ({
-    ...skill,
-    id: stableId(
-      'bwiki-skill',
-      `${character.id}|${skill.sequence ?? ''}|${skill.japaneseName ?? skill.name}|${skill.state ?? ''}`,
-    ),
-  }));
-  if (skills.length) {
-    matchedSkillOwners.add(character.names.zhCN);
-    matchedSkillOwners.add(character.pageTitle);
+async function fetchLegacyData(characters) {
+  const skillData = await fetchSkills();
+  const imagesByCharacter = await fetchImages(characters);
+  const matchedSkillOwners = new Set();
+  for (const character of characters) {
+    const skills = skillData.byOwner.get(character.names.zhCN)
+      ?? skillData.byOwner.get(character.pageTitle)
+      ?? [];
+    character.skills = skills.map(skill => ({
+      ...skill,
+      id: stableId(
+        'bwiki-skill',
+        `${character.id}|${skill.sequence ?? ''}|${skill.japaneseName ?? skill.name}|${skill.state ?? ''}`,
+      ),
+    }));
+    if (skills.length) {
+      matchedSkillOwners.add(character.names.zhCN);
+      matchedSkillOwners.add(character.pageTitle);
+    }
+    const images = imagesByCharacter.get(character.id) ?? {};
+    character.media = {
+      thumbnailUrl: images.zhCN?.thumbnailUrl ?? images.ja?.thumbnailUrl ?? null,
+      filePageUrl: images.zhCN?.filePageUrl ?? images.ja?.filePageUrl ?? null,
+      locale: images.zhCN ? 'zhCN' : images.ja ? 'ja' : null,
+    };
   }
-  const images = imagesByCharacter.get(character.id) ?? {};
-  character.media = {
-    thumbnailUrl: images.zhCN?.thumbnailUrl ?? images.ja?.thumbnailUrl ?? null,
-    filePageUrl: images.zhCN?.filePageUrl ?? images.ja?.filePageUrl ?? null,
-    locale: images.zhCN ? 'zhCN' : images.ja ? 'ja' : null,
+  return {
+    pageCount: skillData.pageCount,
+    failures: skillData.failures,
+    owners: [...skillData.byOwner.keys()].filter(owner => !matchedSkillOwners.has(owner)),
   };
 }
 
-const unmatchedSkillOwners = [...skillData.byOwner.keys()]
-  .filter(owner => !matchedSkillOwners.has(owner))
-  .sort((a, b) => a.localeCompare(b, 'zh-CN'));
+const file = resolve('data/sources/bwiki/characters.json');
+const cached = process.argv.includes('--modules-only') ? JSON.parse(readFileSync(file, 'utf8')) : null;
+const characters = cached?.characters ?? await fetchCharacterIndex();
+const legacy = cached ? {
+  pageCount: cached.counts.skillDataPages,
+  failures: cached.coverage.skillPageFailures,
+  owners: [...cached.coverage.unmatchedSkillOwners, ...Object.keys(cached.coverage.legacySkillOwners ?? {})],
+} : await fetchLegacyData(characters);
+for (const character of characters) {
+  if (character.skills[0]?.source.pageTitle.startsWith('模块:角色技能数据中文/')) character.skills = [];
+}
+const modules = await fetchModules(characters);
+const stats = parseStatsModule(modules[0].content);
+for (const character of characters) {
+  character.stats = stats.get(character.serial);
+  if (!character.stats) throw new Error('角色属性模块缺少序号：' + character.serial);
+}
+supplementSkills(characters, modules);
+if (characters.some(c => c.releaseDates.china && !c.skills.length)) {
+  throw new Error('国服角色技能模块不完整，停止覆盖快照');
+}
+// Reviewed against the Japanese skill modules; use the numbered Chinese data, not the legacy translations.
+const reviewed = { 尤妮: 106, 索妮雅: 155, 赛尔: 176, 猎人猫: 187, 米尔加蒂: 191, 简: 201 };
+const legacySkillOwners = Object.fromEntries(Object.entries(reviewed).filter(([owner, serial]) =>
+  legacy.owners.includes(owner) && characters.some(c => c.serial === serial && c.skills.length)));
+const unmatchedSkillOwners = legacy.owners.filter(owner => !legacySkillOwners[owner]).sort();
 
-writeJson(resolve('data/sources/bwiki/characters.json'), {
+writeJson(file, {
   schemaVersion: 2,
   generatedAt: new Date().toISOString(),
   source: {
@@ -363,6 +407,7 @@ writeJson(resolve('data/sources/bwiki/characters.json'), {
     api: 'https://wiki.biligame.com/octopathsp/api.php',
     license: DATA_LICENSE,
     server: 'China',
+    modules: modules.map(({ title, pageId, revisionId }) => ({ title, pageId, revisionId })),
   },
   counts: {
     characters: characters.length,
@@ -370,13 +415,14 @@ writeJson(resolve('data/sources/bwiki/characters.json'), {
     withStats: characters.filter(character => character.stats).length,
     withSkills: characters.filter(character => character.skills.length).length,
     withThumbnails: characters.filter(character => character.media.thumbnailUrl).length,
-    skillDataPages: skillData.pageCount,
+    skillDataPages: legacy.pageCount,
     unmatchedSkillOwners: unmatchedSkillOwners.length,
-    skillPageFailures: skillData.failures.length,
+    skillPageFailures: legacy.failures.length,
   },
   coverage: {
     unmatchedSkillOwners,
-    skillPageFailures: skillData.failures,
+    legacySkillOwners,
+    skillPageFailures: legacy.failures,
   },
   characters,
 });

@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { writeJson } from './lib/bwiki.mjs';
-import { auditAccessoryEffects } from './lib/equipment.mjs';
+import { auditAccessoryEffects, supportsSouls } from './lib/equipment.mjs';
 
 const readJson = file => JSON.parse(readFileSync(resolve(file), 'utf8'));
 const readJsonIfExists = file => existsSync(resolve(file)) ? readJson(file) : null;
@@ -105,7 +105,7 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
       }
       if (!character.media.thumbnailUrl) warnings.push(`BWiki角色缺少缩略图：${character.names.zhCN}`);
       for (const [tier, stats] of Object.entries(character.stats ?? {})) {
-        if (tier === 'sourceSet') continue;
+        if (tier === 'sourceSet' || tier === 'chinaFields') continue;
         for (const [stat, value] of Object.entries(stats ?? {})) {
           if (value != null && !finitePositive(value)) {
             errors.push(`BWiki角色属性异常：${character.names.zhCN}.${tier}.${stat}=${value}`);
@@ -114,6 +114,10 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
       }
       for (const skill of character.skills) {
         addUnique('BWiki技能', skill.id);
+        if (skill.source.pageTitle.startsWith('模块:角色技能数据中文/') && skill.relatedSequence != null
+            && !character.skills.some(parent => parent.sequence === skill.relatedSequence)) {
+          errors.push(`BWiki模块技能关联不存在：${skill.id}`);
+        }
         if (!skill.name || !skill.description) errors.push(`BWiki技能缺少名称或描述：${skill.id}`);
         if (skill.combat) {
           if (!finitePositive(skill.combat.hitCount) || !finitePositive(skill.combat.potency)) {
@@ -129,8 +133,10 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
               || (skill.boostEffect?.includes('威力') && tiers.every(values => !values.length))) {
             warnings.push(`BWiki技能BP威力未知：${character.names.zhCN}.${skill.name}`);
           }
-          if (boostHitCounts && (boostHitCounts.length !== boostPotencies.length
-              || boostHitCounts.some(value => !Number.isSafeInteger(value) || value < 1))) {
+          const validHits = (counts, values) => !counts || (counts.length === values.length
+            && counts.every(value => Number.isSafeInteger(value) && value > 0));
+          if (!validHits(boostHitCounts, boostPotencies)
+              || boostVariants.some(v => !validHits(v.hitCounts, v.potencies))) {
             errors.push(`BWiki技能BP段数异常：${skill.id}`);
           }
           if (hitsPerType && hitCount !== hitsPerType * attackTypes.length) {
@@ -171,6 +177,14 @@ if (!bwikiEquipment) {
         }
       }
       if (category === 'weapons' && item.grade == null) warnings.push(`BWiki武器缺少Grade：${item.names.zhCN}`);
+      if (category === 'weapons') {
+        const souls = item.souls;
+        if (!['supported', 'unsupported'].includes(souls?.status)
+            || (souls.status === 'supported' && (!supportsSouls(item.series, souls.slots, item.sourcePage) || !Array.isArray(souls.bonuses)))
+            || (souls.status === 'unsupported' && (souls.slots || souls.bonuses || supportsSouls(item.series, souls.reportedSlots, item.sourcePage)))) {
+          errors.push(`BWiki武器魂槽状态异常：${item.sourcePage}`);
+        }
+      }
       if (item.grade != null && (item.grade < 0 || item.grade > 10)) {
         errors.push(`BWiki装备Grade异常：${item.names.zhCN} (${item.grade})`);
       }
@@ -187,9 +201,22 @@ if (!bwikiBosses) {
     if (!boss.names.zhCN) errors.push(`BWiki Boss缺少中文名：${boss.id}`);
     if (!boss.weaknessGroups.length) warnings.push(`BWiki Boss缺少弱点：${boss.names.zhCN}`);
     if (!Object.keys(boss.shields).length) warnings.push(`BWiki Boss缺少盾数：${boss.names.zhCN}`);
-    for (const [difficulty, shield] of Object.entries(boss.shields)) {
-      if (!Number.isSafeInteger(shield) || shield <= 0) {
-        errors.push(`BWiki Boss盾数异常：${boss.names.zhCN}.${difficulty}=${shield}`);
+    for (const entity of [boss, ...boss.minions]) {
+      for (const weakness of entity.weaknessGroups.flat()) {
+        if (!equipmentTypes.weapons.has(weakness) && !['火', '冰', '雷', '风', '光', '暗'].includes(weakness)) {
+          errors.push(`BWiki弱点未规范化：${entity.names.zhCN}.${weakness}`);
+        }
+      }
+      for (const [difficulty, shield] of Object.entries(entity.shields)) {
+        if (!Number.isSafeInteger(shield) || shield <= 0) {
+          errors.push(`BWiki盾数异常：${entity.names.zhCN}.${difficulty}=${shield}`);
+        }
+      }
+      for (const [difficulty, phases] of Object.entries(entity.shieldPhases ?? {})) {
+        if ((phases[0] ?? null) !== (entity.shields[difficulty] ?? null)
+            || phases.some(value => value !== null && (!Number.isSafeInteger(value) || value <= 0))) {
+          errors.push(`BWiki阶段盾数异常：${entity.names.zhCN}.${difficulty}`);
+        }
       }
     }
   }
@@ -249,7 +276,9 @@ if (crosswalk && vixayCharacters && bwikiCharacters) {
           const left = vixayCharacter.stats[tier]?.[vixayStat];
           const right = bwikiCharacter.stats[tier]?.[bwikiStat];
           if (left != null && right != null && left !== right) {
-            differences.push({ tier, stat: vixayStat, vixay: left, bwiki: right });
+            const bwikiServer = bwikiCharacter.stats.chinaFields?.includes(tier + '.' + bwikiStat)
+              ? 'china' : 'japan';
+            differences.push({ tier, stat: vixayStat, vixay: left, bwiki: right, bwikiServer });
           }
         }
       }
@@ -295,6 +324,12 @@ if (bwikiCharacters?.schemaVersion >= 2) {
 }
 
 if (bwikiEquipment) {
+  const lucky = bwikiEquipment.weapons.find(item => item.sourcePage === '幸运魔法书3')?.souls;
+  const soulsPassed = lucky?.slots?.join(',') === '遊魂虹,遊魂金,遊魂金,星虹'
+    && lucky.bonuses?.some(text => text.includes('【付与数4】物攻+20、属攻+20'));
+  audit.push({ id: 'fortune-tome-3-souls', passed: soulsPassed, actual: lucky ?? null });
+  if (!soulsPassed) errors.push('固定魂槽和奖励抽查失败：幸运魔法书3');
+
   const weapon = bwikiEquipment.weapons.find(item => item.names.zhCN === '炼狱之书4');
   const passed = weapon?.grade === 4.7 && weapon?.stats.elementalAttack === 515 && weapon?.type === '本';
   audit.push({ id: 'inferno-tome-4', passed, actual: weapon ?? null });
@@ -318,6 +353,11 @@ if (bwikiEquipment) {
 }
 
 if (bwikiBosses) {
+  const phases = bwikiBosses.bosses.find(item => item.bossId === 'B062SD')?.shieldPhases;
+  const phasesPassed = phases?.RANK3?.join(',') === '15,18,21,24' && phases?.EX3?.join(',') === '33,36,39,42';
+  audit.push({ id: 'adversary-shield-phases', passed: phasesPassed, actual: phases ?? null });
+  if (!phasesPassed) errors.push('固定宿敌阶段盾数抽查失败：B062SD');
+
   const boss = bwikiBosses.bosses.find(item => item.bossId === 'B037SD');
   const expectedShields = { RANK1: 15, RANK2: 17, RANK3: 19, EX1: 30, EX2: 32, EX3: 34 };
   const passed = boss?.names.zhCN === '【宿敌】侠公子亚久斯特'
@@ -340,13 +380,19 @@ const report = {
     bwikiCharacters: bwikiCharacters?.characters.length ?? null,
     bwikiCharactersWithStats: bwikiCharacters?.characters.filter(character => character.stats).length ?? null,
     bwikiCharactersWithSkills: bwikiCharacters?.characters.filter(character => character.skills?.length).length ?? null,
+    bwikiSkills: bwikiCharacters?.characters.reduce((sum, c) => sum + c.skills.length, 0) ?? null,
+    bwikiCharactersWithBaseStats: bwikiCharacters?.characters.filter(c => c.stats?.base.hp != null).length ?? null,
     characterMatches: crosswalk?.matches.length ?? null,
     characterAmbiguous: crosswalk?.ambiguous.length ?? null,
     bwikiWeapons: bwikiEquipment?.weapons.length ?? null,
+    bwikiWeaponsWithSouls: bwikiEquipment?.weapons.filter(item => item.souls?.status === 'supported').length ?? null,
     bwikiArmor: bwikiEquipment?.armor.length ?? null,
     bwikiAccessories: bwikiEquipment?.accessories.length ?? null,
     bwikiBosses: bwikiBosses?.bosses.length ?? null,
     crossSourceStatDifferences: statDifferences.length,
+    statDifferencesByServer: Object.fromEntries(['china', 'japan'].map(server => [
+      server, statDifferences.flatMap(item => item.differences).filter(diff => diff.bwikiServer === server).length,
+    ])),
     auditsPassed: audit.filter(item => item.passed).length,
     auditsTotal: audit.length,
     errors: errors.length,

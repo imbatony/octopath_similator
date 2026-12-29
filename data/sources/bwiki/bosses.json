@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T17:50:46.373Z",
+  "generatedAt": "2026-12-29T06:09:37.050Z",
   "source": {
     "name": "歧路旅人：大陆的霸者 BWIKI",
     "url": "https://wiki.biligame.com/octopathsp/",
@@ -1668,7 +1668,11 @@
       "chapter": "奥鲁斯特拉大陆篇1节 穷极权力之人",
       "subchapter": "3章",
       "level": null,
-      "shields": {},
+      "shields": {
+        "PHASE1": 9,
+        "PHASE2": 10
+      },
+      "shieldNote": "9/10/??",
       "weaknessGroups": [
         [
           "短剑",
@@ -3254,7 +3258,10 @@
       "chapter": "奥鲁斯特拉大陆篇2节 穷极一切之人",
       "subchapter": "5章",
       "level": 50,
-      "shields": {},
+      "shields": {
+        "PHASE1": 10,
+        "PHASE2": 12
+      },
       "weaknessGroups": [
         [
           "剑",
@@ -3381,7 +3388,10 @@
       "chapter": "奥鲁斯特拉大陆篇2节 穷极一切之人",
       "subchapter": "5章",
       "level": 48,
-      "shields": {},
+      "shields": {
+        "PHASE1": 12,
+        "PHASE2": 17
+      },
       "weaknessGroups": [
         [
           "剑",
@@ -3455,6 +3465,24 @@
         "RANK3": 16,
         "EX1": 26
       },
+      "shieldPhases": {
+        "RANK1": [
+          12,
+          17
+        ],
+        "RANK2": [
+          14,
+          19
+        ],
+        "RANK3": [
+          16,
+          21
+        ],
+        "EX1": [
+          26,
+          31
+        ]
+      },
       "weaknessGroups": [
         [
           "剑",
@@ -3485,7 +3513,11 @@
       "chapter": "奥鲁斯特拉大陆篇2节 穷极一切之人",
       "subchapter": "7章",
       "level": 58,
-      "shields": {},
+      "shields": {
+        "PHASE1": 10,
+        "PHASE2": 14,
+        "PHASE3": 16
+      },
       "weaknessGroups": [
         [
           "短剑",
@@ -3577,6 +3609,28 @@
         "RANK3": 14,
         "EX1": 27
       },
+      "shieldPhases": {
+        "RANK1": [
+          10,
+          14,
+          16
+        ],
+        "RANK2": [
+          12,
+          16,
+          18
+        ],
+        "RANK3": [
+          14,
+          18,
+          20
+        ],
+        "EX1": [
+          27,
+          31,
+          33
+        ]
+      },
       "weaknessGroups": [
         [
           "短剑",
@@ -3621,7 +3675,10 @@
       "chapter": "奥鲁斯特拉大陆篇2节 穷极一切之人",
       "subchapter": "8章",
       "level": 65,
-      "shields": {},
+      "shields": {
+        "PHASE1": 12,
+        "PHASE2": 14
+      },
       "weaknessGroups": [
         [
           "剑",
@@ -3730,6 +3787,28 @@
         "RANK3": 16,
         "EX1": 16,
         "EX2": 18
+      },
+      "shieldPhases": {
+        "RANK1": [
+          12,
+          14
+        ],
+        "RANK2": [
+          14,
+          16
+        ],
+        "RANK3": [
+          16,
+          18
+        ],
+        "EX1": [
+          16,
+          18
+        ],
+        "EX2": [
+          18,
+          20
+        ]
       },
       "weaknessGroups": [
         [
@@ -3874,7 +3953,10 @@
       "chapter": "奥鲁斯特拉大陆篇2节 穷极一切之人",
       "subchapter": "8章",
       "level": 65,
-      "shields": {},
+      "shields": {
+        "PHASE1": 10,
+        "PHASE2": 13
+      },
       "weaknessGroups": [
         [
           "枪",
@@ -4224,7 +4306,13 @@
       "chapter": "奥鲁斯特拉大陆篇2节 穷极一切之人",
       "subchapter": "8章",
       "level": 65,
-      "shields": {},
+      "shields": {
+        "PHASE1": 15,
+        "PHASE2": 18,
+        "PHASE3": 21,
+        "PHASE4": 24
+      },
+      "shieldNote": "15→18→21→24……",
       "weaknessGroups": [
         [
           "剑",
@@ -4345,7 +4433,38 @@
       "subchapter": "8章",
       "level": null,
       "shields": {
-        "RANK3": 28
+        "RANK1": 12,
+        "RANK2": 12,
+        "RANK3": 12,
+        "EX1": 28,
+        "EX2": 28,
+        "EX3": 28
+      },
+      "shieldPhases": {
+        "RANK1": [
+          12,
+          15
+        ],
+        "RANK2": [
+          12,
+          15
+        ],
+        "RANK3": [
+          12,
+          15
+        ],
+        "EX1": [
+          28,
+          31
+        ],
+        "EX2": [
+          28,
+          31
+        ],
+        "EX3": [
+          28,
+          31
+        ]
       },
       "weaknessGroups": [
         [
@@ -4394,6 +4513,8 @@
           },
           "level": null,
           "shields": {
+            "RANK1": 10,
+            "RANK2": 10,
             "RANK3": 10,
             "EX1": 14
           },
@@ -4416,6 +4537,8 @@
           },
           "level": null,
           "shields": {
+            "RANK1": 10,
+            "RANK2": 10,
             "RANK3": 10,
             "EX1": 14
           },
@@ -4438,6 +4561,8 @@
           },
           "level": null,
           "shields": {
+            "RANK1": 10,
+            "RANK2": 10,
             "RANK3": 10,
             "EX1": 14
           },
@@ -4473,7 +4598,12 @@
       "subchapter": "8章",
       "level": null,
       "shields": {
-        "RANK3": 30
+        "RANK1": 20,
+        "RANK2": 20,
+        "RANK3": 20,
+        "EX1": 30,
+        "EX2": 30,
+        "EX3": 30
       },
       "weaknessGroups": [
         [
@@ -4534,8 +4664,52 @@
       "subchapter": "8章",
       "level": null,
       "shields": {
-        "RANK3": 33
+        "RANK1": 15,
+        "RANK2": 15,
+        "RANK3": 15,
+        "EX1": 33,
+        "EX2": 33,
+        "EX3": 33
       },
+      "shieldPhases": {
+        "RANK1": [
+          15,
+          18,
+          21,
+          24
+        ],
+        "RANK2": [
+          15,
+          18,
+          21,
+          24
+        ],
+        "RANK3": [
+          15,
+          18,
+          21,
+          24
+        ],
+        "EX1": [
+          33,
+          36,
+          39,
+          42
+        ],
+        "EX2": [
+          33,
+          36,
+          39,
+          42
+        ],
+        "EX3": [
+          33,
+          36,
+          39,
+          42
+        ]
+      },
+      "shieldNote": "Rank1~3：15→18→21→24……\nEX1~3：33→36→39→42……",
       "weaknessGroups": [
         [
           "剑",
@@ -5767,7 +5941,12 @@
       "chapter": "奥鲁斯特拉大陆篇2节 授予财富之人",
       "subchapter": "3章",
       "level": 72,
-      "shields": {},
+      "shields": {
+        "PHASE1": 28,
+        "PHASE2": 25,
+        "PHASE3": 22,
+        "PHASE4": 19
+      },
       "weaknessGroups": [
         [
           "短剑",
@@ -5985,7 +6164,11 @@
       "chapter": "奥鲁斯特拉大陆篇2节 授予财富之人",
       "subchapter": "3章",
       "level": 73,
-      "shields": {},
+      "shields": {
+        "PHASE1": 30,
+        "PHASE2": 27,
+        "PHASE3": 24
+      },
       "weaknessGroups": [
         [
           "短剑",
@@ -6119,6 +6302,32 @@
         "RANK3": 32,
         "EX1": 36
       },
+      "shieldPhases": {
+        "RANK1": [
+          28,
+          25,
+          22,
+          19
+        ],
+        "RANK2": [
+          30,
+          27,
+          24,
+          21
+        ],
+        "RANK3": [
+          32,
+          29,
+          26,
+          23
+        ],
+        "EX1": [
+          36,
+          33,
+          30,
+          27
+        ]
+      },
       "weaknessGroups": [
         [
           "短剑",
@@ -6216,6 +6425,28 @@
         "RANK2": 32,
         "RANK3": 34,
         "EX1": 34
+      },
+      "shieldPhases": {
+        "RANK1": [
+          30,
+          27,
+          24
+        ],
+        "RANK2": [
+          32,
+          29,
+          27
+        ],
+        "RANK3": [
+          34,
+          31,
+          28
+        ],
+        "EX1": [
+          34,
+          31,
+          28
+        ]
       },
       "weaknessGroups": [
         [
@@ -6610,7 +6841,7 @@
       },
       "weaknessGroups": [
         [
-          "槍",
+          "枪",
           "斧",
           "杖",
           "雷"
@@ -6683,7 +6914,7 @@
               "弓",
               "杖",
               "火",
-              "氷"
+              "冰"
             ]
           ],
           "weaknessNote": null,
@@ -6743,7 +6974,7 @@
             [
               "弓",
               "本",
-              "風",
+              "风",
               "光"
             ]
           ],
@@ -6761,10 +6992,10 @@
           },
           "weaknessGroups": [
             [
-              "槍",
+              "枪",
               "扇",
-              "氷",
-              "風"
+              "冰",
+              "风"
             ]
           ],
           "weaknessNote": null,
@@ -7549,7 +7780,10 @@
       "chapter": "奥鲁斯特拉大陆篇3节 授予名声之人",
       "subchapter": "1章",
       "level": 65,
-      "shields": {},
+      "shields": {
+        "PHASE1": 24,
+        "PHASE2": 34
+      },
       "weaknessGroups": [
         [
           "剑",
@@ -8081,7 +8315,12 @@
       "chapter": "奥鲁斯特拉大陆篇4节 授予一切之人",
       "subchapter": "3章",
       "level": 86,
-      "shields": {},
+      "shields": {
+        "PHASE1": 28,
+        "PHASE2": 99,
+        "PHASE3": 40,
+        "PHASE4": 20
+      },
       "weaknessGroups": [
         [
           "枪",
@@ -8278,6 +8517,20 @@
         "RANK3": 28,
         "EX1": 36
       },
+      "shieldPhases": {
+        "RANK3": [
+          28,
+          99,
+          40,
+          20
+        ],
+        "EX1": [
+          36,
+          99,
+          48,
+          28
+        ]
+      },
       "weaknessGroups": [
         [
           "枪",
@@ -8329,7 +8582,12 @@
       "chapter": "奥鲁斯特拉大陆篇4节 授予一切之人",
       "subchapter": "4章",
       "level": 88,
-      "shields": {},
+      "shields": {
+        "PHASE1": 30,
+        "PHASE2": 27,
+        "PHASE3": 24,
+        "PHASE4": 21
+      },
       "weaknessGroups": [
         [
           "剑",
@@ -8482,6 +8740,32 @@
         "RANK2": 32,
         "RANK3": 34,
         "EX1": 37
+      },
+      "shieldPhases": {
+        "RANK1": [
+          30,
+          27,
+          24,
+          21
+        ],
+        "RANK2": [
+          32,
+          29,
+          26,
+          23
+        ],
+        "RANK3": [
+          34,
+          31,
+          28,
+          25
+        ],
+        "EX1": [
+          37,
+          34,
+          31,
+          28
+        ]
       },
       "weaknessGroups": [
         [
@@ -8957,7 +9241,10 @@
             "ja": "黒の巫女シグナ/速度"
           },
           "level": null,
-          "shields": {},
+          "shields": {
+            "PHASE1": 28,
+            "PHASE2": 9
+          },
           "weaknessGroups": [
             [
               "斧",
@@ -9052,6 +9339,16 @@
             "RANK3": 28,
             "EX1": 30
           },
+          "shieldPhases": {
+            "RANK3": [
+              28,
+              9
+            ],
+            "EX1": [
+              30,
+              11
+            ]
+          },
           "weaknessGroups": [
             [
               "斧",
@@ -9083,7 +9380,11 @@
       "chapter": "奥鲁斯特拉大陆篇4节 授予一切之人",
       "subchapter": "7章",
       "level": 98,
-      "shields": {},
+      "shields": {
+        "PHASE1": 22,
+        "PHASE2": 25,
+        "PHASE3": 28
+      },
       "weaknessGroups": [
         [
           "枪",
@@ -9231,10 +9532,10 @@
       },
       "weaknessGroups": [
         [
-          "短",
+          "短剑",
           "斧",
           "扇",
-          "風"
+          "风"
         ]
       ],
       "weaknessNote": null,
@@ -9251,7 +9552,7 @@
           },
           "weaknessGroups": [
             [
-              "短",
+              "短剑",
               "斧",
               "扇",
               "雷"
@@ -9271,7 +9572,7 @@
           },
           "weaknessGroups": [
             [
-              "短",
+              "短剑",
               "斧",
               "扇",
               "火"
@@ -9291,10 +9592,10 @@
           },
           "weaknessGroups": [
             [
-              "短",
+              "短剑",
               "斧",
               "扇",
-              "氷"
+              "冰"
             ]
           ],
           "weaknessNote": null,
@@ -9955,7 +10256,11 @@
       "chapter": "奥鲁斯特拉大陆篇4节 授予一切之人",
       "subchapter": "3章",
       "level": 85,
-      "shields": {},
+      "shields": {
+        "PHASE1": 33,
+        "PHASE2": 99,
+        "PHASE3": 9
+      },
       "weaknessGroups": [
         [
           "枪",
@@ -10038,6 +10343,18 @@
       "shields": {
         "RANK3": 33,
         "EX1": 33
+      },
+      "shieldPhases": {
+        "RANK3": [
+          33,
+          99,
+          9
+        ],
+        "EX1": [
+          33,
+          99,
+          9
+        ]
       },
       "weaknessGroups": [
         [

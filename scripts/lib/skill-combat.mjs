@@ -1,6 +1,8 @@
 const ATTACK_TYPE_ALIASES = new Map([
   ['剣', '剑'],
+  ['剑', '剑'],
   ['槍', '枪'],
+  ['枪', '枪'],
   ['短', '短剑'],
   ['短剑', '短剑'],
   ['短剣', '短剑'],
@@ -9,6 +11,7 @@ const ATTACK_TYPE_ALIASES = new Map([
   ['杖', '杖'],
   ['本', '本'],
   ['書', '本'],
+  ['书', '本'],
   ['扇', '扇'],
   ['火', '火'],
   ['氷', '冰'],
@@ -24,6 +27,18 @@ const ATTACK_TYPE_ALIASES = new Map([
 function parseBoost(text) {
   const result = { boostPotencies: [] };
   if (!text?.includes('威力')) return result;
+  if (text.startsWith('【灯火LV')) {
+    result.boostVariants = [];
+    for (const [, label, body] of text.matchAll(/(【灯火LV\d+】)([\s\S]*?)(?=【灯火LV\d+】|$)/g)) {
+      const power = body.match(/威力\s*[\d?？]+(?:\/[\d?？]+)+/);
+      if (!power) continue;
+      const parsed = parseBoost(body.slice(power.index));
+      const variant = { label, potencies: parsed.boostPotencies };
+      if (parsed.boostHitCounts) variant.hitCounts = parsed.boostHitCounts;
+      result.boostVariants.push(variant);
+    }
+    return result;
+  }
 
   // Preserve the source label: an upgrade, a follow-up and a stance are not BP levels.
   const variants = [];
@@ -53,7 +68,9 @@ export function parseCombat(description, boostEffect, traits) {
     .map(trait => ATTACK_TYPE_ALIASES.get(trait))
     .filter(Boolean);
   const explicitHits = description.match(/(\d+)\s*次/)?.[1];
-  const eachHits = description.match(/各\s*(\d+)\s*次/)?.[1];
+  const eachHits = description.match(/攻击(?:[（(]威力\s*\d+[）)])?\s*各\s*(\d+)\s*次/)?.[1];
+  if (/\d+～\d+次|仅发动各1次/.test(description)) return null;
+  if (eachHits && (!attackTypes.length || /\d+次[^\n]*攻击.*\n并施以.*攻击各/.test(description))) return null;
   const hitsPerType = eachHits ? Number(eachHits) : null;
   const hitCount = hitsPerType && attackTypes.length
     ? hitsPerType * attackTypes.length
