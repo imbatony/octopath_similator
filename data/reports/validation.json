@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:54:18.800Z",
+  "generatedAt": "2026-12-29T02:40:06.077Z",
   "summary": {
     "vixayCharacters": 244,
     "vixaySkills": 3743,
@@ -11,13 +11,13 @@
     "characterAmbiguous": 0,
     "bwikiWeapons": 1612,
     "bwikiArmor": 403,
-    "bwikiAccessories": 859,
+    "bwikiAccessories": 917,
     "bwikiBosses": 124,
     "crossSourceStatDifferences": 43,
-    "auditsPassed": 8,
-    "auditsTotal": 8,
+    "auditsPassed": 10,
+    "auditsTotal": 10,
     "errors": 0,
-    "warnings": 125
+    "warnings": 128
   },
   "errors": [],
   "warnings": [
@@ -36,6 +36,9 @@
     "BWiki技能拥有者未匹配角色：赛尔",
     "BWiki技能拥有者未匹配角色：索妮雅",
     "BWiki技能拥有者未匹配角色：尤妮",
+    "BWiki技能BP威力未知：莱欧尼尔.（改）三连铠甲破坏",
+    "BWiki技能BP威力未知：莱欧尼尔.（改）三连冰煞",
+    "BWiki技能BP威力未知：多萝德娅.（改）不安定的火焰",
     "BWiki国服已实装角色缺少技能：悠妮",
     "BWiki国服已实装角色缺少技能：索尼娅",
     "BWiki国服已实装角色缺少技能：塞尔",
@@ -1243,6 +1246,22 @@
           "server": "japan",
           "critical": 10
         }
+      ]
+    },
+    {
+      "id": "critical-necklace",
+      "name": "暴伤项链",
+      "passed": true,
+      "actual": [
+        "对自身赋予暴击时\n伤害提升15%的效果\n支援能力和装备性能带来的效果上限：30％"
+      ]
+    },
+    {
+      "id": "ice-rune-2",
+      "name": "冰之符文2",
+      "passed": true,
+      "actual": [
+        "赋予冰属性伤害提升10%的效果\n支援能力和装备性能带来的效果上限：30%"
       ]
     },
     {

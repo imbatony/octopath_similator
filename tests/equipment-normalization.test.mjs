@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { mergeEquipmentAliases } from '../scripts/lib/equipment.mjs';
+import { auditAccessoryEffects, equipmentEffects, mergeEquipmentAliases } from '../scripts/lib/equipment.mjs';
 
 function accessory(sourcePage, zhCN, ja, critical) {
   return {
@@ -39,6 +39,42 @@ test('merges identical Chinese and Japanese equipment pages as a shared variant'
   assert.equal(actual.length, 1);
   assert.equal(actual[0].server, 'both');
   assert.deepEqual(actual[0].aliases.map(alias => alias.sourcePage), ['テストベルト']);
+});
+
+test('reads equipment traits as text without dropping limits or inventing effects', () => {
+  assert.deepEqual(equipmentEffects({
+    装备特性: [' 暴击伤害提升15%<br/>上限：30％ ', '<br>', '速度提升<battle_hide>道具背景故事'],
+  }), ['暴击伤害提升15%\n上限：30％', '速度提升']);
+  assert.deepEqual(equipmentEffects({}), []);
+});
+
+test('audits damage bonuses and caps independently of other populated accessories', () => {
+  const necklace = {
+    sourcePage: '暴伤项链',
+    effects: equipmentEffects({ 装备特性: ['对自身赋予暴击时<br/>伤害提升15%的效果<br/>支援能力和装备性能带来的效果上限：30％'] }),
+  };
+  const rune = {
+    sourcePage: '冰之符文2',
+    effects: equipmentEffects({ 装备特性: ['赋予冰属性伤害提升10%的效果<br/>支援能力和装备性能带来的效果上限：30%'] }),
+  };
+  const failures = () => auditAccessoryEffects([necklace, rune]).filter(check => !check.passed).map(check => check.name);
+  assert.deepEqual(failures(), []);
+  necklace.effects = [];
+  assert.deepEqual(failures(), ['暴伤项链']);
+  rune.effects = ['冰属性伤害提升10%'];
+  assert.deepEqual(failures(), ['暴伤项链', '冰之符文2']);
+});
+
+test('does not merge equal stats when equipment traits differ', () => {
+  const china = accessory('测试腰带', '测试腰带', 'テストベルト', 10);
+  const japan = accessory('テストベルト', '测试腰带', 'テストベルト', 10);
+  china.effects = equipmentEffects({ 装备特性: ['冰伤提升10%'] });
+  japan.effects = equipmentEffects({ 装备特性: ['冰伤提升15%'] });
+  const variants = mergeEquipmentAliases([china, japan]);
+  assert.deepEqual(variants.map(item => [item.server, item.effects]), [
+    ['china', ['冰伤提升10%']],
+    ['japan', ['冰伤提升15%']],
+  ]);
 });
 
 test('keeps same-name Chinese and Japanese stat variants separate', () => {

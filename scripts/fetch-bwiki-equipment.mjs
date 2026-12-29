@@ -9,7 +9,7 @@ import {
   values,
   writeJson,
 } from './lib/bwiki.mjs';
-import { mergeEquipmentAliases } from './lib/equipment.mjs';
+import { EFFECT_PROPERTY, auditAccessoryEffects, equipmentEffects, mergeEquipmentAliases } from './lib/equipment.mjs';
 
 const CATEGORIES = [
   { source: '武器', output: 'weapons' },
@@ -32,7 +32,7 @@ const PROPERTIES = [
   '装备速度',
   '装备HP',
   '装备SP',
-  '装备效果',
+  EFFECT_PROPERTY,
   '装备系列',
   '装备入手方法',
 ];
@@ -68,7 +68,7 @@ function normalizeRecord(result, category) {
       hp: numberOrNull(firstValue(printouts, '装备HP')),
       sp: numberOrNull(firstValue(printouts, '装备SP')),
     },
-    effects: values(printouts, '装备效果'),
+    effects: equipmentEffects(printouts),
     series: firstValue(printouts, '装备系列'),
     acquisition: values(printouts, '装备入手方法'),
   };
@@ -89,7 +89,7 @@ async function fetchCategory(category) {
     records.push(...results.map(result => normalizeRecord(result, category)));
     if (Number.isInteger(payload['query-continue-offset'])) {
       offset = payload['query-continue-offset'];
-      await sleep(250);
+      await sleep(4000);
     } else {
       break;
     }
@@ -101,9 +101,15 @@ const outputGroups = {};
 const sourceCounts = {};
 for (const category of CATEGORIES) {
   const records = await fetchCategory(category.source);
+  if (!records.length) throw new Error(`BWiki${category.source}为空，停止覆盖装备快照`);
   outputGroups[category.output] = mergeEquipmentAliases(records);
   sourceCounts[category.output] = records.length;
   console.log(`${category.source}: ${records.length}个源页面 -> ${outputGroups[category.output].length}条记录`);
+  if (category !== CATEGORIES.at(-1)) await sleep(4000);
+}
+
+for (const check of auditAccessoryEffects(outputGroups.accessories)) {
+  if (!check.passed) throw new Error(`首饰特性抽查失败：${check.name}，停止覆盖装备快照`);
 }
 
 writeJson(resolve('data/sources/bwiki/equipment.json'), {
