@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { writeJson } from './lib/bwiki.mjs';
+import { auditAccessoryEffects } from './lib/equipment.mjs';
 
 const readJson = file => JSON.parse(readFileSync(resolve(file), 'utf8'));
 const readJsonIfExists = file => existsSync(resolve(file)) ? readJson(file) : null;
@@ -118,8 +119,25 @@ if (!bwikiCharacters || bwikiCharacters.schemaVersion < 2) {
           if (!finitePositive(skill.combat.hitCount) || !finitePositive(skill.combat.potency)) {
             errors.push(`BWiki技能伤害结构异常：${skill.id}`);
           }
-          if (skill.combat.boostPotencies.some(value => !finitePositive(value))) {
+          const { boostPotencies, boostVariants = [], boostHitCounts, hitsPerType, attackTypes, hitCount } = skill.combat;
+          const tiers = [boostPotencies, ...boostVariants.map(variant => variant.potencies)];
+          if (tiers.some(values => ![0, 3, 4].includes(values.length)
+            || values.some(value => value !== null && !finitePositive(value)))) {
             errors.push(`BWiki技能BP威力异常：${skill.id}`);
+          }
+          if (tiers.some(values => values.includes(null))
+              || (skill.boostEffect?.includes('威力') && tiers.every(values => !values.length))) {
+            warnings.push(`BWiki技能BP威力未知：${character.names.zhCN}.${skill.name}`);
+          }
+          if (boostHitCounts && (boostHitCounts.length !== boostPotencies.length
+              || boostHitCounts.some(value => !Number.isSafeInteger(value) || value < 1))) {
+            errors.push(`BWiki技能BP段数异常：${skill.id}`);
+          }
+          if (hitsPerType && hitCount !== hitsPerType * attackTypes.length) {
+            errors.push(`BWiki技能各类型段数异常：${skill.id}`);
+          }
+          if (skill.traits.includes('短') && !attackTypes.includes('短剑')) {
+            errors.push(`BWiki技能缺少短剑类型：${skill.id}`);
           }
         } else if (/[（(]\s*威力\s*\d+/.test(skill.description)) {
           warnings.push(`BWiki技能含威力但未结构化：${character.names.zhCN}.${skill.name}`);
@@ -292,6 +310,11 @@ if (bwikiEquipment) {
   ]);
   audit.push({ id: 'critical-speed-belt-1-variants', passed: beltVariantsPassed, actual: beltVariants });
   if (!beltVariantsPassed) errors.push('固定装备变体抽查失败：必敏腰带1');
+
+  for (const check of auditAccessoryEffects(bwikiEquipment.accessories)) {
+    audit.push(check);
+    if (!check.passed) errors.push(`固定首饰特性抽查失败：${check.name}`);
+  }
 }
 
 if (bwikiBosses) {

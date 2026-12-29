@@ -2661,7 +2661,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -2697,7 +2699,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -2796,7 +2800,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -2909,7 +2915,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -2950,7 +2958,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -2986,7 +2996,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 4,
             "hitsPerType": null,
@@ -3166,7 +3178,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5088,7 +5102,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -5148,7 +5164,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5223,7 +5241,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5268,7 +5288,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5276,11 +5298,17 @@
             "boostPotencies": [
               135,
               175,
-              200,
-              2,
-              170,
-              200,
-              245
+              200
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  170,
+                  200,
+                  245
+                ]
+              }
             ]
           },
           "source": {
@@ -5327,11 +5355,17 @@
             "boostPotencies": [
               90,
               105,
-              125,
-              2,
-              105,
-              120,
-              140
+              125
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  105,
+                  120,
+                  140
+                ]
+              }
             ]
           },
           "source": {
@@ -5359,7 +5393,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -5539,7 +5575,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5623,7 +5661,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5793,7 +5833,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5801,11 +5843,17 @@
             "boostPotencies": [
               190,
               230,
-              320,
-              2,
-              250,
-              290,
-              350
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  250,
+                  290,
+                  350
+                ]
+              }
             ]
           },
           "source": {
@@ -5843,7 +5891,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -5851,11 +5901,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -6043,7 +6099,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -6127,7 +6185,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -6226,7 +6286,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -6262,7 +6324,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -6307,7 +6371,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -6315,11 +6381,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -6356,7 +6428,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -6364,11 +6438,17 @@
             "boostPotencies": [
               85,
               105,
-              135,
-              2,
-              100,
-              120,
-              165
+              135
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  100,
+                  120,
+                  165
+                ]
+              }
             ]
           },
           "source": {
@@ -6396,7 +6476,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 4,
             "hitsPerType": null,
@@ -6576,7 +6658,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -6609,7 +6693,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 4,
             "hitsPerType": null,
@@ -6886,11 +6972,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -7415,11 +7507,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -7986,11 +8084,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -8539,11 +8643,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -9584,11 +9694,17 @@
             "boostPotencies": [
               140,
               180,
-              210,
-              2,
-              170,
-              200,
-              245
+              210
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  170,
+                  200,
+                  245
+                ]
+              }
             ]
           },
           "source": {
@@ -9635,11 +9751,17 @@
             "boostPotencies": [
               70,
               85,
-              110,
-              2,
-              90,
-              105,
-              125
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -10166,11 +10288,17 @@
             "boostPotencies": [
               130,
               150,
-              190,
-              2,
-              2145,
-              170,
-              215
+              190
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  2145,
+                  170,
+                  215
+                ]
+              }
             ]
           },
           "source": {
@@ -10731,11 +10859,17 @@
             "boostPotencies": [
               85,
               105,
-              135,
-              2,
-              100,
-              120,
-              165
+              135
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  100,
+                  120,
+                  165
+                ]
+              }
             ]
           },
           "source": {
@@ -11342,11 +11476,17 @@
             "boostPotencies": [
               190,
               230,
-              320,
-              2,
-              250,
-              290,
-              350
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  250,
+                  290,
+                  350
+                ]
+              }
             ]
           },
           "source": {
@@ -11393,11 +11533,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -12009,11 +12155,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -12613,11 +12765,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -13181,11 +13339,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -13232,11 +13396,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -13729,11 +13899,17 @@
             "boostPotencies": [
               70,
               85,
-              110,
-              2,
-              90,
-              105,
-              125
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -13780,11 +13956,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -14386,11 +14568,17 @@
             "boostPotencies": [
               60,
               75,
-              90,
-              2,
-              70,
-              85,
-              110
+              90
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  70,
+                  85,
+                  110
+                ]
+              }
             ]
           },
           "source": {
@@ -14437,11 +14625,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -14945,11 +15139,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -15538,11 +15738,17 @@
             "boostPotencies": [
               190,
               230,
-              320,
-              2,
-              250,
-              290,
-              350
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  250,
+                  290,
+                  350
+                ]
+              }
             ]
           },
           "source": {
@@ -15946,7 +16152,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -16020,7 +16228,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -16080,7 +16290,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -16135,11 +16347,17 @@
             "boostPotencies": [
               190,
               230,
-              320,
-              2,
-              250,
-              290,
-              350
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  250,
+                  290,
+                  350
+                ]
+              }
             ]
           },
           "source": {
@@ -16186,11 +16404,17 @@
             "boostPotencies": [
               70,
               85,
-              110,
-              2,
-              90,
-              105,
-              125
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -16825,11 +17049,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -17323,11 +17553,17 @@
             "boostPotencies": [
               70,
               85,
-              110,
-              2,
-              90,
-              105,
-              125
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -17374,11 +17610,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -17937,14 +18179,25 @@
             "boostPotencies": [
               190,
               230,
-              320,
-              200,
-              240,
-              330,
-              2,
-              250,
-              290,
-              350
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  200,
+                  240,
+                  330
+                ]
+              },
+              {
+                "label": "强化2后",
+                "potencies": [
+                  250,
+                  290,
+                  350
+                ]
+              }
             ]
           },
           "source": {
@@ -18434,11 +18687,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -19052,11 +19311,17 @@
             "boostPotencies": [
               75,
               90,
-              115,
-              2,
-              90,
-              105,
-              125
+              115
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -20043,11 +20308,17 @@
             "boostPotencies": [
               130,
               150,
-              190,
-              2,
-              2145,
-              170,
-              215
+              190
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  2145,
+                  170,
+                  215
+                ]
+              }
             ]
           },
           "source": {
@@ -20558,11 +20829,17 @@
             "boostPotencies": [
               70,
               85,
-              110,
-              2,
-              90,
-              105,
-              125
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -21059,11 +21336,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -21573,11 +21856,17 @@
             "boostPotencies": [
               200,
               240,
-              280,
-              2,
-              230,
-              270,
-              320
+              280
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  230,
+                  270,
+                  320
+                ]
+              }
             ]
           },
           "source": {
@@ -22079,11 +22368,17 @@
             "boostPotencies": [
               200,
               240,
-              280,
-              2,
-              230,
-              270,
-              320
+              280
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  230,
+                  270,
+                  320
+                ]
+              }
             ]
           },
           "source": {
@@ -22572,11 +22867,17 @@
             "boostPotencies": [
               130,
               150,
-              190,
-              2,
-              2145,
-              170,
-              215
+              190
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  2145,
+                  170,
+                  215
+                ]
+              }
             ]
           },
           "source": {
@@ -23014,11 +23315,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -23496,11 +23803,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -23929,11 +24242,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -24376,11 +24695,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -24922,11 +25247,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -25516,11 +25847,17 @@
             "boostPotencies": [
               260,
               280,
-              320,
-              2,
-              270,
-              320,
-              370
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  270,
+                  320,
+                  370
+                ]
+              }
             ]
           },
           "source": {
@@ -26074,11 +26411,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -26116,7 +26459,9 @@
             "boostPotencies": [
               75,
               65,
-              80,
+              80
+            ],
+            "boostHitCounts": [
               3,
               4,
               5
@@ -26634,11 +26979,17 @@
             "boostPotencies": [
               65,
               80,
-              100,
-              2,
-              85,
-              100,
-              110
+              100
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  85,
+                  100,
+                  110
+                ]
+              }
             ]
           },
           "source": {
@@ -27081,11 +27432,17 @@
             "boostPotencies": [
               180,
               220,
-              270,
-              2,
-              240,
-              280,
-              320
+              270
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  240,
+                  280,
+                  320
+                ]
+              }
             ]
           },
           "source": {
@@ -27502,11 +27859,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -27990,11 +28353,17 @@
             "boostPotencies": [
               80,
               100,
-              120,
-              2,
-              95,
-              115,
-              150
+              120
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  95,
+                  115,
+                  150
+                ]
+              }
             ]
           },
           "source": {
@@ -28411,11 +28780,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -28822,11 +29197,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -29313,11 +29694,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -30138,7 +30525,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -30174,7 +30563,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -30272,7 +30663,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -30317,7 +30710,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -30325,11 +30720,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -30357,7 +30758,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -30615,7 +31018,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -30770,7 +31175,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": null,
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": null,
             "hitCount": 1,
             "hitsPerType": null,
@@ -30778,11 +31185,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -31018,7 +31431,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -31051,7 +31466,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -31139,7 +31556,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -31294,7 +31713,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -31302,11 +31723,17 @@
             "boostPotencies": [
               260,
               280,
-              320,
-              2,
-              270,
-              320,
-              370
+              320
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  270,
+                  320,
+                  370
+                ]
+              }
             ]
           },
           "source": {
@@ -31334,7 +31761,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -31467,7 +31896,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -31718,11 +32149,17 @@
             "boostPotencies": [
               95,
               115,
-              150,
-              2,
-              125,
-              145,
-              170
+              150
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  125,
+                  145,
+                  170
+                ]
+              }
             ]
           },
           "source": {
@@ -32709,11 +33146,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -33106,11 +33549,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -33608,11 +34057,17 @@
             "boostPotencies": [
               165,
               195,
-              230,
-              2,
-              195,
-              235,
-              270
+              230
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  195,
+                  235,
+                  270
+                ]
+              }
             ]
           },
           "source": {
@@ -35386,7 +35841,7 @@
               "雷"
             ],
             "target": "all-enemies",
-            "hitCount": 1,
+            "hitCount": 3,
             "hitsPerType": 1,
             "potency": 195,
             "boostPotencies": []
@@ -35503,13 +35958,24 @@
             "hitCount": 1,
             "hitsPerType": null,
             "potency": 140,
-            "boostPotencies": [
-              170,
-              210,
-              300,
-              145,
-              185,
-              220
+            "boostPotencies": [],
+            "boostVariants": [
+              {
+                "label": "枪",
+                "potencies": [
+                  170,
+                  210,
+                  300
+                ]
+              },
+              {
+                "label": "剑",
+                "potencies": [
+                  145,
+                  185,
+                  220
+                ]
+              }
             ]
           },
           "source": {
@@ -36198,7 +36664,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -36234,7 +36702,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -36294,7 +36764,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -36373,7 +36845,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -36457,7 +36931,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -36498,7 +36974,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -36534,7 +37012,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -36712,7 +37192,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -36992,11 +37474,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -37043,11 +37531,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -38050,7 +38544,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -38124,7 +38620,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38161,7 +38659,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38197,7 +38697,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -38252,11 +38754,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -38293,7 +38801,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -38301,11 +38811,17 @@
             "boostPotencies": [
               85,
               105,
-              135,
-              2,
-              100,
-              120,
-              165
+              135
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  100,
+                  120,
+                  165
+                ]
+              }
             ]
           },
           "source": {
@@ -38333,7 +38849,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -38513,7 +39031,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38598,7 +39118,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38634,7 +39156,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38694,7 +39218,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38730,7 +39256,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -38844,7 +39372,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -38885,7 +39415,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 4,
             "hitsPerType": null,
@@ -39199,7 +39731,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -39487,11 +40021,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -40541,11 +41081,17 @@
             "boostPotencies": [
               90,
               105,
-              125,
-              2,
-              105,
-              120,
-              140
+              125
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  105,
+                  120,
+                  140
+                ]
+              }
             ]
           },
           "source": {
@@ -41369,14 +41915,15 @@
           "learnRequirement": null,
           "relatedSkill": null,
           "combat": {
-            "damageType": "physical",
+            "damageType": "mixed",
             "attackTypes": [
               "剑",
+              "短剑",
               "斧",
               "光"
             ],
             "target": "random",
-            "hitCount": 1,
+            "hitCount": 4,
             "hitsPerType": 1,
             "potency": 165,
             "boostPotencies": []
@@ -41591,6 +42138,8 @@
             "hitsPerType": null,
             "potency": 55,
             "boostPotencies": [
+              null,
+              null,
               100
             ]
           },
@@ -41714,6 +42263,8 @@
             "hitsPerType": null,
             "potency": 65,
             "boostPotencies": [
+              null,
+              null,
               120
             ]
           },
@@ -42440,11 +42991,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -43455,19 +44012,31 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "扇"
             ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
             "potency": 75,
-            "boostPotencies": [
-              90,
-              110,
-              150,
-              145,
-              185,
-              220
+            "boostPotencies": [],
+            "boostVariants": [
+              {
+                "label": "短剑",
+                "potencies": [
+                  90,
+                  110,
+                  150
+                ]
+              },
+              {
+                "label": "扇",
+                "potencies": [
+                  145,
+                  185,
+                  220
+                ]
+              }
             ]
           },
           "source": {
@@ -44048,6 +44617,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "弓",
               "扇"
             ],
@@ -44388,11 +44958,17 @@
             "boostPotencies": [
               200,
               240,
-              280,
-              2,
-              230,
-              270,
-              320
+              280
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  230,
+                  270,
+                  320
+                ]
+              }
             ]
           },
           "source": {
@@ -45374,11 +45950,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -45425,11 +46007,17 @@
             "boostPotencies": [
               170,
               200,
-              245,
-              2,
-              200,
-              240,
-              280
+              245
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  200,
+                  240,
+                  280
+                ]
+              }
             ]
           },
           "source": {
@@ -47062,11 +47650,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -47113,11 +47707,17 @@
             "boostPotencies": [
               90,
               105,
-              125,
-              2,
-              105,
-              120,
-              140
+              125
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  105,
+                  120,
+                  140
+                ]
+              }
             ]
           },
           "source": {
@@ -48723,11 +49323,17 @@
             "boostPotencies": [
               100,
               120,
-              165,
-              2,
-              130,
-              150,
-              190
+              165
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  130,
+                  150,
+                  190
+                ]
+              }
             ]
           },
           "source": {
@@ -48774,11 +49380,17 @@
             "boostPotencies": [
               250,
               290,
-              350,
-              2,
-              280,
-              330,
-              400
+              350
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  280,
+                  330,
+                  400
+                ]
+              }
             ]
           },
           "source": {
@@ -49868,11 +50480,17 @@
             "boostPotencies": [
               70,
               85,
-              110,
-              2,
-              90,
-              105,
-              125
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  90,
+                  105,
+                  125
+                ]
+              }
             ]
           },
           "source": {
@@ -49919,11 +50537,17 @@
             "boostPotencies": [
               40,
               50,
-              75,
-              2,
-              50,
-              60,
-              85
+              75
+            ],
+            "boostVariants": [
+              {
+                "label": "强化2后",
+                "potencies": [
+                  50,
+                  60,
+                  85
+                ]
+              }
             ]
           },
           "source": {
@@ -52027,7 +52651,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -52101,7 +52727,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -52137,7 +52765,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -52173,7 +52803,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -52286,7 +52918,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -52327,7 +52961,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -52363,7 +52999,9 @@
           "relatedSkill": "残像乱舞",
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -52399,7 +53037,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 5,
             "hitsPerType": null,
@@ -52580,7 +53220,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -53012,7 +53654,9 @@
             "boostPotencies": [
               120,
               105,
-              120,
+              120
+            ],
+            "boostHitCounts": [
               3,
               4,
               5
@@ -53055,7 +53699,9 @@
             "boostPotencies": [
               120,
               105,
-              120,
+              120
+            ],
+            "boostHitCounts": [
               4,
               5,
               6
@@ -54002,7 +54648,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -54077,7 +54725,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -54137,7 +54787,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -54178,7 +54830,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -54219,7 +54873,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 5,
             "hitsPerType": null,
@@ -54305,7 +54961,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -54461,7 +55119,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -58796,10 +59456,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -59720,7 +60387,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -59818,7 +60487,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -59854,7 +60525,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -59938,7 +60611,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -59981,7 +60656,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -60019,7 +60696,9 @@
           "relatedSkill": "パワースナッチ",
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -60060,7 +60739,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -60314,7 +60995,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -60346,7 +61029,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 6,
             "hitsPerType": null,
@@ -62460,10 +63145,17 @@
             "boostPotencies": [
               90,
               105,
-              130,
-              105,
-              120,
-              145
+              130
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  105,
+                  120,
+                  145
+                ]
+              }
             ]
           },
           "source": {
@@ -62784,7 +63476,7 @@
               "本"
             ],
             "target": "single-enemy",
-            "hitCount": 2,
+            "hitCount": 6,
             "hitsPerType": 2,
             "potency": 100,
             "boostPotencies": []
@@ -65087,7 +65779,9 @@
             "boostPotencies": [
               95,
               85,
-              100,
+              100
+            ],
+            "boostHitCounts": [
               3,
               4,
               5
@@ -69121,7 +69815,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -69157,7 +69853,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -69256,7 +69954,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -69297,7 +69997,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -69338,7 +70040,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -69379,7 +70083,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -69458,7 +70164,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -69636,7 +70344,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -73151,10 +73861,7 @@
             "boostPotencies": [
               260,
               300,
-              400,
-              3,
-              4,
-              5
+              400
             ]
           },
           "source": {
@@ -73625,7 +74332,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -73762,7 +74471,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -73900,7 +74611,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -73981,7 +74694,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 1,
             "hitsPerType": null,
@@ -74208,7 +74923,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -74244,6 +74961,7 @@
             "damageType": "physical",
             "attackTypes": [
               "剑",
+              "短剑",
               "斧"
             ],
             "target": "all-enemies",
@@ -75795,10 +76513,17 @@
             "boostPotencies": [
               55,
               65,
-              80,
-              60,
-              70,
-              85
+              80
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  60,
+                  70,
+                  85
+                ]
+              }
             ]
           },
           "source": {
@@ -75839,10 +76564,16 @@
             "hitCount": 6,
             "hitsPerType": null,
             "potency": 30,
-            "boostPotencies": [
-              45,
-              50,
-              70
+            "boostPotencies": [],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  45,
+                  50,
+                  70
+                ]
+              }
             ]
           },
           "source": {
@@ -76983,7 +77714,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 4,
             "hitsPerType": null,
@@ -77195,7 +77928,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -77324,6 +78059,7 @@
           "combat": {
             "damageType": "elemental",
             "attackTypes": [
+              "短剑",
               "本",
               "暗"
             ],
@@ -77582,7 +78318,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": null,
             "hitCount": 5,
             "hitsPerType": null,
@@ -77993,10 +78731,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -79253,10 +79998,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -80269,7 +81021,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -80348,7 +81102,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -80473,10 +81229,17 @@
             "boostPotencies": [
               560,
               700,
-              900,
-              660,
-              800,
-              1000
+              900
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  660,
+                  800,
+                  1000
+                ]
+              }
             ]
           },
           "source": {
@@ -80712,7 +81475,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -80821,7 +81586,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -80949,7 +81716,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -80990,7 +81759,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 4,
             "hitsPerType": null,
@@ -81194,7 +81965,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": null,
             "hitCount": 5,
             "hitsPerType": null,
@@ -86112,10 +86885,17 @@
             "boostPotencies": [
               260,
               300,
-              400,
-              290,
-              340,
-              450
+              400
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  290,
+                  340,
+                  450
+                ]
+              }
             ]
           },
           "source": {
@@ -88793,7 +89573,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -88944,7 +89726,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -88952,10 +89736,17 @@
             "boostPotencies": [
               55,
               70,
-              100,
-              65,
-              80,
-              120
+              100
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  65,
+                  80,
+                  120
+                ]
+              }
             ]
           },
           "source": {
@@ -88990,6 +89781,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "风"
             ],
             "target": "all-enemies",
@@ -89063,6 +89855,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "风"
             ],
             "target": "single-enemy",
@@ -89100,7 +89893,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 8,
             "hitsPerType": null,
@@ -89790,10 +90585,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -90339,10 +91141,16 @@
             "hitCount": 1,
             "hitsPerType": null,
             "potency": 45,
-            "boostPotencies": [
-              55,
-              65,
-              85
+            "boostPotencies": [],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  55,
+                  65,
+                  85
+                ]
+              }
             ]
           },
           "source": {
@@ -92407,10 +93215,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -92457,10 +93272,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -93150,10 +93972,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -95552,7 +96381,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -95626,7 +96457,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -95774,7 +96607,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -95815,7 +96650,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -95856,7 +96693,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -95893,7 +96732,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 4,
             "hitsPerType": null,
@@ -96080,7 +96921,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 6,
             "hitsPerType": null,
@@ -98166,10 +99009,17 @@
             "boostPotencies": [
               560,
               700,
-              900,
-              660,
-              800,
-              1000
+              900
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  660,
+                  800,
+                  1000
+                ]
+              }
             ]
           },
           "source": {
@@ -98213,10 +99063,17 @@
             "boostPotencies": [
               75,
               90,
-              120,
-              95,
-              110,
-              140
+              120
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  95,
+                  110,
+                  140
+                ]
+              }
             ]
           },
           "source": {
@@ -101527,7 +102384,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -101564,7 +102423,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -101629,7 +102490,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -101714,7 +102577,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -101750,7 +102615,9 @@
           "relatedSkill": "不意討ち",
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -101792,7 +102659,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -101829,7 +102698,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 3,
             "hitsPerType": null,
@@ -102058,7 +102929,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": null,
             "hitCount": 5,
             "hitsPerType": null,
@@ -102091,7 +102964,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 4,
             "hitsPerType": null,
@@ -102233,7 +103108,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -102294,7 +103171,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -102330,7 +103209,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 2,
             "hitsPerType": null,
@@ -102397,7 +103278,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -102439,7 +103322,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -102483,6 +103368,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "暗"
             ],
             "target": "single-enemy",
@@ -102525,7 +103411,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 5,
             "hitsPerType": null,
@@ -102563,6 +103451,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "暗"
             ],
             "target": "single-enemy",
@@ -102600,7 +103489,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -102833,6 +103724,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "暗"
             ],
             "target": "single-enemy",
@@ -102869,6 +103761,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "暗"
             ],
             "target": "single-enemy",
@@ -103099,7 +103992,9 @@
             "boostPotencies": [
               65,
               55,
-              60,
+              60
+            ],
+            "boostHitCounts": [
               3,
               4,
               5
@@ -104845,10 +105740,17 @@
             "boostPotencies": [
               260,
               300,
-              400,
-              290,
-              340,
-              450
+              400
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  290,
+                  340,
+                  450
+                ]
+              }
             ]
           },
           "source": {
@@ -106798,10 +107700,17 @@
             "boostPotencies": [
               55,
               70,
-              100,
-              65,
-              80,
-              120
+              100
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  65,
+                  80,
+                  120
+                ]
+              }
             ]
           },
           "source": {
@@ -111082,10 +111991,17 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              340,
-              380,
-              500
+              450
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  340,
+                  380,
+                  500
+                ]
+              }
             ]
           },
           "source": {
@@ -112222,7 +113138,7 @@
               "枪"
             ],
             "target": "all-enemies",
-            "hitCount": 1,
+            "hitCount": 2,
             "hitsPerType": 1,
             "potency": 105,
             "boostPotencies": []
@@ -112747,10 +113663,17 @@
             "boostPotencies": [
               110,
               130,
-              110,
-              120,
-              140,
-              120
+              110
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  120,
+                  140,
+                  120
+                ]
+              }
             ]
           },
           "source": {
@@ -114920,7 +115843,9 @@
             "boostPotencies": [
               75,
               75,
-              70,
+              70
+            ],
+            "boostHitCounts": [
               4,
               5,
               6
@@ -114967,7 +115892,9 @@
             "boostPotencies": [
               75,
               75,
-              70,
+              70
+            ],
+            "boostHitCounts": [
               4,
               5,
               6
@@ -115009,7 +115936,9 @@
             "boostPotencies": [
               75,
               75,
-              70,
+              70
+            ],
+            "boostHitCounts": [
               5,
               6,
               7
@@ -115658,10 +116587,17 @@
             "boostPotencies": [
               65,
               80,
-              100,
-              105,
-              125,
-              180
+              100
+            ],
+            "boostVariants": [
+              {
+                "label": "追击",
+                "potencies": [
+                  105,
+                  125,
+                  180
+                ]
+              }
             ]
           },
           "source": {
@@ -115706,10 +116642,17 @@
             "boostPotencies": [
               55,
               65,
-              80,
-              380,
-              460,
-              600
+              80
+            ],
+            "boostVariants": [
+              {
+                "label": "突破中的敌人时",
+                "potencies": [
+                  380,
+                  460,
+                  600
+                ]
+              }
             ]
           },
           "source": {
@@ -116136,10 +117079,7 @@
             "boostPotencies": [
               290,
               340,
-              450,
-              6,
-              5,
-              4
+              450
             ]
           },
           "source": {
@@ -116219,7 +117159,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -116256,7 +117198,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -116295,6 +117239,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "光"
             ],
             "target": "single-enemy",
@@ -116334,7 +117279,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -116372,7 +117319,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -116454,6 +117403,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "光"
             ],
             "target": "single-enemy",
@@ -116464,7 +117414,9 @@
               75,
               50,
               50,
-              90,
+              90
+            ],
+            "boostHitCounts": [
               4,
               5,
               6,
@@ -116502,7 +117454,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 5,
             "hitsPerType": null,
@@ -116544,7 +117498,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -116553,11 +117509,18 @@
               150,
               175,
               235,
-              415,
-              165,
-              195,
-              260,
-              455
+              415
+            ],
+            "boostVariants": [
+              {
+                "label": "强化后",
+                "potencies": [
+                  165,
+                  195,
+                  260,
+                  455
+                ]
+              }
             ]
           },
           "source": {
@@ -116853,7 +117816,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "random",
             "hitCount": 8,
             "hitsPerType": null,
@@ -118111,7 +119076,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 2,
             "hitsPerType": null,
@@ -118147,7 +119114,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 1,
             "hitsPerType": null,
@@ -118207,7 +119176,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "all-enemies",
             "hitCount": 3,
             "hitsPerType": null,
@@ -118303,6 +119274,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "风"
             ],
             "target": "all-enemies",
@@ -118348,6 +119320,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "风"
             ],
             "target": "single-enemy",
@@ -118388,6 +119361,7 @@
           "combat": {
             "damageType": "physical",
             "attackTypes": [
+              "短剑",
               "风"
             ],
             "target": "single-enemy",
@@ -118455,7 +119429,9 @@
           "relatedSkill": null,
           "combat": {
             "damageType": "physical",
-            "attackTypes": [],
+            "attackTypes": [
+              "短剑"
+            ],
             "target": "single-enemy",
             "hitCount": 3,
             "hitsPerType": null,
@@ -120322,13 +121298,24 @@
             "hitCount": 3,
             "hitsPerType": null,
             "potency": 55,
-            "boostPotencies": [
-              65,
-              75,
-              100,
-              110,
-              125,
-              160
+            "boostPotencies": [],
+            "boostVariants": [
+              {
+                "label": "舞姬时",
+                "potencies": [
+                  65,
+                  75,
+                  100
+                ]
+              },
+              {
+                "label": "歌姬时",
+                "potencies": [
+                  110,
+                  125,
+                  160
+                ]
+              }
             ]
           },
           "source": {
@@ -122872,7 +123859,9 @@
             "boostPotencies": [
               75,
               75,
-              70,
+              70
+            ],
+            "boostHitCounts": [
               4,
               5,
               6
@@ -123563,10 +124552,17 @@
             "boostPotencies": [
               50,
               60,
-              75,
-              55,
-              65,
-              85
+              75
+            ],
+            "boostVariants": [
+              {
+                "label": "強化后",
+                "potencies": [
+                  55,
+                  65,
+                  85
+                ]
+              }
             ]
           },
           "source": {

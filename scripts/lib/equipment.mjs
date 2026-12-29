@@ -1,4 +1,24 @@
-import { stableId } from './bwiki.mjs';
+import { stableId, values } from './bwiki.mjs';
+
+export const EFFECT_PROPERTY = '装备特性';
+
+export function equipmentEffects(printouts) {
+  return values(printouts, EFFECT_PROPERTY)
+    .map(effect => effect.split('<battle_hide>', 1)[0]
+      .replace(/<br\s*\/?>/gi, '\n').replace(/\r\n?/g, '\n').trim())
+    .filter(Boolean);
+}
+
+export function auditAccessoryEffects(accessories) {
+  return [
+    ['critical-necklace', '暴伤项链', /暴击时\s*伤害提升15[%％]/],
+    ['ice-rune-2', '冰之符文2', /冰属性伤害提升10[%％]/],
+  ].map(([id, name, pattern]) => {
+    const actual = accessories.find(item => item.sourcePage === name)?.effects ?? [];
+    const passed = actual.some(effect => pattern.test(effect) && /上限[：:]\s*30[%％]/.test(effect));
+    return { id, name, passed, actual };
+  });
+}
 
 const normalize = value => value?.normalize('NFC').trim() || null;
 const unique = items => [...new Set(items.filter(Boolean))];
